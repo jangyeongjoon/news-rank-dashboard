@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 08:37 KST",
-  "item_count": 217,
+  "generated_at": "2026-12-21 08:59 KST",
+  "item_count": 246,
   "queries": [
     "국내 경제 뉴스 when:1d",
     "국내 기업 뉴스 when:1d",
@@ -11,30 +11,26 @@
   "organizations": [
     {
       "name": "한국은행",
-      "count": 4
+      "count": 8
     },
     {
-      "name": "LG전자",
-      "count": 2
+      "name": "SK하이닉스",
+      "count": 5
     },
     {
       "name": "삼성전자",
+      "count": 2
+    },
+    {
+      "name": "한국산업인력공단",
+      "count": 2
+    },
+    {
+      "name": "롯데",
       "count": 1
     },
     {
-      "name": "테슬라",
-      "count": 1
-    },
-    {
-      "name": "아시아나",
-      "count": 1
-    },
-    {
-      "name": "네이버",
-      "count": 1
-    },
-    {
-      "name": "카카오",
+      "name": "미래에셋증권",
       "count": 1
     },
     {
@@ -42,1163 +38,1308 @@
       "count": 1
     },
     {
-      "name": "기아",
+      "name": "우리금융",
       "count": 1
     },
     {
-      "name": "CJ",
+      "name": "LS",
       "count": 1
     }
   ],
   "keywords": [
     {
       "name": "AI",
-      "count": 21
+      "count": 27
+    },
+    {
+      "name": "유출",
+      "count": 22
+    },
+    {
+      "name": "태양광",
+      "count": 19
+    },
+    {
+      "name": "금융주선",
+      "count": 18
+    },
+    {
+      "name": "개인정보",
+      "count": 18
+    },
+    {
+      "name": "해남",
+      "count": 16
     },
     {
       "name": "반도체",
+      "count": 15
+    },
+    {
+      "name": "우리은행",
+      "count": 15
+    },
+    {
+      "name": "산업인력공단",
+      "count": 13
+    },
+    {
+      "name": "5819억원",
       "count": 11
     },
     {
-      "name": "코스피",
-      "count": 11
-    },
-    {
-      "name": "이전",
-      "count": 9
-    },
-    {
-      "name": "대통령",
-      "count": 8
-    },
-    {
-      "name": "내년",
-      "count": 7
-    },
-    {
-      "name": "서울시",
-      "count": 7
+      "name": "8만839명",
+      "count": 10
     },
     {
       "name": "대한민국",
-      "count": 6
+      "count": 9
     },
     {
-      "name": "전환",
-      "count": 6
+      "name": "이전",
+      "count": 8
     },
     {
-      "name": "확대",
-      "count": 6
-    },
-    {
-      "name": "전망",
-      "count": 5
-    },
-    {
-      "name": "개최",
-      "count": 5
+      "name": "추진",
+      "count": 8
     },
     {
       "name": "수출",
-      "count": 5
-    },
-    {
-      "name": "전남광주",
-      "count": 5
-    },
-    {
-      "name": "안보",
-      "count": 5
+      "count": 8
     }
   ],
   "top_organization": "한국은행",
   "top_keyword": "AI",
   "items": [
     {
-      "title": "[경제뭔데]‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남아야 할까?",
-      "published": "2026-12-20 08:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51SlRjMGVGSXYzQVBEamlRcEZ2VlBBaHBTTHM4ZkNUNE4wa3p0NWQtOGtGeERwcmhmYkdCSTFKSHVaX3RvR3RoWTBXT3dqZENPcl9wbTExVWVrd9IBX0FVX3lxTE9mNEhsdTVCZlZYUGY0OXBDR3g2eHNfTERxWVBjenNKeW15VWZLUmJWRk8xVkV4MlQ3STVVVjFUemxjazQ2ZEZHb1NHYU9Sdlp3dEJVdW1zNk9QUGZVX1Jn?oc=5"
+      "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
+      "published": "2026-12-20 17:54",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WQW85RFNJQ2dUdS16T2pNYmtPbXhUODNSZGtVOHhVRVBIQ1NSa3NqNmpBSG96X0x0Y0ZOeGFyVW5TNWM0OENWYkh1eE5xMDJQeWdzcWw1Z0lQbDY2VG5QSdIBYEFVX3lxTE9WQW85RFNJQ2dUdS16T2pNYmtPbXhUODNSZGtVOHhVRVBIQ1NSa3NqNmpBSG96X0x0Y0ZOeGFyVW5TNWM0OENWYkh1eE5xMDJQeWdzcWw1Z0lQbDY2VG5QSQ?oc=5"
     },
     {
-      "title": "집값 내리고 성장전망 밝은데…내년 대출규제 어떻게",
-      "published": "2026-12-20 06:33",
-      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FaEg3T0tXVEZkMlVqUkJ2TXdmLXo1eUZzTGhGX1RkZnctVWdoelE2Q0U3VmFvMUlZTEZnLWptYS1ZenRaUVBfZ2tOaTgxXzNyb2hPVk9TTloxNUF1QTJvM3pjakJJNHhvYXJRUTl5c2tReS1t?oc=5"
+      "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
+      "published": "2026-12-21 08:14",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yc1dHTG84YVlvS0ZwOHdQWTIwWjRFQk5WVWtpQUJsaTh0Rk1SZXowcFVmeGNwYXFoQ3g5RjhvUjZYd29RNzNxcTFnQUk1WjE3SHAwMUlvQTVxdw?oc=5"
+    },
+    {
+      "title": "[데스크칼럼] 반도체에 올인한 한국경제, 괜찮나",
+      "published": "2026-12-21 06:00",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GQklGdUFBRDRzZzBzaE5lZnFyZ0NPRmhUbEZJRTE3REdJSnB5TTdnUmg5TjBJcHFLbU40el90V1Z0ejhhSUhnb19nQWctTGNVUzZ4VmIyWjFBQzZGbnBJaFFSMnRSbDUxTXY2anVQb3TSAXRBVV95cUxNMzJzNUxSNDAtM0NKZ3czQTBYZ245M3RtaG9DaUJ6aXZPMHFvX1hyYXRPci1xNmZISG92MnEzM2Y4OUMzam10OGhLRnNSeXI0aHVETmlMaDZkeWlqT2ptMXlaYkhoaTZLSHJFelJSMENldEhBRQ?oc=5"
+    },
+    {
+      "title": "[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···AI가 바꾼 반도체 지형",
+      "published": "2026-12-21 08:30",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQm5VLTk1d0U2bFJNVXFzaFlLRHhRZVpkWk12WkRfNkUydXV2eG9jSTFmbnF4bnVCNDBSNHR1OXJpMDAtbzYta09BQnYxVllRclFiZHc0UmZnaGNIZXhsTWZDZU9ZOEtVR2xyLXBn?oc=5"
+    },
+    {
+      "title": "英 이코노미스트 ‘올해의 경제’ 한국 2위…슬로베니아 깜짝 1위",
+      "published": "2026-12-21 07:29",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXVoaGhrX3lwekczbDh2WG1aWUxGeUotNmpOZ0ctS0h2V0tOQjM3U29yOUV0SFhJRVZFSS02bG1sbHZLWEU4Vl9kVmlNUHNZR3RvU0VmbS1UNk5qcTRMbkFHM0oxM1NlLUU3SS1zRmNNcklTbXdIMHVzWVZCTV9HMA?oc=5"
+    },
+    {
+      "title": "[연말특집] 1996년 OECD 가입부터 2026년까지 30년…선진국의 꿈을 이룬 대한민국의 성취와 역설",
+      "published": "2026-12-20 19:13",
+      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GTGl5eXJWeWRCdEFZRDNZcjZVWkhXMm5SU2p2XzVTa0xFVi0wTWt4aTFNUi0ybFhLUGlGM05PY0pVeGVsMHRYNjNUMjluT1YxY2M4Q0Vrb2V5UXJyQVlYUjFIZjV1ZzBHZy1tekQydw?oc=5"
+    },
+    {
+      "title": "트럼프의 경제 책사 스티븐 미란…“반도체 흑자에 취한 대한민국 경고”",
+      "published": "2026-12-20 16:11",
+      "source_link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5vNmFJeU10SEZNWlZZcm9tT2g4TExCQTN5MV8xeEJuZDhFWlBCWGIzcmN1ei1NX3BmaFc2QnBjLXFfdw?oc=5"
     },
     {
       "title": "한은 4.1%…정부 내년 성장률 전망 주목",
-      "published": "2026-12-19 18:07",
+      "published": "2026-12-20 14:43",
       "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DbURiRDlpNVNIdTRSVmdYN0YzeFFVdl9hOEZsN0dsaS05djhtZllLQUotNVplYms4SEdJUGRtWlowaWhoRzVtanlMMTJQUV9WRV9XdThSa1d0OTdDTzZlcExaQVVnbXRiei1BSDd4RQ?oc=5"
     },
     {
-      "title": "국내 3대 신평사, LG전자 신용등급 전망 일제히 상향",
-      "published": "2026-12-20 08:27",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15SmRmTVp2ak9URVhsY2hNYldwckNxRDhEYUxWal9fT2ozMWZqQmE1anRSQzRyaFc2cjNqWE9kWHVrbEY3Zm9YMTh3WHB0eEpxQk1ERUUwcUFodTBDd3FFNGhyZFY?oc=5"
+      "title": "[기획] 수출 절반이 반도체…‘한쪽 엔진’에 의존하는 한국경제",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NTEZQQTVCdHpaQTdkZ0drWGNuZml5RWRxVkJ4dWFBbm1FLVZILVpuUlBWdmJZVm1fTGVpT3lhdlEwSy1hTGEwVnNRemZvLU9QWEZXc1JjQ0Q4SUhnU0hiYlJtVVA?oc=5"
     },
     {
-      "title": "세종상의, “한국은행 본점 세종 이전 논의 적극 환영”",
-      "published": "2026-12-19 18:52",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5emtyU0FJVWFENG92YmlsYldyUnZiUEF5dVNxTnBJeGZrNlJ1cGVYdUZNbGdIWWxaR3RmcXF5SmFCcFFpVG9GRFBaRjNFOXJSbEdVcUZqUElaeUN3cUpNMk9CSDg5aWM?oc=5"
+      "title": "[2026 10대 뉴스] 수출 1조달러 시대···반도체 호황에 가려진 양극화",
+      "published": "2026-12-21 08:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uaEl3ckhCOTk4UFRWMTdmREE3bmkxamMwcGkxRXFDZ0ZzRW5RT2xDT0FWTmh2UzRkVlZyTXE1QmUzbTlpal9GMDZZZW9veU9vX2hKd21EYkFzcjVIUGJaeTh2ZnRxX09XSHc?oc=5"
     },
     {
-      "title": "‘지역특화작목 사업’ 농촌경제 살리나?",
-      "published": "2026-12-19 23:12",
-      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13bk13SnBUd3Q0Vjc5bmpCRzR6R0dIRUtCRUpLY1FyU1FTaHJtcEd0SzFhTE56cllyVWdQcS1jSkdWQXNiWWdnYTgzSWJucEFmSXNGQ2VlQkgwcmFwY3FobmpzclB4UDB4Q241WGxR?oc=5"
+      "title": "황덕영 대표 “정치·경제·사회 등 대한민국 모든 영역, 성탄 기쁨 가득” : 교계교단",
+      "published": "2026-12-20 22:09",
+      "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oMEtYdHdOeWlDTXlORFQzN2F6R3pFSm5DNnlxNzZkeGZDMzVxTW8yS2YzblFIaTVlN3hkUDhVeW5vaHBoSHBDeURuNm5OX1dBLVlhTXBWcw?oc=5"
     },
     {
-      "title": "공장 안에서, 공장 밖으로” 인천 자동차산업사 구술채록 성과 전시회 개최 > 뉴스",
-      "published": "2026-12-20 00:30",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rSjZzTDRZMnRqN3lfa0xVN1JFSTNFZFd1TnVnQTVyTGhQNWtzWU8tcTF4UjIxNFB2U2hiM1RZVkJKV0I3VUpkdk0tMA?oc=5"
+      "title": "세종상공회의소 “한국은행 세종 이전, 국가경제 지속 성장 위한 선택”",
+      "published": "2026-12-20 14:18",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52eW1vbURLUGR3OUxOcXVHUE5QSUFKUGtWbUVUX25FZkhYMVlOcDEtT0FGbGxWbldfbEVZZEgtTDBJcC1leWZIWXpoZHlJMXhtX045QnFGZ2RvZXpTaDJJNXFjVkpNanFC?oc=5"
     },
     {
-      "title": "AI발 물가 영향에 연준·백악관 시각차···韓 경제 ‘수출 호재·긴축 부담’ 다면화",
-      "published": "2026-12-19 12:04",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44Rlg5RWlaY0pXTmFmMmZGTW1IU2ppRjNHNWw0LTl4bW5SQVVwXzdyeHpmdl9CUjRxaUdIT3pvRzhjWkloN25BVllrdU0wZi1jZnJJZGRqNERublA5MmwzZlNYeHgtcEtuSzdMVENwZWVxd9IBdkFVX3lxTFBZU3c5eDlQYTNPWlNqNUdBbEVZZGRiMkNYOVBOUURGbmd6ckxwWEpJWUVoZ3pmSDFyUHhVdjdqQnQ5RmotS1Z6SElUNk5sOHlzLWVibFVTY2psSDBCSnlBbE5waWlUQ0o2Z3M4SnV2S2lZU01tMkE?oc=5"
+      "title": "마러라고, 삼각함수…흑자와 환율의 엇박자",
+      "published": "2026-12-20 13:08",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sLUlWUm05c2VucU1nLWloaEpLUkVmRmg5RXZTSk5idXJGcmxzNmRLcVRwZmZYQ00wekU1R3pybDQzXzhhbW5MR0p5N3FKMExEOEpldEdOZFRlQWpjWHB5dE4tMXF3N3Y0UEE?oc=5"
     },
     {
-      "title": "모건스탠리 수석이코노미스트 “반도체 슈퍼사이클, 2028년까지 갈 것”",
-      "published": "2026-12-19 12:09",
-      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxZVNDSURXdTBzV0NsRVJ5M01KWC1tNlUxbWhsdG9RUEdfMkFFd1RudVBGekxlX1NLNVJjSV9MOWZwZTlZM01tVm0ySHJBdUpMM1ZGQlJNMlBuZUFLRmFHeGZUSlprWU1CRjM3QmtfdG04NXlz?oc=5"
+      "title": "세종 경제계 \"한국은행 이전으로 경제정책 공조 강화해야\"",
+      "published": "2026-12-20 12:22",
+      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QMm1LMDFRYWZ4T0dqSF9yanJKMkh2SjF3d0cxMTBYLVF5VWRPTjhfR0dfbGJQbEl5VVB6bEtVZ0oxSk8xSmNtTDFBM3JYRTEzMFJyWldHcHdkNjFvR3d0aGcyU3d3aVVjbTQtbHQ3UEZhZw?oc=5"
     },
     {
-      "title": "[주간 국내 심층] 대한민국을 뒤흔든 격동의 일주일…사법부 탄핵 파장부터 한미동맹·경제위기까지",
-      "published": "2026-12-19 15:44",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAza1dvMzY2cmE5NHlXWm9YZ1I0bFVJMmdxZW9PYzVhc3dzZm51bWxTQV93dXdvc1dObFNURFo2YUhmWkZkOEctQ2twdEtFQ3hBLUszN0ZMeXRlMFZqUlpiWk53ZXlkODNvbnc?oc=5"
+      "title": "다시 뛰는 대한민국, “시장이 살아야 나라가 산다”… 범국민 전통시장 살리기 운동 추진",
+      "published": "2026-12-20 16:22",
+      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3MldwaHdHS2pWSFRCUnZXdlpCQXVXSU1MVFZ1MHdUSldBTWFzdHpCdTRpUmxwdXZLbFlaaWNDNXNlTTREcC0xcHNscFpnbkV5cnd4amMya0d1M1dUenVqRk93?oc=5"
     },
     {
-      "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
-      "published": "2026-12-20 07:26",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMmN1a0owUEJLX1o2Rm9jSEw1RG1rdnoxanBYOTRVWXIyU2V3a3ZXVFZOLWttazNoZ1doX0lLZWJFaTRBMlBvTXIyeFVlbnR3cVh2T1R0RHM1QQ?oc=5"
+      "title": "[만화경] 한국은행의 피란",
+      "published": "2026-12-20 18:33",
+      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5N2U3SDhNR0poeVVEYTFFQkNWWDlJVl9vNWo0bm45SXllaUdmMVhqamcxSFgwQ3FxeGVFdFlpdUt3ZHpvRHpXNC1JZTNuSEhUTkHSAVNBVV95cUxNTzdWLXJHRnI0dkZsekxncS1mQlIyTTE4c0ZWVVNtSWpGTm85TTF2WFJBc1ZjSURhV0tsZWJJWkRFT01TcXY1d2s5Q1BTaFNPRWtYQQ?oc=5"
     },
     {
-      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
-      "published": "2026-12-19 09:31",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Q1JZazJBS2VUV29XMHJZMy1JSVNzSjJYUFBmMkE5bEZYdjF2Y25PNjJhLTZDdWtZdXBfYm5sdXc4S1BhTXByR0xqcm4xcDVzbF94a1V2Y3FTblk?oc=5"
+      "title": "내년 경제정책·공공기관 이전 이번주 윤곽",
+      "published": "2026-12-20 18:10",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iMzZKbzlQNEtzdlpmQXFDVWFRd2ZiNlhMUF9USVMwUnZzUTNXckQ0X0QyNnllVnZkc29rcTNFU3FlYXU3N2g1WktCQ181aUw5QzdDamhrQnFNQQ?oc=5"
     },
     {
-      "title": "“전남광주 통합의 힘으로 여수경제 봄날이 오도록...”",
-      "published": "2026-12-19 17:43",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52VmhmUE04dm4wOU5yN3p0ZlhKWWhId0hWZFZzQ3BmR3NobW9rT05QWHlIMFFlVm5zNlZuRkJxXzBYRk1qTzlSd0ZKaVdnZFh2dlhPTFNkWXlSZlpBSmU0azhkUUthTmI4?oc=5"
+      "title": "[부고] 이서준(한국경제신문 재경국장)씨 부친상",
+      "published": "2026-12-20 17:52",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYkdqME1NNHAycnIxalF3dWsybG5MR2NEaEl3OFBQNjVMZ2lBOEYzNGhETmRrR3lmbmJqMF9ITjAzQzFoUnFrdGp6X1BkRzBpQkNEclJ5dGNNT1HSAWBBVV95cUxNeXhWNUJVOWJYdEZtQ0ZNcEZncDFmbXpMNnY4aHBqcFlUZkpiaG95R3VrZllfN1Jyd3UyOVM3RDJrLWZOblp5REstNU9vYktXMDloYkJlNE5FbUhOaktoeTE?oc=5"
     },
     {
-      "title": "“임진강 거북선, 창의로 세계로”…대한민국 학생 거북선 창의탐구축제 시상식 개최",
-      "published": "2026-12-19 19:46",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tVVFNMUVpRUo5MzJMRjdTTGlmRFp4eU5YakJDWjQtRzM0YnhILTZXeU1idFF0WTk4RjBRcEloc0tIUTl0d2tJb1haeThld3ZJMTRMMk5yekZaWjQ?oc=5"
+      "title": "기업들 \"핵심기술 해외유출에 경제안보 차원 법체계 마련해야\"",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VYzZSN2l2RlFPV0xOMkM1T2E3NjBzZE8zZWp0TUo5RWE1dW9xSDRhaGF3U290M182NUI1SmpoaDRGZ1E1ZnpONUMwOGpGWlJoT1BKZDRvRU1fNmRPaG1TdtIBYEFVX3lxTE1VYzZSN2l2RlFPV0xOMkM1T2E3NjBzZE8zZWp0TUo5RWE1dW9xSDRhaGF3U290M182NUI1SmpoaDRGZ1E1ZnpONUMwOGpGWlJoT1BKZDRvRU1fNmRPaG1Tdg?oc=5"
     },
     {
-      "title": "[2026 증시 실록] 4월호 국내편 | 코스피 한 달 30% 반등…휴전 기대 위에 '57조 삼성전자'",
-      "published": "2026-12-20 08:15",
-      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ibkd6NThrZDhWRjNoV3dDZS1rc0FFc05CdFQ1eVZKVk9XOXZpQlkwNTBhTWlWb21zS1JJTjNlUERYSHpSWGVqc2ViUEdQZjA5SGdsYUpodzUxRmVyYTdIMg?oc=5"
+      "title": "한국융합경제신문 선정, 2026 대한민국 올해의 혁신 중소기업 TOP 10",
+      "published": "2026-12-20 20:42",
+      "source_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PWXhzVVJMNndhOGJrNlFYSlUtYl9kU0dPdkt6YVFtSzBfc0UxelgtVUs2Y1ZIVmZIdE9HY1h2akVueUxoWno4M0ZR?oc=5"
     },
     {
-      "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
-      "published": "2026-12-19 10:41",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mRnRwaGlpVjFlWVU4ZEJXWmNaOXpkSk81ak1SNmxYWjI1azVvVEQzd2Q0Vm1mbnBsaU1lZGkxc3VpRFJlMHhLN3ZyQUhMWnpYdkpieGlHWDRxdFNMN1RiWHo2ZWFDcWNZbUE?oc=5"
+      "title": "[글로컬 사설] 한국은행 세종 이전, 국가균형성장과 경제 경쟁력 강화의 길",
+      "published": "2026-12-20 23:55",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlbWYwd1k5OFIxd0MxQ3NlQVUyVHNuakh5TEZBNl95anhtdkZhalNfa05MQTZZeDlFV2F1V1pISThsZHdNaFJDeHh4akRPZG0tcHBTN3lGdGthTExidW0zSGx6OWtvRkhsNlHSAWxBVV95cUxOaEs0TDFWMWtRWU1peUU4NDFLMmRrV3F1dGdwa3FXVnZOaTdIRkpUSnRxTjdWcUFyRFdRcm9ncFRFbE9OYjZUaUcwRFNXZnh0cGNHcy0zdTAxX0RCa292djVGZWNkcEQ3YkE1Q0s?oc=5"
     },
     {
-      "title": "[FN Focus] 2027년 경제정책 청사진은?...성장·금융안정·민생 방점",
-      "published": "2026-12-19 15:13",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aWGl3WHQ5QXk4cnBvbFdQeWp0WUNkTGdDNm9iZmVxWE9OVmFXYV95VVJsdlpYNEpKWGdfU0RPdUo4YlJmc29GVF91UTAyYUloYXgzc1JKV2FoakVyenVaVEZENlNjTFJIVmfSAW5BVV95cUxOZUtKMnFYTjNIa0hlWGVXNHBhb2JCeV9iVDJhNHhZWDMwb09yb2NCM011LU1IeFJXNzJCMFo5WjhjTlM1b2RQUGJlLWY5QkQzUXZhaWdUbm1xdVA5RTRNRFZpaEtnVl9kX2QzUkh4dw?oc=5"
+      "title": "글로벌 통상질서 재편 속 한·중 경제협력 모색… 정진욱·김승원 의원 CCTV 인터뷰",
+      "published": "2026-12-20 21:15",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fTDBYbnRrbDluRG4zelIyVHIwRmFQRjc4eGtnZ3BpNExqa1NWTDI5RHlWT0hFREhsQTdNOFlYczdBN0pKNHNjeXEzZmJIR2MtYkVDZEVYYnNZeXp2STFJQlRJd05jeDY5RXJHNA?oc=5"
     },
     {
-      "title": "북한 해커가 훔친 11조 원, 총성 없는 전쟁에 대한민국은 준비되어 있는가",
-      "published": "2026-12-19 11:45",
-      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HMlBxUDBMZm5yV0kwMmlpbVRBSkdKWmhyRmtZbkl1cHRkOEdjeXlPamxraU9CNVQtUnZYRkZvejYzZFE5M19jRHhGR3lhNVJxVVZpLThiSEl2Q1NCRm9UeG9R?oc=5"
+      "title": "고환율 수혜는 반도체·조선 등만…82개 업종 중 65개 ‘원가 부담’↑",
+      "published": "2026-12-20 11:51",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VWpZYVdTS0JLQjNZUGlOWDRVdVNIX1FvN0h0TWlQVkRPRWFJYmVONkllYkZxV0NVQ2JXUW0wLWNwa0p1TG9mdFJLUzRBa01oNDFaZUJQaHNtdw?oc=5"
     },
     {
-      "title": "[한미정상회담] 與 \"핵잠·원자력·조선 등 경제·안보 협력 구체화\"",
-      "published": "2026-12-19 17:11",
-      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GUWtVVW9kOFlyaHJpdEFfU0tsREc0V0lzQXZrNDNIVzBPcFFaSWprRTluWlEtTDhIVVBsNEhaLXdaR0swWGRNZDlmaURmZGxEZUFNYnVRck9OQWZkLW5WUG1GZGJWbWJrbnlDMVl1c041WGJ6?oc=5"
+      "title": "GPU 금융, 여전히 대기업 신용 의존",
+      "published": "2026-12-20 18:19",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qU085VTF6U3libEM0RkNuRzFQZkVxeTNPYS1YZGFSMGRQQjhjeU9PT2ZzZ2JRdTlkWmxoWS1HVkVDRFd5Rzh3Mzg2YlZELV9wcWdmRldMdnEtdw?oc=5"
     },
     {
-      "title": "은행 대출 빗장 풀리나…새해 대출 한도 리셋 실수요자 '숨통'",
-      "published": "2026-12-20 07:11",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53QUxqVENhTEhtVndza053SHlWRGlMZzlCMVh4VzZTWFNwS05vcUFKUTNBNGFHU3UxRVluNEVJQVd4eUNLNk1fOXJ3d3R0TWxVQ1BjM1BZMXNEQQ?oc=5"
+      "title": "[특별기획] '보호필름 국내 1위' 엠비머티리얼즈, 그 비결은...",
+      "published": "2026-12-20 13:21",
+      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QSEZGd3NScjFlOU41aVZLNkdmUnJmVG8yWHBLenJ1QUpvYUkwaVozRC1sR3h1NTJ0NHB1M1dESUdrZ2I4SXNrR21ONTBsWWJDUW95LTVlTUx2U3NpOWVTUFVkeFJfVmhjWGZPNzRmNEt0QQ?oc=5"
     },
     {
-      "title": "12월 4주차(12.21~12.25) 경제 일정, 이번 주 뭘 봐야 할까?",
-      "published": "2026-12-19 14:56",
-      "source_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRl8tT3NUYkxQVXg4QlREcktJODN5WGstZ3lBOFEzY2VFNnVOVDg0cVNaOUkxdFFyNG15SE5hRFVWT2lNN3MtWVAxQ2pPOFBOWVpTVmxYcWtXemU4OEhDdnhMRE1SZ1B3RFh0QTlJT1U2QkZBNE1wYmlHLW1zeUFpQ0tXU1ZXcGVYeVE?oc=5"
+      "title": "한은 \"물가 2% 복귀 2028년 하반기\"…반도체 여유자금 복병",
+      "published": "2026-12-20 13:41",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNTDVGVHVsbEJWbTFEYXhaRmpSZ0gxZS12VWtKMlFwN2VGQUZ3NDI0QmlnSHd5NDB6cUh0OGZ0VkVoU0tuUkVyVXpMNTZyTzZaQjRaM01MZHZxbUhGSW5JMzA0a3ZOaEdEN3c?oc=5"
     },
     {
-      "title": "올해 신규 ETF 키워드 ＇국내·반도체＇→＇미국·채권혼합＇",
-      "published": "2026-12-20 06:20",
-      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1MxeGZSdkNRY0RldEdoaWNncVFtcm9pWmwxLXh1Sk9xRWpTRUVOODA2TV9HQVJtalEySUUzSzVhVDA0QW5VYVFFT0FNZTB2Vktfd0g5OFhzbXdFMldwQzRSQm5fYzQ4QklKMTlUUkRtY3pvT2VlNXBhMnNJQ0ZELQ?oc=5"
+      "title": "반도체가 벌어온 576조 원, 국민의 지갑은 왜 여전히 가벼운가",
+      "published": "2026-12-20 10:54",
+      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU3R5RFBPTEJ2c0U2RFZla1NIRlVRZmdYQnVyXzNIbk9JM3c2anppVmNPallOVTB2SGJ3ZHVvOS1xMHpZUjJ2azlpT0M3bUNJUkdPLWRVMUNKdnFvWFVlTzJ3?oc=5"
     },
     {
-      "title": "중국, 韓·美·EU 합성고무 반덤핑 관세 5년 연장",
-      "published": "2026-12-19 19:10",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waUFpU2YxZ0p0MTJnS2VDYUl2aHhmcmdkeHF5T0psanNpTlNyS0s3ak1fY0cyVWdBci14aVRFa0tXMGVoZmdyOC1wdkZoZ1Q4MkYzYXJZZzdxVWV1UWdhZDNVTVZyVElISWc?oc=5"
+      "title": "\"한국 경제 무너진다\" 울분 토한 한은...이 대통령 이전 강행 의지에 '멘붕' [자막뉴스]",
+      "published": "2026-12-20 13:15",
+      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WYnZkNVk1N3BydFBxdFpwSF9hUVJhTmtzdWJ2dC1CT0R6MnpubkhROS1rS1JGTGZMcGUtS0R2UF9RZkNaUGRJUk9seFVpQmJfMHdDbmI5WEV6SDVjMkE?oc=5"
     },
     {
-      "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마",
-      "published": "2026-12-20 05:43",
-      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zeVpYSW8wb0VQeHNzcTdVd0o3a19XM1pxbDU0cERXUHc5VS1UT0N3cHpMU0xlS2pDbVc3QVJoMDk2cDlzTmJSdFJCVGZZSUI5VzZXRk1paWdVQ2JVMEp3cG5udHF0MVVIMVM0RnZyRHZfWXZ4?oc=5"
+      "title": "스타트업의 '셰르파' 자처한 한투… \"금융 통한 사회적 가치 창출\"",
+      "published": "2026-12-21 04:30",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xYTY1VGtMMEtibFRqQkRpWWZxdUZ0emFMa3A2YUJrMXBxNDdWV01DYmZKSFBjRmoyd24yYnhHY2lQdTlBQnBQZ0NBNVRDUFNJbjNBWkNHMTdSM0ZON0kzWFZ2YTZBLVMzQ1g0aVl30gFzQVVfeXFMT3BPblY4b3RFTDZCZnpCdGZ5NFRJUjBjUnpvTURVUXQ5ZWlnUUJ2Q1VFdXpzNGk4bFNZN19ES2M3S3pXREQ1VDZXN185VDI4MV8tUW1VTXI1SHMtZVNqLWstZ0h0OHE2Y0p0S0d2QkZSSkUyNA?oc=5"
     },
     {
-      "title": "트럼프는 적자 타령, 한국은 100억 달러 투자…동맹의 엇갈린 셈법",
-      "published": "2026-12-19 13:44",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SV2o4NlVvSzVkWHdjSnp4cHM0U3U1T2VVR2lNU3FXeEozTy1abmRHZ1ZUbklQNkFnUFMtMFJQazB0eWJyYnF2RTNRVEV5N0VGX05sa1gwSzUzVUFXVm1Tal9LeDktNzBTanc?oc=5"
+      "title": "마러라고, 반도체 흑자의 역설…삼성·SK 1770억달러 카드",
+      "published": "2026-12-20 13:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LaC1xUjBFZHRDT3E3b2xHVklXN1ZlSlQ3bDlnLWhfQWVBaDVadmJ2Z1o1WTQ0SHJKNTZWNm1fOVoyOVd2d2hYc2g3ak40aklSR1Y3SGk5S2xOQ3E2ZXJXQk9BeFphTDR1RlE?oc=5"
     },
     {
-      "title": "“LNG 공급망 전반서 새는 메탄, 체계적 모니터링으로 잡아야”",
-      "published": "2026-12-19 09:10",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wMllxUUtfdmJxelBGa0FSR09BWVdaOFg4SjdkdXFzMDlPQzFJckZBT0lFOFBmQnpTVlJjQXQyYzM0QlpvRTJ3RUxDM09xTzlEQmdmVWFKMUNPcXgxRHc?oc=5"
+      "title": "\"아이유가 입어도 안 사요\"…톱스타 등산복 광고 사라지는 이유 [강윤지의 유통체크인]",
+      "published": "2026-12-21 06:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TTlJsbzJ3T2ZyVS1YOExVemYzMHh4RTgwc3M4Z28zb1lZTk1QanAwN3ZBWjZBbENVUEN3NEV3ZjRBckZ2M1lFdmZnWjlkd0N1MWx6S25fMW9Ydw?oc=5"
     },
     {
-      "title": "제주도, 겨울을 관광자원으로 바꾸다… 한라산 눈꽃이 여는 새로운 지역경제의 길",
-      "published": "2026-12-19 15:16",
-      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1WTVoSzZheE1kN0d2cVI0b2VMT2ZjalV5OC1qUkV6V1FsRDB3d3p6OGQ2SjhRcmVaOUZONklGbnhJTVA1b3V6aUFFVGJrVV9Oa1gyLVdUaVRIQ3lMQzNSUE93?oc=5"
+      "title": "'반도체 천수답 경제' 또 확인해 준 한미 증시 … 美 산타랠리에도 韓 주춤",
+      "published": "2026-12-20 10:05",
+      "source_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tUkdYem9IdnkxeUF6MDhlZ3hKTXZNdkRVVmo5RkJFR1h3Tm0tMF9aaEl2Mkx0bGFWUDVyVG5IWF9ldktFTXZDaXF2VThBaEFYWmNrZzZhenlwQnRiYV9HNi1oODN2NURhamx6dXFVNmRvYkhTdTd0V0NFVdIBgAFBVV95cUxOWWR0Y2hoSno2U1hEcTdiRk16UXlOMFA1X1hzMjE0QjU5QUZhUWJ5UnBVTjF6NkZRYWRDNi1hLURySkU2anJFcnVDTnV1cW1CdDY1NG02TzdzY2dLRTlORXUxeEctNVZwejdBUW9KSE1pSEU1M2NULVBrZlZ5eEp2Qw?oc=5"
     },
     {
-      "title": "전국 휘발유 1833.5원…31주째 하락",
-      "published": "2026-12-19 22:17",
-      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTYXZZTUE3ZUEtN0h5eWVUMmg0MzlYSnV4WllWTUJGc29TSkdRWmNUcFZBY0kyanl1M2hvV19UVWFTLUk4NDZTNF96emZDY3JMTGcyaFJLMmZHTE85NnpQU2thTndralZZWUJpMGl0Zw?oc=5"
+      "title": "\"전문가가 알아서 굴려준다\"…퇴직연금 '운용 경쟁' 시대 [김연지의 연금빌드업]",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zY3VVQ19mSmhrRExxamhubzJFd25IdWVaY1JoeTNXSHhGVGV2SHdubXZNN1RTWG9qa0tEc2tFYUlIeHN0cFA1QWtvWVFST0dOYmFLdHhfTm1HQQ?oc=5"
     },
     {
-      "title": "李대통령 “우리 스스로 대한민국 방어할 것”...트럼프와 전작권 전환 논의",
-      "published": "2026-12-19 08:51",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55TklBMVdaTlQ3dHV2S2g4X1FQUnhxSXNZMng3WHZ2Q1Biem9ya1dQa3pjdG1CN19VYVNFZFZYRy1VVndDQ01ERkF1aXdLUXIycmtPU3VFb1VHbEZIdV91WmZyVmZicnc?oc=5"
+      "title": "HBM 미세결함 잡는 '테라헤르츠'가 뜬다",
+      "published": "2026-12-20 17:59",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kTEo4bkx1QWZHWGhHcWs3cG1MaHJQLXZrMTA0aGNMcEhWdUZKTWdsLVRudXJVaXoxU3MtOHRMNUVuVFV3c1BVUHkySFFDQlQzOWllV3h1alBlQQ?oc=5"
     },
     {
-      "title": "[주간증시분석] 코스피 4,800선 추락에서 5,150선 회복…산타랠리의 조건은?",
-      "published": "2026-12-19 15:47",
-      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSQkUzdkFSMWVjYkZMdW41cXN5ZXdYVm44dFFvRE5XVi0zVVczZDR4VXNlTnc5cjhkN0E1djdqTzgyWElWOE4xV2l5MXdCejNSVWJjVTFFQjd0Z2lKN2dTN2ZmYXBKdzN0akFkSEhwdw?oc=5"
+      "title": "홍현지 '스크린 챔피언'…골프존 차이나 첫 정상",
+      "published": "2026-12-20 20:35",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xNEpEQ0pPUk5VbGozMXJMSU1fTWZYbmhLNkVNSjdrdGhUMFdQSHFlR0FTenAxdGJWdlFKTmphTXRja0NLRUI3aEtqaHUxeUI2TXlJQ0xtdy1NUQ?oc=5"
     },
     {
-      "title": "한미 정상회담 성과 놓고 여야 공방...“동맹 내실 강화” vs “경제·안보 부담만 키워”",
-      "published": "2026-12-19 20:13",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Lb09DZFFBd3FIUy1tMms2RTBySldUanVwRVY1QWU3ODZtV19EUHVCRnVJS3pvRnZUellncEZQUkd4d09Fblk5UG5ETmpyRmpvUVFIREFsWFlaRzlISmRLcUE2WXVUYXc?oc=5"
+      "title": "\"한국 스벅에서만 판대\"…사흘 만에 15만잔 불티",
+      "published": "2026-12-20 10:25",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VYW00QUZ2TlZtZjg4azZ5NDhrQlBJSmU4aW1xZVFqemhNUENKMzZRbzE4WnlJSWN5UjgzUmVtT1c3aFl5RDdyV3Z6SlphZ2RzS3JJcWoyX0Nfdw?oc=5"
     },
     {
-      "title": "테슬라 감독형 자율주행 EU 승인 임박…국내 중국산 적용은 별도 인증",
-      "published": "2026-12-20 08:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42cGlsWVB5QjdqM0duOWdXc2UzSWd0SlR3NmQ1ZkphVWphdlFNNEFScm9kNjdpRlg3ZHhBRW1HTFUxQkxDb3k2REFhT2ZsSmtyTjk4YXBHcUdxdUlXanlhb3hPTW0?oc=5"
+      "title": "갈길 먼 한국 AI보안…MS 특허 절반도 안돼",
+      "published": "2026-12-20 17:16",
+      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mU21rUXFZOHJIal8xY0NLT3c3VTFWNDNVYXBrTDdfRkpWTnhHX1BBWlA5VV9ZdENpdHo2TmxpbFVlQkZjTUVXc28zRWhhUQ?oc=5"
     },
     {
-      "title": "한은 간부 \"지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울\"",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41dlZULXZMZjFEZl9nLUNaNFBBT3Z5cTV2WHhWWlFjeUozSkRkZlJKazhLMUx5NUJPb3JsWEpNNFUyOXNnMnBOckVQem1wbE0yaEZzc25Pc2JtbVHSAWBBVV95cUxQdDVsOUt0OHZKcTFfZ0diTWs5WjNocEdfbnVYTmNFal9FdjNHdy1oUkw5akRZY3N2angwaFJEdDVINjJOMmg3MDhQNm9mLVc5S3M5MFJmWXktQlRzSnJ0dGY?oc=5"
+      "title": "美국무회의가 랩 배틀? 뮤지컬 '해밀턴' 국내 상륙",
+      "published": "2026-12-20 09:35",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByWGVlbXByOVJzZXpOaVY5cTU3dDN5LUpQOHkzZmhMOFhUV2M0Q1RGS29nS2lvMHBCb1haekhKQ29HejlNYXdTcmR3MlBNR1ZHU0t4ZElFSGl1QQ?oc=5"
     },
     {
-      "title": "日 금리 1.5%에도 엔캐리 청산 없었다…미일 금리차 여전",
-      "published": "2026-12-19 10:12",
-      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9keXl1LW9sWXVvVFMtLWd5S2RaeGlrOG41V3djYzB2VVV1OW0xcTdtV0dHRjI4SWNaRGNMcUNKSE1YVlBvMmlxNFJVMkppdzRjVVHSAVNBVV95cUxQUmJSQkZQckVBRzU0aDFZSkk1SVRHTk9lZThreTY0WGlWVl9YejJKbDJJR0NlNW9aXzFOUkVlX3NWQWpFM3p1N1VDR0pNelRja1c4UQ?oc=5"
+      "title": "기술유출범 ‘대우’ 이 정도였나...수십년 개발한 기술 빼돌려도 집행유예",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rZEZlZ3Z6M3hXQ05vbEdaTTdCajVOc1RwMnNJRHdISmFlWGZ1NnhGeUhpczBKeDRkUUVzbjl3aWdTU0h4VE1wNGxJZUhQdU9IdndOMG9B?oc=5"
     },
     {
-      "title": "李대통령 \"우리 스스로 방어해야\"…트럼프는 '미군 철수' 엄포",
-      "published": "2026-12-19 12:04",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KeVo1ZmhINFVoT29CYkZ5a1Q1VWc0SzIxOG1YcU52enZDeHMtTDZiZ043c3NFMWlZNzhfZWlQOHlJdVFDdjZJZ2pMTXFGVnFILWRnU05jZUQyQQ?oc=5"
+      "title": "메모리 공급 부족의 나비효과…국내 반도체주 투자 셈법 달라졌다",
+      "published": "2026-12-21 00:05",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qVU9WcGNVb2FndFlKU3kyQzM3Q0VSLUNfT0pGMjdkVnpleEV2MmxLVkNGNWV3WWhwNGpHdnZWOG5uV2tneVpYODlENi1nUVhuNjRjaUhSN3pOZGFTTFNpMTNlQ0hoMTVqVGtsNDdjYXlLVmvSAXdBVV95cUxOeWREaWdOdng3QW1KNXNxQTFMOThPQUU2S0JXLVgwUFFoQWhRSmJKdFFBcnU1NFBUMk81NEhLdEY1RGZmTFh0SVVhWlJsTkZObHo5RnZPN3BCNXdiTXgtdW5tcEY3aVhmSHBtRm05eWo2eFlsRVktRQ?oc=5"
     },
     {
-      "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZVQ3eXdKbVVkOUFDZzRjUkE5dkozY3lNaTJFLXptZkljZ1AzenpKMFZseGlyR3I4YWliZzZXUV9lblBGeHdPbFJtMk5iVmVpTml0dmV2aHpSM291TTQ4R2xxU25YNGF1QmZGQVJtdTFhOWZt?oc=5"
+      "title": "자금 해외서 끌어오는 日 기업…외화채 발행액 국내채의 1.5배",
+      "published": "2026-12-20 11:36",
+      "source_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nbWJmSjBCTUkyYjUxZnQwLUd0RUE0OFZuclJmWDBfNHBpaV9nRVhkMXRITWRLS0lVd3BIT1YtTXl0bnFkRDU3akFIMGRXbXln?oc=5"
     },
     {
-      "title": "한국로봇융합연구원 본원 포항 이전·신축 MOU 체결",
-      "published": "2026-12-20 00:46",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUTZKencza2Z0cGtMY1M0X0h6d0VYUG1rTjNPRVJvLVIwbTA0QWlvd3o4RHNpRmRfUlRKZWdOdkl4SjNZc29QY0lmVUtjMEFpUU1RNWFpQnBNbTB5b1ZSUTJvcEpXRDI4dGc?oc=5"
+      "title": "트럼프가 콕 집은 '900억달러'…그의 계산서에서 빠진 5가지",
+      "published": "2026-12-20 11:04",
+      "source_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lVlNpbW1pcUtjc1d1U1piQlB2VE1wZWl3Rnd0NmJ6TDE4YmxDd28weDFPbGo5ZG5NM3lZQzZ2cEljZlBlV0xtR1AzNksyemRq?oc=5"
     },
     {
-      "title": "박주미·한가인이 아시아나에 작별 인사를 건넨 이유 [김소연의 얼굴전략]",
-      "published": "2026-12-19 13:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xTEhraHU1b0tUak90a2RKQ0ZOaFozeUVoWlZPQTJtVkt2UUZkaEpWbXd6VDY5b3NmRUVnek9rZGtaUWhLcllwM0I5alFSTnA4Snhual9PUDc0QQ?oc=5"
+      "title": "한국경영학회, 창립 70주년 기념식 22일···최정일 회장 “선학들 소명과 도전정신 되새겨야”",
+      "published": "2026-12-20 11:36",
+      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lTDNjcno2SVgxU1NPMW1odnFrMmo3eVdCVVdYckY4azRwZ001LWtsV2VNWFF1R1JZRzBfRGRZQ0JILVBlYlBMaGN0TWlEZTFvSmlCbzctd0ZtODJGcWRB0gFfQVVfeXFMTmVMM2NyejZJWDFTU08xbWh2cWsyajd5V0JVV1hyRjhrNHBnTTUta2xXZU1YUXVHUllHMF9EZFlDQkgtUGViUExoY3RNaURlMW9KaUJvNy13Rm04MkZxZEE?oc=5"
     },
     {
-      "title": "\"부부라도 성관계 의무 없어\"…프랑스, 민법 개정안 통과",
-      "published": "2026-12-19 13:39",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaNHIycjQzYURxOXpoUUVzYnpUX2luaVlXNWpMR2Q2Rm1pTVNzSFdJWkVSMXJaNmh3cDJLQzlTZkpwZ1c1X1M4c1JVQTNwZXJGTlVjNXYydnV3dw?oc=5"
+      "title": "골프존 10억 돈잔치…그늘진 골목 스크린 점주들",
+      "published": "2026-12-21 08:35",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NSzZmV1pjOVhDZVFrRW81R1lZOVlDVEw1OGxOX1UwU0NsT0h5cUk2dXJWR0xMX2ZxRzFfRGk0YnBvSkc1bXlfQlNpNmtLZlRGaUNraW9FRjQ5N0JVX25hM0EzeDAtQURU?oc=5"
     },
     {
-      "title": "트럼프에 또 '황금빛 선물'…李대통령, 이번엔 국산 골프채",
-      "published": "2026-12-19 14:37",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84YjhHOEpoOU5Ub2tpLTAzUV8teURWZXA3UkVwdW5PUzhSanRKSXJnNkRuOTdaTVlMN2xSUkVIWGtCRmV3VUpZNmtaVXhKV2ZUeEgyYWI4OXNNUQ?oc=5"
+      "title": "세종 경제단체들 한은 세종 이전 촉구…환영 입장 밝혀",
+      "published": "2026-12-20 18:12",
+      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pTlBHaUNNcWZNUFU1S1BNTE1HOFNFNzVKY0JzeVVRWThEdGU5bnA0R0p6c2t6ZDd2TkszQ1htS2o5WFNpeTUxd1l6Yw?oc=5"
     },
     {
-      "title": "세계로 뻗는 K콘텐츠…국내 제작·유통 기반은 '흔들'",
-      "published": "2026-12-19 10:19",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PRjNMQUktX0NYaHpsVXFHRmhpMl8zMFE1VW1fSWVqcTVYa3NMeTJuR2lVRnBLVi1KRWRlQkszUF9VMUxkcjNFNWdmM2JSMTNlM0U5ZTdsbmZtM1Y2N0VCdFo5dzU?oc=5"
+      "title": "김민석 “당론 위배· 해당행위 기강 바로잡겠다”",
+      "published": "2026-12-20 11:35",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZSkowZWNOMWo3T3JXU0JneHo5QVJOZkMxWFFoelNTUzRNNjVOUlhacXo1dGlRVzJrZ2RjMi1hYXJoOFdYQmcycGE5bkpMWjJneVFPYmJWd2lDZw?oc=5"
     },
     {
-      "title": "진주에 국내 첫 ‘AAV 실증센터’ 개소… 내년 1월 가동",
-      "published": "2026-12-19 16:16",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xYlVVT2hDS2dBcS1tZUJzZWc1aEplaXVGc0JyLTBvZ3hwMVE0Snl4cDRRaXdEZ1lGajMxeFJlcTU5ZUZ0SFdzRmFhR19zZks3VUMyQmM5TGVBbmpMTUh2b2psRml1djdLWUdsctIBcEFVX3lxTE4zRTdkd3YtSWR4c01mbmctQU1sZkhWRWhiOUxXTVBZcXpyQ2JMWHhTa2tobnh2Vk1oa2NnSFZaRDhILVRWQXFrY2xObnlFVVpsLUV5Y2tNX09CY196WVBZcXYzM0tXaHpfQV9hNHhoV2g?oc=5"
+      "title": "로보택시 패권 경쟁 격화…韓 ‘추격의 골든타임’",
+      "published": "2026-12-20 13:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwRHpXU2gxd2tFS2FUaDNWbmVVNkF2aFExb1R3T3RPRmp6N2YwUnl0WUVfalVBUk55VGh0ZEpHUVV4dnVyeFV5T3AtTTlWOXdTQ3dxQm4yR2VsOWNVaVlXcFZOU2Y?oc=5"
     },
     {
-      "title": "李대통령 우리 스스로 방어…한미 경제·안보 협력 논의",
-      "published": "2026-12-19 08:49",
-      "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qRnNsRnkybGdncXJMZXNKOU9XUENUcllCZnlqdmFyYmJOX1BpX2kwZHlzZnVaN0x3TjdTNWh1TnlscVJWcE1uYzFmVXlDU1V3bDF30gFYQVVfeXFMTU1XLXZyd2kyTC1fN1Nsc09iVXZlX1lUb29HeUNpTDROLXFiZGo2REV4dnFocVdub2Q0R21IZ0libEZ4enY5QzVpc0hPQjM5MnZtUzNXUzVzYw?oc=5"
+      "title": "한국가스공사, 저탄소 천연가스 기술로 미래 경쟁력 모색",
+      "published": "2026-12-20 17:12",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xS01xUDdjd0pld2dhRkZPQ21QOEIyNFhGX21BdnFPcmdzNmp1Wkd2UUw1RWUtZ3VNSWtWUGJ5NXpxNUNtRmNQMVJfbVIzUmZ4RTVGRlZyMjBrQkVEMGlLLTJTV3JVV25ySFE?oc=5"
     },
     {
-      "title": "[이슈전망] 반도체·기계수주 증가…내년 설비투자 전망은",
-      "published": "2026-12-19 18:54",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aWlRDSGhCRjQzemNnQUk2MVp1Z3JnRktHODNUcDU4WEF4OXpEZGNkd2lRSklCZXVJMzAwbzB2elhKMUhmRy1IV3VSbVNYVE5kZFhHaG9pRWtlQmJFVVlraldYd1E2eE1BNDVPWA?oc=5"
+      "title": "한국, 글로벌 모바일 네트워크 종합 1위",
+      "published": "2026-12-20 17:06",
+      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PZnF2d2ZUWUFvWTR5T1FWeVBtN1RGb1dyeFBrQXI3bnNFTmNfMDdBYXB2ZzZXdmtyVWpObFNlSWpadm1JbEF1X1pTeUc5VzQ5MXfSAVNBVV95cUxPblp3Z2Z1ZXJVQ29LSXR1cE9tWnhGQ0xERTFoeHdHSkY3N2RHZGt1SzFkWkpTYmFpU3R3bXlnNWJiOUJjY2JLLTVHa0ZNcWdTVjNFVQ?oc=5"
     },
     {
-      "title": "[이슈분석] 설비투자 14.1% 증가…소비 회복은 왜 더딘가",
-      "published": "2026-12-19 18:40",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wc0dmdG9EcTVNTk1Dd0MydGNjcWFiWG9kZVQ5WFNhZ0VFVThfdEpYSzJhbV9jUTYzQ1EzLUh5QnlUTU16TjQxRGkwU3ZuZlFNLUp4aEYxTUwwZ1VSS2x1UGx6d0V4Nmk3UWl2Ug?oc=5"
+      "title": "산타랠리 올까? 다음주 국내증시, 미국증시 전망 (12/21~12/25)",
+      "published": "2026-12-20 11:13",
+      "source_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbC1qZDlJTUNqSzJrbUNmSlFJWm1DMTRlOFMtQ1FZQXI2U19XQzNmQTFSUVNkNnhKRDdTRl9kLVN2WV9VbVZXdWNFTmhYSjdJSVlJSXFiejRuNjVkdV9JalNxc2t0YUtPemQ5eGNBQ3N1cG5HOC16SWdjcVliQmhKNUJpaw?oc=5"
     },
     {
-      "title": "미 증시 급등 후 뒤이은 호실적, 그리고 매도세…진짜 ＇셀 온＇일까 [마켓무버의 국장 힌트]",
-      "published": "2026-12-19 11:14",
-      "source_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzQVZETGkxR2Zhd2Z1RG1xeFg0MDdUZGJrRWhxU0Q1SHJsMllqUnZ0ZkZYTlp1cUVRclYtVHk5VHJwd0Flekh6bjZ2MzBRN0dad2JGVnJIWUg0TFFBd0FHZW1KZm9meXNrZ0VMRV9sa25uUzI5SUVB?oc=5"
+      "title": "기업들 \"핵심기술 해외유출, 경제안보 차원 법체계 마련 필요\"",
+      "published": "2026-12-20 16:34",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3aGlqa1Z6dmRDYng5R3BOOWNfeHlGaTlFQjRkT2pDcURYWV9oLWt4VFNoeFhkLWFCcnhaT0tKRWo3QjlhWDVIa0JtbGdqWmFUQll0R2NiVE93UWtMNEdreGZVNmpvVTFIMzdIUdIBcEFVX3lxTFBTWW55V0NRZ3Vjdlp1RUpYRkVmVTM3WVQ4b1l0WGQweHBobzFuTy1TZDBNWGY0cDA3N2kwSE5QT2NaZWEwb284bHJVam5pX3RYM1ZXenplX0RsSllGYkVWNG82WFpTaVVzSk1SU0w4NFI?oc=5"
     },
     {
-      "title": "딸기에 핀 '곰팡이' 조금 잘라서 먹었는데…'이럴 수가' [건강!톡]",
-      "published": "2026-12-19 15:52",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1keEJjZ0FqRmh2MmNxUkJyUUllWkRDZTVWaERoalFQRUlvZVB3dzc1YlJnckRLMG1IMGlvZFdsdGZDaWtJV3lwakZmNU92NmFWRFY3YmptWk1Pdw?oc=5"
+      "title": "70년 동맹에…또 가혹한 청구서",
+      "published": "2026-12-20 17:39",
+      "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52T0czNUZORDU1SzVkYXFGV2tXT3VmS1NJYnk0dGJaa19pdC1YbklRcVN5b1NwT3ZwSUcyaTU5MzlfSnh5bzhNZkdLOW9vOWljVEFF0gFTQVVfeXFMTnZPRzM1Rk5ENTVLNWRhcUZXa1dPdWZLU0lieTR0YlprX2l0LVhuSVFxU3lvU3BPdnBJRzJpNTkzOV9KeHlvOE1mR0s5b285aWNUQUU?oc=5"
     },
     {
-      "title": "韓美 정상 마러라고 회담...경제·안보 협력 확대와 현안 조율 본격화",
-      "published": "2026-12-19 10:01",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FYzE0VHdGeU5wQVc5LTlYOGZ0bnI4bE1xSWswVVoxRnJ5Y0RNUGZXUi14ZnZoaS1IbkJrUVVaSHlwWlVxWl9ETHYwYjRhSEY4d1JITmNoaDBsak84RVFxekZQU1ZBSEhJcFHSAW5BVV95cUxQS0QydV9JQzhWY3otMVRFMkZMUUdnTnhiOTgyYUJyNnJqeENaQkVvOFg1LXcxazJRbWZUVTl6MUN6Z1owa043YXBGcTdnTldTdnFZOTVibDhCUnRNZm0xRkRUWko5d0hkM1lOV2k0Zw?oc=5"
+      "title": "재개발부터 산업시설까지…진흥기업, 효성중공업과 시너지 주목",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYaXMxZnJLeFRaaUdlUjFWZXF0Wm1sU0lpZko3NFQyZVZVc01VQkpYQ1M2bHdZVU52dmNVVVFZTVRTcFhXQjNoaGE0SG5NVU0yNHlnakhwRDVpSU9rWHlTTDNISlo1Yjc3cVZNT1VCYm5ROGvSAXdBVV95cUxNY2IwV0RIaGhXQ3VsR2RNMnZLYnUxd0t4dlI3Y3FHWGZJVjRvOTRPeFE5dXotYVFTajZFSkFmaFEyVlN4bmduQU5VTHpSYUs4TG56QmVMMEFaQW5DeUFEOXBtYXczWExnaW54SUVJZWZTUW5EaWcxZw?oc=5"
     },
     {
-      "title": "틱톡샵, 내년 3월 한국 출시…중소 브랜드의 손익 주문 뒤 갈린다",
-      "published": "2026-12-19 10:57",
-      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ydjNnakgyS1paMmlBTVZ3VWVrbjN6a2E2cHNONW9KeXFUWW1qNnJIaTdMNlQ5c3dVRndhdjBZWHk5SzU4TGs0T2hrdjJEOVlJb3dXb3FYT1dIdXQ5NWd3eF84VEppQdIBakFVX3lxTE1va01zVEtnRk83eWd0MXdVZTFUMEl0ZkxZMVltbWdNZmp4M1hJQ1V1cnZDc3lZUmtITnMxa0xod2tpcFhyS1ZBTDNqTmFmamJsbFYycmlOTTZvX0g0ZEFTcHBGaFdXb2dndkE?oc=5"
+      "title": "우리은행, 국내 최대 '해남 태양광' 금융주선...5819억원 규모",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rLWxFOUdka0dUZVZnWExwaWtmQ29vVUwzLUQ5SEk0cnJKZHAyNGRlUzN2Q0YybUl6c0ZCOXlaNVR1R0Q0VTR6c1gtcm5QazlwQTAwbDF5VTY1aEFGaXVSMnBRc185ZFQtZk9J0gFvQVVfeXFMUEZpQ2hCQXlvTkN0WEgyVjJxZDBKSGRQWTlIRlJPOURjN01hVWQ4RDBtbjh2SlNDT1RNRGlTNWl0RlhIVE1ySzUyYjhlNzM2YzdRdk0ycW9LUHJhSjNmMlc0TGhFRFphdk9HeWtGeUFj?oc=5"
     },
     {
-      "title": "UFC 13위 “황인수 한국 미들급 넘버원”",
-      "published": "2026-12-19 09:56",
-      "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XaDU5Y2FTenZERWs3M0F4dEUzOXJZTE1yaHdQai1IcDhNcVAzQmxHSkZxbmNadHVGdkhBM1dHX3JzeUtvZ0c3MXZCUUZOQlpqVnVj?oc=5"
+      "title": "[국가전략 시론 ⑨] 대한민국 미래 30년, 세계질서를 선도하는 전략국가로 도약하자",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oamNidmxxSE9vODlCOGZfTXN0ZWdoRENRNGFCMUVCaHpNaWZNOGJtakVZSmpBZElMb2x5emVvQXpJRk5ERkxIMF9MZXFjUkhKczhUdzd6UkFBU25lTlZrZ0VDNTl4UjBteS1j0gFvQVVfeXFMT3B6d1loSlhmVndyeWt4Q1FlUnhhWlRkQ2QxZVhzbjl6blQ1RGtfT3hBOWtwcTliaGd1TUszOTluZHI1bmxfXzZOWkVidFl1M3Q1YlJTWU52cUV2Vjlja0JoRUpoQUxkaE1ocU9FS0I4?oc=5"
     },
     {
-      "title": "라이나생명, 국내 보험사 최초 AI 비서 피클과 맞손",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Lc3lrVVpsd29WTzRyNmxNRGdETTY3ZEFXc3Uxc2FwSFBUc0xpdmtXaHRKN1c3SEhleTZQbXZ2TTBJRHpTMlhsaXJFYUgxUGZxalo0bGQyWnJxQdIBWEFVX3lxTE1HV1M4WnVxTWRTSlVSUmlqZHdkLS14LXhSQUF6b2FwcWFRR1FsMUhRMm5rbzhTUzdfS1VNd2RLZjRnSnplRmoybk4yYmNfbDdnZ19OVF9jTHY?oc=5"
+      "title": "SK하이닉스에 전기 공급할 국내 최대 육상 태양광 발전단지, 우리은행이 5819억 원 금융주선",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2VHhySWduUVBTNEdXWFFuMDlOLUJHSWtvcmNwQ0wzc2VDRnRyNDc2bzVQamFfX1hTOHBaQk4teFp5dThVcmtBaDgzUjVROUNTMmFtS1FlVQ?oc=5"
     },
     {
-      "title": "[뉴스분석:공공기관 이전 전망] 숫자보다 알짜가 와야 한다",
-      "published": "2026-12-19 16:54",
-      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiMGo1aEI2TEdEbnVQWXBDaTY3aE96OU5xejFqM0NreGFJT2FnZ3JtZGNRY19uM1ZMZUx0OG9aYm0zdWNrZi1PTnJZUy1Bdm8wZ0diLTNlWXpCanFMMV9fR09kdC1uT2MzdVllNDFR?oc=5"
+      "title": "국내 33개·해외 19개 법인…녹십자홀딩스, 글로벌 바이오 사업망 구축",
+      "published": "2026-12-20 16:26",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZOHRFZjB0RG5wNHRQSTBVcTlqU0p1RkNKYW92UTdLZVpmMloyZ2w3U2M2REgyVEM2Q1J3bjRhTWlROHV2VWQwemhodHphWTlkX0tmTFVJdWdiV21DTjY5YVZqaFpwZEpQc3AwZU1IQWpNR0XSAXdBVV95cUxPT08zUS1yVVZ2TU5Rblh5VzhHWElaWHhjX1E5LWw4SVZOZ0ZDTDFqaW1ucEt2TW1RVXN1TlJ6YkI1enlvYkY5bzZ0Ri02Mkt0U1pFUEFaNmxjVW5hb0d2ZnktT294SFA3VnNmMkExazB3YmptVDIzUQ?oc=5"
     },
     {
-      "title": "李 대통령 “트럼프 위대한 리더십에 美 경제 살아나…미국 협조로 韓 경제·안보 안정”",
-      "published": "2026-12-19 09:35",
-      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkZXRDc4RG1jcjdBSnU0N0NRQjN5VFpSVklocFN2VTF5UlVXTHAyb21uU1FzalZFQjVvbXlxT05hOXp4UzZFSlNVSE9tb2kyZkNWMG1FR3BXekFROHRrVkstX1RkXzJ5c0thSzFxWmRPZVYxakZLN3llQ0R1NWhZU084VGZFUFA0T3QwTzBYemRzZmt6WEd0TUVYeE9WZw?oc=5"
+      "title": "한국은행 지방 이전 논의에 대한 세종시 입장 발표",
+      "published": "2026-12-20 12:06",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HdFkyMmc2U2VIOUZYUzJVRENVTi05VFE1U1kyZFZDeHU1Q1FoVFJ6ODJtR3JZRUc2THRTUkd0UjlvdkNhdVZkTlRlRG9RVWZnX2FrNURNc3ZPd21HUG84Y2NjQ0hRcDV6XzdCNnFR?oc=5"
     },
     {
-      "title": "제주도, 마사회 본사 유치에 파격 인센티브…레저세 감면·임직원 정착 지원",
-      "published": "2026-12-19 12:43",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DRjM3ei1tS2M5eEc0dkpPMnNCekoyYVUxRWRBalZCR05EU1lfa2NNQ202VjJnVFU1WXFlaEhnMEtLXzdIbUtCYzR4dklUN1hGb3JOOVBEcC03c2JjOWJkU3pZNENYMno0MExN0gFuQVVfeXFMTkVDZnJHSjBtSDNaS0loTG1PUmt6cVI4bldldkpPVTV3d2ZoUmp0MFJRRGVHYjJZUVpmLU9YSjA5R0hvaGdPclJYSkxzVmlJWUdKSFdSOFc0V3FjYk8taG16dVkxRzhFNk1LSU1KTUE?oc=5"
+      "title": "서울경제진흥원·한국장애인고용공단, 청년 장애인 AI 교육·취업 지원 협약",
+      "published": "2026-12-20 10:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PQTVCZHdweUNISE5vOVVoQ2JXLTZIbjFMZmVCTzBFT0VxMkZDVHBTdzRCZ2pkQkJuUFN5TjJST1RTWTY2U0tuT0VaRWNHVU9R?oc=5"
     },
     {
-      "title": "불매운동에 휘청였던 유니클로…한국서 2조 잭팟",
-      "published": "2026-12-19 09:20",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRcXZWTmdrUEFDZ1BhU3Z3RWhXSjluYkJ5ZmVzSkNhSzlOakZKMGk3d1lBV1FoVmJpbzcyTTVxc0E1MmtnelJqa0xGTE12WWtPcjFRa05zR0kwUng5MXlhNFdRRnBoT0JHTUpn0gFvQVVfeXFMTUJBbVlod3ZPMFVOcEwxMEFhWDFad1MxQ0FxY3BYZXd3aVNuVlNSd3pJakhWM29PQno4Snp3RzViWW1HNGVNak9vOERJOTViZk95N2hPam15STRjcWRMYWpLcHFnQnhHaEJ5WnJEYkJF?oc=5"
+      "title": "북한이 통일을 두려워할수록 대한민국은 통일을 준비해야 한다 [미래논단]",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLQ01SQ1JkS3FtSDY4OHZiN3BaOEJKNExGTmFMQm04T0MxcXZUZjdDRDJEejYzZkJxU0oxLXNGMTFBckhTajE0UlFqZEhPNEc4YnFmTm5YaXVxbTdwQnR2LXdWWlZlc2h2WjNicHdkTQ?oc=5"
     },
     {
-      "title": "조상호 세종시장, “한국은행 지방 이전...그 최적지가 왜 행정수도 세종” 입장 밝혀",
-      "published": "2026-12-19 08:43",
-      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Jci1LUERWa0JDZWdGbmg1Nkh6cEhQT2VwTmhQTGZtaGdKNU91aENJdWJCazFHQWJMQUVRRHFSeVA0SkdLdDgyekR0OFV2NjBNYjRQYlpMQWp2U3JXVDFxWTNB?oc=5"
+      "title": "[수산 경제] 코미팜 수산 사업부, 유망 특허 기술 대상 국가 지식재산 위원장 상 수상",
+      "published": "2026-12-20 09:53",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TUUVITVhNR2VSVlJtRFJPa3NQRktYdWJqeDB2MjZrd3I5QS1hYW1qbUZ6SnZ5X1luRGEyWFhscmxoQTFOVWRWNW81NDU0M3RfSUhteHdyVm9iNElOXzlTa015dGNLSXBmYWI00gFvQVVfeXFMTVAtelBqbGFhajNWVEh2dzl0b0pteldnNVB0UklMRGd5WTV4WEU4NXFMZklIcnNTa3FleTQzeFB4Z2RKck5ta2w2anpGZENHaGN1bDhqbHp2Y3pHb0g0OGh2eVpHcjdLSkczQlBsTnZV?oc=5"
     },
     {
-      "title": "[아주경제 오늘의 뉴스 종합] 트럼프 적자 시정 안 되면 미군 떠날 수도…마러라고서 주한미군 철수 시사 外",
-      "published": "2026-12-19 21:20",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aTm9kNVdrc0h2OFpBTHJwUzdKdDdkRG4zWmJ0NGR4VEZaVUg3VFB1VXRTU1l2ZGFOQzVnNnptR2pUVU9iZWp4TGUxYndMd2ZsMk5GdXloTnBEQdIBWEFVX3lxTE0yUXpfYlBDNzh1MnpkNnYxLXFwZGJPNEdZcWF2ZkNLc1RUeDBkZkJfVkdWbHJFck94bndEbGdPR3pvYXhXNWlyVjBFSUFncTRSemRVXzBPYmg?oc=5"
+      "title": "국내 시장은 2027년까지 14% 성장을 목표로 하고 있습니다.",
+      "published": "2026-12-20 22:48",
+      "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaUNyWDhORTJXbmt1YkEzbzNzWnFlNnpQRHFVS21tWUNseVZoTlNuRVliUmtfcUxaMU04b19UbUE5cVQydWhQZGlVNW9nTG1FWnQtOVlmMTh6U3ZRS0U4UGE3OG93ejlGU0JRS19waEc4b0lMWnZDN2prc1BIeGxRMnJ5MGFFcUZ3SlRFTA?oc=5"
     },
     {
-      "title": "트럼프, 무역적자 해결 못하면 주한미군 철수, 李 대통령 \"한국 스스로 방어",
-      "published": "2026-12-19 13:05",
-      "source_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VWHNyVV96dmdBVy1sWDdPUW1jUlJWa3MtdVlNcV9NNkFwTWdKSUNwNDJYOEFkU1lkQk9yb3Z6MVpxTjVxaHBEYlhn?oc=5"
+      "title": "국내 주요 기업 보안 담당자 전원 “핵심기술 유출, 경제안보 차원서 대응해야”",
+      "published": "2026-12-20 12:07",
+      "source_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFNNT29MT19jcW9RY2tvb2h6dlV0Wk9WY1lILTZTTFROX2JjX20yTS1vbmhpV1d0OUV4R0dCeTVoZTVBUW5JWGlxRkp2QTI2OVpLRGttYndRVzVvUElTdWdyTGtsZ3RTX0F2RElfcWp3OS1uRFJTb3VlanlGamVXYlc1YUtuUW1OTzJtbXZyRkRvbDNJWFFYaHlCc1gwVUpiTVE1UFpOWQ?oc=5"
     },
     {
-      "title": "펫꼬뺑이, 2027년 천연 탈취제 양산 목표…국내,해외 총판 모집",
-      "published": "2026-12-19 17:33",
-      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DMVY1ZV9wN2hSWmtGNmkwc2tQWEsxOTI4OXF3aWExYVBXMUJQU2F1V18ycm01eFpSUlUzZEtkN1d3eDhFNFJHU0M3Z3dTaUdlbGU4TDhUbXFWNkJqNFhrX05uazVDcjdsVlVlVlh3?oc=5"
+      "title": "경제 뉴스: 설 연휴 항공권 부족 현상 심화, 베트남 지수 하락.",
+      "published": "2026-12-20 18:52",
+      "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa0hPLXJHY1VWeS1hbFl1UGlHOHhNdWJLVjdtRW9lQ3JTa214SUcyQ2Y3d2ZOQ1UzY3RQRVZ3d2htNVRSdW4xajBDeUF2TE1hckVQS2QzUVFPR1VBQUxVNzZBRmhpR21DWUxGWTlnTWdNYXhmTWhBUzJKNTdIOXFmdmFHMFQ1UGpKZFVUUHZR?oc=5"
     },
     {
-      "title": "코스피 주간 1.7% 올라 5,150선…외국인 11거래일 연속 '팔자'",
-      "published": "2026-12-19 15:32",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GV3BqLUVUWjgwcVZ1Y2VFYVJqZ0tJNUg1RzZQdTRVMlp0amZaWEV4d1ZtdmVFQWEzbTRtaTJicVI1cTlhTDBaa19ISXN2TzJYUENUMm4zOG1VUUJGZkVyd2RUazBhelNC?oc=5"
+      "title": "우리은행, 국내 최대 해남 태양광 발전사업 5819억원 금융주선 완료",
+      "published": "2026-12-20 09:36",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iVDF0V1hZYkZXNmtjX3Z2eGtoZ0d0dzN6Y2ZIVnM2SHA2WU12RWxiRXQtQ1hDSVFGMjV4eWZvdjJTaWN4TjU4cm1sVEE2UmpBdDZiOXVTTVdDVmszXzNqTDN3ZzYwemNYa0JlQVBR?oc=5"
     },
     {
-      "title": "정부 2027년 경제정책방향 발표…한은 금융안정 점검",
-      "published": "2026-12-19 10:15",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nUFdYOVk4QnBDRDE5OGNleU5md2p6TFRCME1OTXRpdGZVWElPVVl4VGh2bWdSM2hOWExlcF92WUtRM1dFN0hiWDFvNA?oc=5"
+      "title": "[기 기자의 대한민국 권력 읽기②] 한국은행은 왜 세종시로 가야 하는가? 균형발전인가, 경제 권력의 재편인가?",
+      "published": "2026-12-20 09:54",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LVEhRXzdiTzZKaElWX1FwUFNvaVB5dUhQQk51dTRVVWsteUlwU0xybDJjdi04eHRaNHdzMkRzTng5NjVwTWRiUUdZM01aWmF2SXFudlVJeGtaVmdOcEVxZnlYTzNlaVY2Sl93?oc=5"
     },
     {
-      "title": "전국 기름값 31주 연속 하락…휘발유 1833.5원",
-      "published": "2026-12-19 13:29",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxNHUxSUpBcHVKVDdZdkEydUg4ZU1ZVGNock5CT0tfZEx1bHM3MzNHTFZoMUZTb293M1Ziemg2OFFnTkFrX2pMa054U2lGSm40anJwMlh5UDgwRG5xcHQwSXdCWjBpSFpiMHRB?oc=5"
+      "title": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구",
+      "published": "2026-12-21 06:03",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QUmFXUXdqQVJIY1JzOGdfWllaWjc1LW5ySmtmcU1ZSDZYOUMxa3JRSm9SdlZNNWhsVGVBaU82OUQ2NnhDQU5TcW9TX1pyeEFmLXI0WUxBVWctUFFTWi1tT2pZU2hjdXp4bFRr?oc=5"
     },
     {
-      "title": "국내 후원과 서울 청소년의 손길로… 미지센터 ‘희망UP!’ 국제 나눔 프로그램",
-      "published": "2026-12-19 15:45",
-      "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ENXU3amxDYlgwQkhZYnhVOGFKdG50NFhCaENFdEswdkFkRmJkTGZzdnhPZTM2RHZQMEYzbUdoQXJqM1Q1SzVsRFZHVmpVYTJYeDZ3R2RaQTR5bEhRdUhuV3hYNGNnWVJGTzEwYTJpUjJXbkVKY0E?oc=5"
+      "title": "[시평] 대한민국 에너지 기업의 새로운 기회는 개발도상국이다",
+      "published": "2026-12-21 07:40",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OdC1zcXprME5mVy1xcm5HZS12ZHVyMTA4RXhIU0oxUWRfQkRMZEZyeWc0WUN5ZEpqbGV5aUJwU0s3S0x1bHc2dU9pV05Oa1JxdnYtNVNMVHBBd0swS096bWRHSDVDNlhYZm1GUg?oc=5"
     },
     {
-      "title": "李대통령 \"대한민국 방어는 스스로 책임\"...전작권 전환 논의 예고",
-      "published": "2026-12-19 13:40",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ca19iZnpVUHpZdC1DNlIyMWxxLTc3Wng0LThWWHNrVWRsRk44cjRCOGNQR1llMHItb19yWExibFZkOXNiUldXV0pKdGJPOUdWU1V4cE1KZ0RrVE1CYkg3RmhhQWJkbmhtUDVKdVNUNURwUQ?oc=5"
+      "title": "[제21회 유망특허기술대상] “한국 산업계의 목소리를 글로벌 IP 정책으로”... KINPA 서태준 사무총장, 산업계 지식재산 경쟁력 강화 부문 대상 수상",
+      "published": "2026-12-21 02:02",
+      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12SXRSSUh2Tk53R3c0M2JtZzNJMVhVcHRGcUNJWWx0OHBiTVZ4bDNydV9CbVRVTHdWX0hLR2JDbDBCSjF6SE42MA?oc=5"
     },
     {
-      "title": "기후에너지환경부 소속 국립생물자원관...제주 바닷가서 \"두더지게 \"국내 첫 발견",
-      "published": "2026-12-19 09:45",
-      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpQkZnTGQ2VW5VYVl5Q0dTSjV0Rk5uWWFkLV9HdVE0Q29YNGVUZ1N3R21tUUlMbTdjaGpZbXVwQ0dDYi13bmYtcHNOMWFuaW1VdXRsRzBrY01OUkF4RGdONVVuUHpGQQ?oc=5"
+      "title": "美 NRC, 방사성물질 허가 면제 확대…한국 기업 영향은",
+      "published": "2026-12-21 08:43",
+      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdWxuMVY0bU5LZmZKU3RZR2h5T3FWWFYxbmkyQUlZdlNVU3VwRzRUM2FKWkJ4aVp4dVFoQk5qd2VtZWZTQXIxRHRpSm0ySUVlSjNxZG9uTEVncXV4ZDhyZURaMVk?oc=5"
     },
     {
-      "title": "수출 기업 81% \"K-콘텐츠 덕 본다\"…정부 연계 지원은 6%만 이용",
-      "published": "2026-12-20 07:03",
-      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzTlc4ZVd3blFUdWRwczcwaXUxV0hsb0daWnczWTdscDQ1X1NoWE1QUWdidW5ZczRtcmtMdVUxcUZpTzBvY1ptT1Y2TlR2YlFBUnc?oc=5"
+      "title": "[뉴스후] 오픈AI를 다룬 영화 ‘Artificial’, 한국 기업에 남는 AI 책임경영의 질문",
+      "published": "2026-12-20 17:20",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEZ0g2SnZJdTd5QUNJMl83cy1QLWhzZEYtekZEYjI4YWdqLVFROGx4OGk2ZllpTVk5bFpSU1hJOXpVM0JjYUhOeXYtZUdYZ2pBQVhmTllCNGFITU0?oc=5"
     },
     {
-      "title": "[제21회 유망특허기술대상] “한·러 수교 이전부터 한국 기업의 IP를 지켜왔다”... 고로디스키 앤 파트너스, 한국발명진흥회장상 수상",
-      "published": "2026-12-20 02:31",
-      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FRWNLdm0tdGc4aFhLNXlGOVVRblNfQlhBRWdsNThEc2NUZlVyZGNpc1BXMzY1SW5nak4wRWQ1NmI5NFpocUplUA?oc=5"
+      "title": "\"R&D에 돈 쓰다 적자 본 기업…직접 환급제로 숨통 터줘야\"",
+      "published": "2026-12-21 05:00",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOam9jMkpTZ1dCOGI0bnZITUJhalg2b3l1dEh6MWNmUjN6MXUyRmFpVEszRTVaUWgtSzdqVllBeUp3R0MtdWhaRUZyeDVQRkJxSk1FelNTYjA3aldjbVB6N2hkNGxaVWtXVDhxNHA0aDRRZU43bktNQmNkejRyWlUwZQ?oc=5"
     },
     {
-      "title": "도미니카공화국, 1조원대 디지털 인프라 확충…국내 기업 진출 기회",
-      "published": "2026-12-20 00:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fLVE0aXVoUGFKS05WVUxJUWItSkFwejlhR2hOMXlubDlGOXpGa0ZXay04TzEzeTdzUEVOTGtyUjlGMERYN1pYLW5kUmRjel96MEFvSnhCemZlOGRVaDBSU2hCZw?oc=5"
+      "title": "8년간 국내사 25건·다국적사 0건…K-보툴리눔, 이유 있는 무차별 시장 진출",
+      "published": "2026-12-21 05:55",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fNFVEWUNsMU1FV25pQTF0TVNTcEVEbXNxT0pRaWVvTGhScDN2TFM2aG91RVJpX2VyS3pMQ2xQdG1WUXpUS0FKbjFnQmVlcy1XMDJacEVBWmxDOTgxUUcyMDZ2SEpoYlcx?oc=5"
     },
     {
-      "title": "멕시코에서 갑자기 한국화장품 '불티'…\"관세 인하 기대\" 들뜬 기업들",
-      "published": "2026-12-20 03:51",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WjZLTUU4SS1qeHVIRHZqaktrNXR1OThpcVJwU1ZEQllKeUh6VG4tVW80UWpTektUUTFYOVpzcXUzVGFSdklZVEpZbWxRNnk1RDBlLWplRWIzTWRBYUs2d2VGNjJUVDhMc0HSAW9BVV95cUxNZ3RTX3VSTjk4MDlPRkxUTFVsWDRON1EtQnNaRkVMUEIzVEhSQ29ZVjNXTW94OEFIQVdrZHhqN0xDQ2xka01RaGFpVmdYMzlSTXVsdHUyUVg3NVdYb1pBYmV5eXFRR2lnRW5md1h4TEE?oc=5"
+      "title": "美 의회, 바이오시밀러 규제 완화 추진...국내 기업 기회 넓어질까",
+      "published": "2026-12-20 17:43",
+      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMm43UFdLUk9YckRnMmRjNTNZNmlydEhSQUhRMmxMVWUtVWM0OVBVX2Jra3l1TnRtc0lma25BbGJlNXZoNU9rOUVOVmhqSDlWZzNYR3VtRXpRakNaYUE?oc=5"
+    },
+    {
+      "title": "기업 보안 담당자 \"핵심기술 유출 영향 심각…법체계 마련해야\"",
+      "published": "2026-12-20 23:45",
+      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzMlZ6OTg4d3pXY3lZNk55aUNKQzU0T25fdnhOVGYxWmZ1b0k0Q180N0pLS1dOT2hFWnZmeVk1NTBhQldDWDdNaU1ldGpCUlFWMFJsd0pHOHlSclFidmtrTzFB?oc=5"
+    },
+    {
+      "title": "조달청, 해외조달시장 진출 유망기업 112개사 지정",
+      "published": "2026-12-20 20:18",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpYkhiS1haQi1nQ1JKU2Y0RlNtV2tKOFdqU2pTcUh0X0NjM2lIMWJVVGVYazNzRS1hRXg5Z0pYRTdULUFKLUduQThiUjZfUmYxUnJLSkYxb3hZdXdISUE3eF9fRlNxaDhnalE?oc=5"
     },
     {
       "title": "기업 실적 '역대급'이라는데...중소기업 절반 \"올해 어려웠다\"",
-      "published": "2026-12-20 02:50",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBncm9tUHFBUDhFZHJ3YlRLekpXX3EzY2FQb1B2UFJUMzZVcDNZSG43X0diUDlzVEV5Sk1IS3prRW0xVUNhV25sRTRTUDV6VUY4ZGpaU0V5WnRqb3ZCd3c?oc=5"
+      "published": "2026-12-20 10:09",
+      "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Hd2Q3V2JiOHMtcWJ1ZFUxdEtDWGZSMlFaQkZORmpsSS1telM5SzUzVy1kQUdQSlhnaFpwVnNsSTI5Qk1KRU54RkhtV0VhTUZmWTM2RVp1N3g1NVVRVEN2MENaSmtiZXRKQldwc3RsbTlwNXhvd0E?oc=5"
     },
     {
-      "title": "해외 바이어 10곳 전북 방문…국내 식품기업과 수출 상담 60여 건",
-      "published": "2026-12-19 23:03",
-      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BYUoxbWtNYUhMb2FHanIxakNWT0RfLUZRUThZcjc4ZW42bTR2SXpQcy1lZ3ExVWhwb0p1RkJ2VFNiLTZsY2tmZWNoTEhOOTNUd0dlcVZweF9wcWNhRndPdVdmVTdLcWVobVItcGpR?oc=5"
+      "title": "기업 보안 담당자 96% \"핵심 기술 해외 유출 처벌 강화해야\"",
+      "published": "2026-12-20 15:16",
+      "source_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHNwUW5lZkV2eGJYcHBoa3FBdkFlTUpxZC05dmZBNmNjSTZEYlo4aFE1dHk1V3JSc0xqQ2dQX2ktcU1HMFNjUk1tLWlnMEJKd0ZqRVhkYmhLcDhXX2gweGNQWlVyaUU1RV84cWZUM2NaeThPSk1uOE53cjZ2bGV2azZIVUNSb3YxOUNRYVdpQQ?oc=5"
     },
     {
-      "title": "\"한국은 뷰티 실리콘밸리\"…세계 1위 로레알도 K뷰티서 답 찾는다",
-      "published": "2026-12-20 08:10",
-      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ya2llSVkxQmdjalRla09VX2Z4Y2tUejgxVHNUN1ZVc0Y2SFFIQnB5aFlmWVBzRUh1UUlwQ1pCWk41aWd3cllvTE5HSmpGYzB2UFJfSl9NY25kRVJ5LXJn?oc=5"
+      "title": "기업銀 노조, 이전반발 결의대회 열려다 취소",
+      "published": "2026-12-20 19:06",
+      "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUxRWEZEYWZMVURVUU5UdWlmVFdCYVRxMmw1VmtvTHpmN3ozdE9YU25vSWY3cFpDT0RMclNmZlFWSDU4TXg4ZmtaTUVhVDUyOTJvXzlWaU0zdnJjOXZDOGpxQWJMWUdBNUEyd0lySmZCanF6ZEtQck5NUThJM3k1bmk3ZmNuOS1XN3U4R0dR?oc=5"
     },
     {
-      "title": "주이스탄불총영사관, 현지 사회공헌 한국기업 3곳에 감사패",
-      "published": "2026-12-19 18:06",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Fcjd0S0VOLXBWY25vTW1qSkk2SGlraFlXbkxNcUhHaG9GRC1YNEpsaVZiZDIxLXRNWmxVSkw2R084Q016RHBMYW5XRmdtV3pYb2E5dzJGWHdhWlHSAWBBVV95cUxNS2xseFgyVmkwRXRXd3o5MWtKREZXRFozTzdqdmdNRl8yUm5LYTNZNWQwMUxxcjZBT3pYaDVsbW8xc3cyd195MzczZVRJTm9jUjdyaFB1d3Y0c3h3ZzZMTTY?oc=5"
+      "title": "한국은 석화 공장 줄이는데 中 28조원 규모 신규 투자 추진...LG화학·롯데케미칼 등 '초비상'",
+      "published": "2026-12-21 08:49",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYQTh0bUlYTnNxaC1QallZNVltdEJnVzBSbGNfSzU5ckZCTldQaWJoZU5OUmNybUpmRnJpOHBfXzdSbFhJWl9rRFJtU1I0b1R0a2ZmbkhWYmlVN2lpck1oSWRCd3Y3THlNRWliZDRvSHFhS2fSAXdBVV95cUxNUk5QV2l0RXg5aEVvNnZ2cnVDM3c4Z0xaaS05NWQ2aHBVanFGekdlM2RPYXZUdE1INGxtamRaZThHTVhWUXlMWk1TQk80bS1JS1BOVWVJTmx3cnB4TDdyT1ZXRS04YkJXaWMxMURoSVZSMGE3bUh4RQ?oc=5"
     },
     {
-      "title": "앤트로픽, 차세대 클로드 LLM 사전학습 연구 차단...국내 AI 개발 기업 영향은",
-      "published": "2026-12-19 18:33",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jYlZBMTQzTlJ4VTl2ZVhyY2pCUFZKczJocGI2bG4wVVlwelp3dWlCRVBjQmFIOXN2LWNVa2dtMGN2T3BfS0h1M3VpUmxhY25DZGVnd2FlYnhnRVBFRzJ4ZmlKa3hXeElheFE?oc=5"
+      "title": "돈줄 찾아 해외로⋯일본 기업 외화채 발행, 국내의 1.5배",
+      "published": "2026-12-20 16:17",
+      "source_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aRUNiWUJsTjdjQ3o5ZVM1Z2oxNUFmWjBFZmo3eUlSQXE5cVVsclBEajBRMVVPU3c2S3F2MVFUYUIxeDgyN3diN1dHNkdsR3dlNU53YQ?oc=5"
     },
     {
-      "title": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대",
-      "published": "2026-12-19 16:49",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IYVZkZGVoWXoxMWFFUC1kak1jZ25CV0llVzdHSTJCVW9yQVc5bUs1ZGF0eGt0WG1PWnoxZ2tDZlZDbENoSE43OTB5ZjN3djdaamItdjJvX3R5Sk1KcmEwQ0xFeFQwVkZFZmJ5MTI1TW9sd9IBdkFVX3lxTE84bDdGQUxkMTE1bnBZTHBMNHpkSTZXYzI1eGp4ckNISzdYZjhSQnd3SFI4eld5bElOUzNFdWIzUGp2dHpDODNab3hyTUMxenFlRmQ4U0VNLTNDTU04MWp1MXhScnEzOHBxME5zbjB1bm16Vmc1Tnc?oc=5"
+      "title": "[제21회 유망특허기술대상] “국경을 넘어 지식재산을 잇다”... 특허법인 카이 송영주 변리사, 글로벌 지식재산 교류협력 부문 대상 수상",
+      "published": "2026-12-21 01:54",
+      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCWVA3YWNjT3lNZnNVWXliRTBzM1lCWDBYR014b3BzTVZEQzBjRFJSNm5vempaWEhIN0lqSEt1bEhLNzFBbDdERA?oc=5"
     },
     {
-      "title": "靑 \"기업 대미 투자, 3천500억弗 정부 약속과 별개…강제되는 것 아냐\"",
-      "published": "2026-12-19 13:51",
-      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oalNsOHBuVFNZYWFlTTV0ZFcyU3dWYjFMdGFueTNHazFvN0NUdFByWTBPR2t4VnNrOUctREFndnl4NENRVlh5X1k5VGlyM3BWLW1GWjk3N3FKN3VOSnBKY1hnQU9GeFdyOXUxNjNOQmk?oc=5"
+      "title": "해외로 가는 국민성장펀드…첨단산업생태계 영토 넓힌다",
+      "published": "2026-12-20 13:27",
+      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tTERLN2JCRXZuMlk5X0N1OU12SEJPQzZGZ0hSa0FZS0RVWXl3VUdwekJUU2VwZkxwbkdRWF9ZUHlMOGhVZXlpbmkxVkpoT0E5ZWc?oc=5"
     },
     {
-      "title": "[주간 투자동향] 반도체·전력설비에 3조원대 투자",
-      "published": "2026-12-20 04:49",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWG9fWTg2ZTBGZGVzZWdzRzU0aFE5UFg5NzgzaGRRZDFqN3pDcENyUjFRazVZSlI4YlQwT3BEZmdWRGkycGFVb1Y1dEpnSi11Wktqak9Jd09kckxCbnQzQy16amo5SXFvbksxUA?oc=5"
+      "title": "[제21회 유망특허기술대상] “창업기업의 기술을 권리로, 권리를 시장으로”... 국립한밭대 정민철 선임매니저, 한국지식재산보호원장상 수상",
+      "published": "2026-12-20 17:19",
+      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yY0JydktQT0t1amZIY2xIYl9UUjZkZTd6LTBTeE5tdG0zbUg5M0RRWm5RVnZNdjhqZzNrRUFDWTRzWUNwNTR4SQ?oc=5"
     },
     {
-      "title": "임문영 의원, ’Made in 광주’ 간담회 개최… 국산 AI 반도체·서버 기업 유치·육성 추진",
-      "published": "2026-12-19 14:20",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYjhJb3dnWklzTm1PTE9EajB5dkE1dWZkeF9XZkQ2N2JjY1R0M2gzMTg3OGZyZHUwRlIxNGdTai1GbXd2aUpxYW5yNlJBM2dmamdKeTQ3RjFLWmNrZU1oNXd5WndyQjlzTkhv?oc=5"
+      "title": "日 기업들, 자금 수요 국내 충당 힘들어 외화채 급증",
+      "published": "2026-12-20 17:48",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HeHRwMmdTTURlQW1HUllzSm9WSzRXOW5wTFliTjVSYm9fcnUzTng3SkJaeUFGcFJDeU42VFY5M1RCZGZ6Ym9objZjaUM1YVpHS251ZTk1NUlON2RfdklUWg?oc=5"
     },
     {
-      "title": "코트라 \"불가리아 원전 추가 설계 계약에 韓기업 공급망 진입 준비해야\"",
-      "published": "2026-12-20 08:13",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82QmJ5VU1LcE9NTXdzZHdRaUxCVUJtUWlWR1JRUzZLTG1jMXJTdFVHdDhZdUpyRlpmT0tuLUhxWGVVcWs5MEFLYkdocW5zQUlfclRjVDJ6WjJKNkVBbHc?oc=5"
+      "title": "AI 데이터센터·메모리 ETF…KB·미래에셋 등 8종 상장",
+      "published": "2026-12-20 18:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWZ2traEdaMjBReGpwb1ljVC1icW5HaDc5UVJvRlVDTklkT3ZKbkJ4dmdKQm9FYlFnU1pIS2Jpem51cHFSZHB5SXotSWZGbEpyVW11aVFidEx3b1NXSEU2QmItMTdzaTgx?oc=5"
     },
     {
-      "title": "[제21회 유망특허기술대상] “지식재산을 산업 경쟁력으로, 기술혁신을 국가 성장동력으로”... 전은수 국회의원, 공로패 수상",
-      "published": "2026-12-20 01:20",
-      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBseGF3LUdrZ3NHT2c4RUNiemNCS2tHSTYzZllOV1BuMFVkN1hBanAxWEJzSjVXUTNLdUE5eFRxM1BWQ1FVajlPUA?oc=5"
+      "title": "로켓 만들어도 쏠 곳이 없다…‘발사장 대란’에 해외로 눈 돌리는 국내 우주기업",
+      "published": "2026-12-20 17:02",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EeHdBVlBhSDExb0pPcVJUbGN4Y0ljOHdYR0xQZm5ESGhPR1psM3hpa3JpcHdIazh6dGdBWF9mUlVMYkMzMDBPN3ZjSVNaT1B3Q2FKdmRJd1VtZw?oc=5"
     },
     {
-      "title": "[제21회 유망특허기술대상] “발명자의 권익에서 대한민국 기술주권까지”... 최수진 국회의원, 지식재산 발전 공로패 수상",
-      "published": "2026-12-20 00:44",
-      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93aUNRVUUxTU9tQnhoMmtjd2JramR5eUJuR2lqdVlZSjBlLUx5Wk1NS0REY0xhNzExbkNFa2txMDZKNi1fNFZ4UA?oc=5"
+      "title": "디투ENG·우룡 대표, '자랑스러운 중소기업인'에 선정",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cmNObFFUSGxUcFoteEVJdUxWT0JjSU5WZkxabmZpVmpHTW9iN2t4c2JaT19SS0M1Tjl4LW1zSmtzM0RPWU1SMWJGVGNFUXR4VEpBXzFLWFlKa0ZfazAwNms4ZVJHOG5tVGtKenZQVVJlWUw4?oc=5"
     },
     {
-      "title": "'내 손안의 AI 비서' 춘추전국시대…오픈AI·피클부터 네이버·카카오까지 총출동",
-      "published": "2026-12-20 07:30",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xNEJ0bDNfblFEanBaclpWVHR6TW5qQU52SWxoMjBfTEVwajJDV183Wk1qVGJOOFhxQXVzQkNUandlZm1kOHdyNGZRWGh5ZVpaTV9za25IT3BnR1hSUmc?oc=5"
+      "title": "'지방 이전 반대' 기업은행 노조, 내일 파업 결의대회 취소",
+      "published": "2026-12-20 12:21",
+      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a3dtOGFsYWI0aUZfU3R3WkNKUkNxNDh5elRkejRlNFJiZkh3Z1NJOEpaQjFmNmtkZWZtRXNrMGROLWh2cVdsS3haN0J0NUlQNHpNeGJjY3laR1I0Vk1zYXFXNHl5aWpGS1FkckZGbGppNklZ?oc=5"
     },
     {
-      "title": "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자 위기",
-      "published": "2026-12-19 10:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10YllMY3oyTWNkVThlTVkxblk3akdablBiY0tYWS13SnNROUZoMkpQLWlYdFRjcThOaGFFcFJWSy1BUHFFTEVZOFlyQmZoOF9iaUtwaGxtaUR0RTJzdS1vWNIBYEFVX3lxTE10YllMY3oyTWNkVThlTVkxblk3akdablBiY0tYWS13SnNROUZoMkpQLWlYdFRjcThOaGFFcFJWSy1BUHFFTEVZOFlyQmZoOF9iaUtwaGxtaUR0RTJzdS1vWA?oc=5"
+      "title": "韓·美 자율주행 표준화 맞손…국내 기업 북미시장 진출 지원",
+      "published": "2026-12-20 11:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfU09pVS1MdHpGVkl5Rll1ckFjRHQ1YlZjUGRDX1dQTEdfanlBMzNScndLSEJCWFJGT2h2c3NsQnBUNFFGc3VvY1ZfN1Z2TjUxZlBGeFVzdHloZ9IBWEFVX3lxTE1ya0p4QWQ2RG82bnBjbWRXM3FPQ2RRcUJpcnA2OEJCelJGbk9tTHRhbTJ2UDFwTldrd2xVRHVrWEdDeXdmR1Q0M3JKemFra09sTnlWUC1rZDU?oc=5"
     },
     {
-      "title": "韓美 정상회담서 삼성·SK 대미투자 언급…트럼프, 국내 기업들에 ‘환영’",
-      "published": "2026-12-19 16:55",
-      "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RbXd0WWRHWm1fb0NLU19ZMjRLTnhIWTdlZlhvM25jeXV5elFkZ1JLTWxxYTR4N1lzS3dnMVR3cVNoQ2VZVncxbnM0UzU5TW00NmFDV3dn?oc=5"
+      "title": "중동 사태 속 영업이익 1조 원 돌파···한국 기업이 유럽 한복판에 세운 공장의 정체는? [특파원 토크, 특톡]",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CTzRkRHl0MHVRWXd0eDR2NEpNZFBZLXpUTkpXRHRNM1lrN3lwZGt6RFc4N25zWUUzSmNaS1BLQlBzeXBQQWZXTkQ3X2RzNWNaRkx3UW9OcEd5WEFMWEHSAWNBVV95cUxPNUpJZGRKck9Ed0F3eDhlY0FQNE5VMWZPU2VhczY2ekVUTjk1VUpxc29aN3QtNVFKcjlsUUQ0clZYcXRlblJZMVB5ZkpGQ2hxcHBMUnlvUHNoeGx0a0tPNTY1NEU?oc=5"
     },
     {
-      "title": "“쓰는 암호 파악부터, 언제든 바꿀 수 있게”…PQC 전환 수요 파고드는 SW 기업들",
-      "published": "2026-12-20 06:29",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNTVraldmbjQ0ell6eUpzTEllRkIwYVBxdHY1NjVlUGxRdzB5VUd3aGNOanZZaEpzTEt4bU1GcnJ6b3VXUk1KdnZ4cWpPNnBaT2dqMkR6MUdaZUR4OGFveEc1ZUs?oc=5"
+      "title": "국내 보안기업 티오리, 24년 숨은 오라클 DB 치명적 취약점 찾아내",
+      "published": "2026-12-20 17:21",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTXzZ1aTJtYUMtRFpjT3hkWUY0MVAxZXFzQUdKak1sbVlkSnNYTmZuVklSTk1RdE9GTDE5VmtCMWUwdTZmMV85M0ZsOHVsVTY4N3h0bGhLbEVvdW9SZUhxbk9FME15WXFz?oc=5"
     },
     {
-      "title": "국내 신용평가사, LG전자 신용등급 전망 잇따라 상향",
-      "published": "2026-12-20 07:30",
-      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rNTNBS1JXSmJvM0dfN3JuNHhFdlhKWUlXckpnNk1LNmZlcEszMjJEUVIxMXJFUWd5bmpVN3BVOFNGLXF0ZlBtM0NORmNmM2RWX0pVMWRXejJnY3pYc0dVbjctaW5BT1lBbTcwRU9ZTkZlYUFE?oc=5"
+      "title": "K뷰티 수출 호황, 화장품 한 병 팔면 누가 돈을 버나 [K뷰티의 미래④]",
+      "published": "2026-12-20 19:59",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OVGhYT2ZOQ29KUjVvTEx5emNfVDBGZlk3SWNWdmc3bmtKWm4yVEVINnpmSmhSNGJHXzZ5Y1BMNDVheXBIeHF0VzlYbVBfc3B5cFNoandCdThabTJheUc1VFZlT3lVdWNHOGNsRjUyRlA?oc=5"
     },
     {
-      "title": "수출기업 '고환율 수혜' 옛말…\"원가부담이 매출증가 상회\"",
-      "published": "2026-12-20 08:02",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RFVqaFZtbXdfUXpadGxlMHRtb1R2RTVMR1Y1LVo3djZ0NmVpTGV2U3Z3LTZ5UnhFYjNRcnc5dFNvYmFBSllMejV4dGREQmFQSkoyc2xCMXc4aG5GZGdvSlkzVFBVUmFvMGx4SEQ4b0l6QQ?oc=5"
+      "title": "수출 기업 81% “K-콘텐츠 덕 본다”…정부 연계 지원은 6%만 이용",
+      "published": "2026-12-20 09:27",
+      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kV2xSd1E5LTBrRk5hSGJCQ1NqQVU1c3JFbVBYS1VVVml3M1VUUjVTbkZBNGl3eG9IVXFDemFmeFh3Z29xTHJfenFUQWR1c3N4M1JhN2JzNXM0NUlxM2NIaEtRSzFqQQ?oc=5"
     },
     {
-      "title": "[단독]②삼성만 싸우는 게 아니었다…중소·중견기업 美 특허 제소 3배",
-      "published": "2026-12-19 16:01",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03SFBYbk5MQzQ4U2UwNDBJdFpyYTRNVFJOd0tJOXlocDNXbUpZZVhWaUo1SWNQdjRRVFctcndHRjVwVUxUT0t2U0ltVHNnMVI0ZjJoaDZ2MTVMVGxONGM2c0FwM0FfcXNxNmtoeNIBb0FVX3lxTE1EMzhaaGpZbGdpbERfNkRIRFBmZ0hURVlTOUdIVURaUzExT29VY0ZNS2dCQ3NlM2gtOExMcEJlM1k4ZnJmTnFpd2hOcVpuaXdWUERNWDItMFhtRExRYmhDVmlCVFdlTXQweHpxUEZPMA?oc=5"
+      "title": "[제21회 유망특허기술대상] 글로벌 IP 전쟁에 맞서는 국가 지식재산 방어망의 설계자... 박진환 국장, ‘지식재산 정책’ 부문 대상 수상",
+      "published": "2026-12-21 02:13",
+      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SRERjZlZCa25OQ0lHdlpNS2xxTVNpalR1cldRVnBScE5vSHdRSDV5ek5ManFRM2J5NjhtelExWXBGbzAzNGdSMg?oc=5"
     },
     {
-      "title": "베트남, 데이터보안법 제정… 현지 진출 한국 기업 컴플라이언스 의무 강화",
-      "published": "2026-12-20 02:32",
-      "source_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xZVRfMXFpcVlVZXpnamJ5NUdXRkFXb0ZoLXU4QVZyMU1kWnE0S1BGLUdOSXRXdHRPaVVURWdWRm1JNmRXajlqR1RR?oc=5"
+      "title": "한류 열풍에…수출 기업 81% \"성장에 도움\"",
+      "published": "2026-12-20 13:21",
+      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wdWNSVVBtMF9VMHV6SUZxeE83YmZFanM4ZzFDcjIwVlVYT0ZnV050a0k0eEFvS2hkN0RiTHlyMFdVRXNYNWliVVdtaVAtTlQwYmZOdllCUndKUkRxZW5OYThCanZ6QXM?oc=5"
     },
     {
-      "title": "비만약 '진화', 항암제 '세대교체'… 2027년 K바이오 승부처는?",
-      "published": "2026-12-20 06:01",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aOUR3QXIweGQ2eW5QekQwMmNlR2pvaF92c191VUlucDdpUDVPUWkxTmtQNnY5OGZiamZ2a2paODFiS3cyaTZVZTdLcFJZSVJZSGNiUVhfcTBQNWdxbWhUVjFtalFySEhoSFJB?oc=5"
+      "title": "수십년 개발한 기술 유출해도 ‘집행유예’… 기업 96% “처벌 강화”",
+      "published": "2026-12-20 13:28",
+      "source_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenlVVjlzbXZLcTBsMnhsRVJWMlhBUTNrMWRwOE9aeUEwVEZhUE9ueUJZQXFyU1NjT0FsOUVjTGFMaVEtUU5UNkViUUE3aEc5OFBIamdPSF9KR2VrMWNfRkRzaFhsT2xMNDlPT1JJZDZ0VzJPWFZfeFFCSHE1UGM1dmZTeHjSAZgBQVVfeXFMTm9nS0tXVkxlcUMyMnRoZTJzVXBIdnBHazJGQ25ma1NaMm8tRFFQZmJEczFQckZwVUtacWlqQURVUnYweDgtUTJKVzg1TFkteWo4Sl9yZkxBMG9IYjUteTU0XzZ1SG9RTEFtM2lEbVBmRUJLUEUyOEZJRFMtVEFmRzhYdU1NNzRYM3hWcmFHRWhCYUlvcFpxaWc?oc=5"
     },
     {
-      "title": "한국지엠 8100억 협약 만료 앞둬…후속 모델 배정 미정",
-      "published": "2026-12-19 17:30",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43QVp5RjlnWWE3eU5sTlBKeUx2T1RTalhVa0NETE1PdS1SNG1rSWZ6ck15Z0l1bTVUaDVvV1dmbGFxdFdRMk50MXRzOVBkVDdHeHBDRHBrMGN5LWNNOTNFYV9LSDJ6WU9h?oc=5"
+      "title": "[제21회 유망특허기술대상] “특허검색을 넘어 AI 시대의 지식 인프라로”... 윕스, 한국특허정보원장상 수상",
+      "published": "2026-12-20 14:05",
+      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MMDVFWnZkd3FERjI0LXVIVGhQVVRoeVAzSnRPVEpLWEViNzJ2RTJ1TUs2LVg5WS1zSlNiUGZ2ZmFfMEZhRmNDTg?oc=5"
     },
     {
-      "title": "원전 활용 확대에 무게···국내 원전업계 수혜 이어질까",
-      "published": "2026-12-19 10:40",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hQ3RTU0c1RGR4cFRpRUoyY3p4R1d0LVRyb2NSa0NwOGpJdGMwV0NaUUt3cmhsM0hiVGxFdV90S3BoUHAyT0dHRVlwMlBDZHRzVGpfdmtESU9Nc0RVY1RMcEo4OFluUTlJNzgyS1lYa2Nad9IBdkFVX3lxTE5UbjJKN1d5N18yazRaVUo5QjItcVJpaTJ0bmotc3pWbW45YVY3Nlk0b051ZGRmNEhublVvQWpTWmFybDl0cUtNSWdtTnhWX3J2emtONS0yQUdteUpNd2RBRTZFRmxlckMyOHdjV2ZLRk0zb0lqQkE?oc=5"
+      "title": "[제21회 유망특허기술대상] “20여 년간 화학·약품 특허분쟁 현장을 지켜온 IP 전문가”... 특허심판원 최승삼 심판장, ‘지식재산 심판’ 부문 대상 수상",
+      "published": "2026-12-21 02:16",
+      "source_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE44UWdPaFNHNUc4d0JTYjBYR2g2N1dMaXhzR21ycVJNS28yb2gxQXNMT2FMVDR2RmE1QmtfX3p3dExFdjJJSnF1OA?oc=5"
     },
     {
-      "title": "[자동차 산업 글로벌 상생금융]하나은행, 현대차·기아 협력사 해외진출에 4,000억 금융지원",
-      "published": "2026-12-19 13:05",
-      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0TGJHQWVVNy12ZTNtQUp2bTdCSmxZWnZDRkE3UXF6VVhFNlJtbnRHOXVvQW9nSUQwTTBNLThTcVdKeld0VkE3OHNVMTExQ2VEbGdpTEFqV3FXSkF6T0dNbjRoX190YWNFREwxQkVMNzA?oc=5"
+      "title": "중국산 태양광 제품 수입 5억弗 돌파… 탈석탄 기조, 中기업만 배불릴 우려",
+      "published": "2026-12-21 00:33",
+      "source_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWJicnpkZlhhRmhaWmNLNWd4SklrS1NPa1Jwa2VENFMtR1hua0U2ZlpsdWxJaEVkWG1WLUhnWmJjS0Q1bk1ONFM0RmZNNDZPZ2x5c0RnMUFrQS00MmlRQnFqN01BWVc1cEc5VHhrUVJrc0RRME5nRjNpNkpGdl82VmJlNEliOEl6YjlJWjM4NA?oc=5"
     },
     {
-      "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 연체율 3.5배로\"",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JMTN3XzE1OGxybzVWdDNCeWdGVmgyQ3hCeFd6NmVLUHlSNUZtekJzdXRGMTltV1NZN0NvUmU5Y2ppNkJRVThCaF9BcWtJSURlUTQ2NFlfNXNpREtUNmg4bdIBYEFVX3lxTE5JMTN3XzE1OGxybzVWdDNCeWdGVmgyQ3hCeFd6NmVLUHlSNUZtekJzdXRGMTltV1NZN0NvUmU5Y2ppNkJRVThCaF9BcWtJSURlUTQ2NFlfNXNpREtUNmg4bQ?oc=5"
+      "title": "폴라리스오피스, 글로벌 AI 영상 ‘힉스필드’와 파트너십…기업시장 공략",
+      "published": "2026-12-21 08:41",
+      "source_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UcGJDLVZRWXpoa0NlbzlZZDJJYk5uWDBHQ3ljeHdGUEVWU0QtZ0dhX3UtVklJVGhiRHFpNVIwNmJqWE5PdXdMMzNmZVZxdkhVREstRQ?oc=5"
     },
     {
-      "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
-      "published": "2026-12-19 08:43",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5seDIxSVBCS3BLaXp6bnZIV2dXMnAtMnlGOUJLOWNxNEF0WW1CM2xhamxqa05HQWw4MXZLaXNyUWEtQm5vNDFWaElLYlluZw?oc=5"
+      "title": "고금리에 얼어붙은 회사채 시장…기업 60% \"발행여건 어려워져\"",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MdmdVQUZHNUtCRTJ3cks1QnNudjhHUkN3dlNJaUp4b0txRTdDT2V6cFVUWWVLRXF0QmNxUnZfTG9ob0tFNTJLbmZsZmpBMmpYQzdMS0F0MHgwQ182QnFraWI5YmY0clk1S3Fad2FSNk96T21k?oc=5"
     },
     {
-      "title": "美 바이오시밀러 진입장벽 낮춘다…韓 기업 기회 속 경쟁 심화",
-      "published": "2026-12-19 11:23",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50YWliZGY0cU56YTZ6LUtLZ25lS2IzQ25kcEkxY3dKdnBxWFFSTUFJcmVwVHZRYzNlVGdGa0tEWFlMdEZnSDhlYVZrc2ZmSFBxVm80VXVtMzk1ZFNiMGpZUlEwRGc?oc=5"
+      "title": "[에이전틱 AI 커넥트] K-AI 에이전트 판 깔았다…335개사 결집 에이전틱 AI 생태계 구축",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtYWdrdkM0MFNpZEF1a0dTLW5nRENJTUpqN1B2T2tKZW1SUTJmaVF2bGZiTEt3bUxIQjZHdG1IaEtHazY4SW90SE1DLXY4UQ?oc=5"
     },
     {
-      "title": "삼성·LG 글로벌 특허소송 새 국면···美 법원, 애플 배상액 사실상 전액 감면",
-      "published": "2026-12-19 17:47",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzMVd6N2VWZ1BSV08yUzBBUlNfbUF6U25OVTFlVVlRR0czRkxUUWlRQ0J3ZFVKOEpqTzljU21NSVhzUzV1eFBmcDdxejZINF9sV0lkLWVFVUczOEU?oc=5"
+      "title": "\"8천억 투자해 한국에 전고체 거점 만들 것\"",
+      "published": "2026-12-20 17:27",
+      "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fbFdxR1ZKYUtpQnFHcEthZ1FQdHhKVkdpRWk2UXpKQTVPZ3J5djJDUEpZRmRvOHAzN3RQMmxXRE05YnZvUkJ0YTN2Nko5eUxsMF9DT2NR?oc=5"
     },
     {
-      "title": "“동남아 막히자 한국 경유까지”…엔비디아칩 밀반입 경로 개척하는 中기업들",
-      "published": "2026-12-19 10:51",
-      "source_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvRXo0bDRCRUR4WTNHUnlMZzZwRlZSZHZXWmNZb2RHRk9OQXAxQTFLSlhVNEhoZ1dKbDZDNnlzMlg3WTB4Uk5zcmZIYXh0T3A3?oc=5"
+      "title": "미국, 중국 반도체 숨통 조인다…한국 소부장 기업 실적개선 기회 올까",
+      "published": "2026-12-21 04:56",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6WW9QUDJyRXZYeFlSVjJWZGVhZUNEb01rZjNBWEd3aUFWaGc4S0JVQWpNeV9GMjB1VzdWekI3cjlMMzNwUG9mV2pnX3U1c2JOTVZ0eE9xSnhqM2xNR0VuVUhCOVEycXlDNGJBQThmdnJrU0XSAXdBVV95cUxPQWxvU1lrUWFCZUlDUUlMZy1PVVZRQ1pCYlgxSFB2QXdmWUNTUkdteW56cnZ1UXJ4WUtWRTNFMzFDTVhUTnVMZ3NaT0VtSG9Sb2VWekd3YXgxUlpReXNLY2pXVDM4SHl2cThzWXR2ZE5fX1VDb0c1MA?oc=5"
     },
     {
-      "title": "유럽산 문턱 75%의 역설…한국산 부품 뺀 EU 산업가속화법",
-      "published": "2026-12-19 23:39",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQXRZXzkyeER2VHViSUZvYmlfcFpRSU1XMVFXZmNVTHpJZjFlcHZXTE8xUllLSDRCNVpZSHJCVVlKcEtGbkpwR0FhUzJVVTI2OVNyb3RDLXhZUVNpMExIaVJnNnZJdnRqNG0wcg?oc=5"
+      "title": "[ESG특집] 스위스 금융권 기후위험 관리에 미비점…한국 수출기업에 던진 공시 과제",
+      "published": "2026-12-20 18:10",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLMzdrQkRkVVhYNVU3YVRYd3JYSHdad20xYkJuak14VU1aaHpsR1ZuV0p3RU40M1JCVVh3Mi0wS09OWk9kYTJueEZsWGlZWVNoTTlfTW53TTVOWFk?oc=5"
     },
     {
-      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
-      "published": "2026-12-19 10:28",
-      "source_link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5za2pQYWhvVmY5eUtJRVlFdng3UE5RenF0VnAzUEJtRFlkSGtVM0RELVc0TVF5VDMzeVdoeS03TWZYN0owVVE?oc=5"
+      "title": "허가 83건, 매출은 '루닛 쏠림'…미국서 갈린 K-의료 AI 성적표",
+      "published": "2026-12-21 08:22",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3NJdnh1Mi1VWVJ1cGZtcWhGSUI0aEoxcmRTU0taWWl6cUp0cHNhVXlTR29BTHJaU1BfSkhuTTJ0azIyWmFEOTdwT01EVWxBa3Q3Wkh2clN6RTJEQ2V5RFlNWkVndWNtWDFQNEFscEpvYlZiSGNSaFJBZGVLZ0RfQQ?oc=5"
     },
     {
-      "title": "기업 후원에 '청소년 참여' 더했다… 미지센터, 5개국 국제 '나눔' 확대",
-      "published": "2026-12-19 14:39",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yVVlidnBHaTU2dC1kN01yMy1vNG9SRDhHXy1BX1EzbkliUWprYTc4M0taWDdoMnpBTVpPdno4VWwzV1pUUlZGbmMzdWMwMlRYWkJydUVKZFpsV2V0cEUxRVpOWU11MHJH?oc=5"
+      "title": "2026년 FDA ASIA 글로벌 진출 우수기업 시상식 개최",
+      "published": "2026-12-20 18:48",
+      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKc3R0WFBhMHdMZjZqYTk0UC14c0VleGpXTzFiVmFoTnRLWmFma3pIa2VMQXFGZVR2a2JKR1JEaW5zZ3RJdS1hdmdxSmtJLXgwR2owUmFJMDdTVUozWC1KcDR0ZTJ0Q2dDVjBKUFU1QdIBc0FVX3lxTE1BODU3SDVWM3poU1NzR2s0UW5nSHZ0UFBQUGNPbVhmeHE1TmduckhqdTdENTR5a0NyaE83bVptcldzVWk2LWlucEJYRm5JZmlJX2ZYS3hFaHhud1JVNXYybkRJVHBCNFAzSGVWMFNFR1h2NzQ?oc=5"
     },
     {
-      "title": "아모레퍼시픽, 국내 민간기업 첫 RE100 달성 실적 검증",
-      "published": "2026-12-19 10:20",
-      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BZGNWQTBxOXE3RXFscllfZjBBVW1MekN1dlZFR0hvOGlzTjU1WVFTbXhuS0NIdG9RQTVucDBselkwWTA2c05BM1JuQXM2UWR6aDBqaE9TRnRDWW1tZEt1RVU5eEdmWEMzRlVmOUdpQdIBc0FVX3lxTFBOMWVJS1dscHhDempaRFA3WjVCMnlDa3lkM0gzUkxXSWt6aHZXQTJjcXZKeTNFN3Y0eGNKOGxPckh6NkJmeXdsd2lvRVVPbzR5WEN6TGUzQUpFbkR6MDdwUUltZDJpSVB4VUxyOVZxOVdxMHM?oc=5"
+      "title": "美, 대중 수출통제 지연…국내 메모리 수요·증설 영향은?",
+      "published": "2026-12-21 07:30",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtd3kzaGtOVTY0cW1fYWVhZW5Wazhic0IxdjJHYi02YkZrV1Q5eS1QNHZXNzRjdTRjeHpCbHNPWFJaRnJLM1pfaUtJZUc3R2Z2ajE2TWNxNldNU2NYZ3VaV0dTZUVZZXYzMW5fTHBUanFkbEk?oc=5"
     },
     {
-      "title": "코스맥스, 일본 SCCJ 학술대회 구두 발표 ‘한국 기업 최초’",
-      "published": "2026-12-19 09:54",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZTlkwbXdvRHd3elBDb0pZaU9HOVBqa3dBSDNfeW5ZcnhSNXk5eU5BVmpuYWNiRzhkMnVGR3FhZUZLZ2M3NXUyMEg1MTN1RXJNa0dXekxSQWU3eVZybVpmdXZWcjZabFREbFJR?oc=5"
+      "title": "국내 첫 미래항공기체 AAV실증센터 진주에 개소",
+      "published": "2026-12-20 19:56",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SV0hiOFEwM1E0anVEaV94TFc2Qk0wa0J4dmw3NnltbTFsNW9teFpsQlJabGZMN3FhSS1zMXAxaElBM1NPNUpZTGVvVjRxMGFUM09jajZOU0Rhc3lCUHo1bVQ5S0dHX0N2M2pF?oc=5"
     },
     {
-      "title": "삼성·SK 240조 대미 반도체 투자…한미 무역 불균형 해소 카드로",
-      "published": "2026-12-19 18:31",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPQ1JmQW1mR0xLVTNPd3JlNENtTnY2U0NESFZ4ejNrN0tuMDd4UEN1SXlkQ0R5anNGVGFTR1Z3SEg5bWc2aVoxX3JuZ1JzMUdDZ0lUWGVlcEMyOEVKQWI2MG1ELWx5U1Jq?oc=5"
+      "title": "한-미 자율차 표준화 공동 로드맵 발간...북미시장 진출 지원",
+      "published": "2026-12-20 11:28",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lY0Rtd0t4dWR4ZGRfLUlVXzhYb00wYnVKWWFUdWN3Z0V6NDBDUWFJOVhoQ19YSC1aY29waEZFalhGTHpiSldZdjlHY0xvWlpZYjRmSVRKT29mSlgyclo5ZUJWVGllUzBscXFQbllMTHLSAXBBVV95cUxPZWNEbXdLeHVkeGRkXy1JVV84WG9NMGJ1SllhVHVjd2dFejQwQ1FhSTlYaENfWEgtWmNvcGhGRWpYRkx6YkpXWXY5R2NMb1paWWI0ZklUSk9vZkpYMnJaOWVCVlRpZVMwbHFxUG5ZTExy?oc=5"
     },
     {
-      "title": "미, AI 반도체 우회 공급망 정조준…한국 기업도 블랙리스트",
-      "published": "2026-12-19 12:49",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rdDNHUld6clVMTHViRDlhTHI4cHo1cFlBeFpUYmxlS3dheTNmY2Y5UUF4Tk5RYUVCSmdVOS1IdFA5aE9rQVdwNnVXdmdhcDJDU01wdGxnQWRKN2JZd1dZb3MyR08?oc=5"
+      "title": "오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+      "published": "2026-12-20 22:55",
+      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96U3FIejBkc3F2ek1vcmEyY0hVYVA2aWgzTUNkZVZ5UjlNeUkxak5jWkVhbzY5R2RJM3JVeVBGeXpmOE5yOWNpZmVhOA?oc=5"
     },
     {
-      "title": "[공기男] K방산에 우주까지···미래 먹거리 수주전",
-      "published": "2026-12-19 13:00",
-      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wd2VpNV94RWZwTlB5VmluRzBMQ3UxLU9sSG5CZlVHSU5OclBaOEJqLS1ISVNzOXd3NVhoRS0wYjd4ZmtnNXdTSDA1dkt5ckFkd3dCbVpTRWVKenpyOTlTVmtTdjZQQlBteVo4Tmx0UEfSAXRBVV95cUxPQkN0VTN1OWh6SXI0TDc0YjJRWTdLLUkyd3IxczBuRTlTT3lOaU1TNTJENDU0ZXFjRDBkM0R2X0d6RHZDMXp1dExBemp5M1RkS2d3REtmcVNnYi1iS3U2TFN5RWVJV2hMWXRSMlNaWkR1Z19XSA?oc=5"
+      "title": "신한카드, 에이전틱 AI 얼라이언스 우수기업으로 과기부총리 표창 수상",
+      "published": "2026-12-20 15:40",
+      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRjNLSzhoLWR6aURtVi12TmVCbDR4cVkxdHNpUXc5bFhackJpbkhZZmp1T3dtd0M2VDZuTVFNaFkxNnFDZllGWWxpU3o5R2I4eG5xdmZOOEZYcVFibERGeTBuRkNLdGtOYzQ0MzkxUdIBc0FVX3lxTFBZSmpvTzdaVEpDWnotSDhiZHhZOUtIRG5iZHlQUHdLdFM0TVJMNWd4MkdIVE1lYm5FRkZsTDE0SFdyZEYwc1hONVhYUnJMQm1NNFd4TGh2LTZlV1VHOGFTVWY5MDZqNVJwYXZXb2lCai1WTFk?oc=5"
     },
     {
-      "title": "정부 대미투자 1호에 76억달러 더…총사업비 45% 납입",
-      "published": "2026-12-19 16:30",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UFdWUWJKVDlQdDVzX0plUFZNYWQ0anVQMDgyS1k0RTlDeDZaTDlxdkVnZ0Zwb3hYcHJGbFZ3TkNwTG1MZ0JOeUFFVUV2RmtLX19reHA3cFJZbUxLVkU0d1ZiTi01OTdL?oc=5"
+      "title": "진주시, 국내 첫 미래항공기체(AAV)실증센터 개소",
+      "published": "2026-12-20 09:47",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zN2dwS0ZoTllYN0c0R2s3MHlrNFlSQko2dUR2bXFBVjRzSERqbHJEUzFPanFXel91M203UnJFbVBIUldPU1Y1TWZFNVVEaTBvY2puZElFSjBnRGNndVR0eDdDYTQxdnNUTmc?oc=5"
     },
     {
-      "title": "아모레퍼시픽, 첫 반기문글로벌환경상 대상···개도국 환경문제 해결 공로",
-      "published": "2026-12-19 17:32",
-      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVWNYRTQ3RE5qb3ZvOGZqa005VmJwVFFGVG83N1FLMnhjMVE2RWlqaHNaLW9MWnMtYlNDcjFlSXhtSjB1OGtpc015aHVvdUQteEl2SXh1cldkME1DUGFUYzFpaXk4RjNPWC14Z1EtRmFkbUHSAXdBVV95cUxNUXJmekZ5cU1uZnZaUlV2TjltWGt5aDhkWkJyX1dTWHhvRFdraXNNd3BjZ3haWlo2cjdzNXNVNXFJTEdZRzNMWEtITGdQbVhRX1hBTXc2Zm9LOWYxRXZ5Y0RXTE5xbzRuYlZGdlVEUHd2dXdaSUZDVQ?oc=5"
+      "title": "폴라리스오피스, 글로벌 AI 영상 플랫폼 힉스필드와 맞손",
+      "published": "2026-12-21 08:42",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GV2dEQVZtQXpKMEt0SlQ3STdBNzBfREpRcWlOSVN3S080Vm1TV01PVmdtQWE5ZmxkNW9QS19jMHU0NVV2OFhLR09CZFBXdlQ4TkRrQjExN0lYSEJSLXVpbExCREdZQVl0X1NDQnk2TnU?oc=5"
     },
     {
-      "title": "모아오피스, 베트남 유통사 2곳과 계약…현지 한국기업 HWP 수요 겨냥",
-      "published": "2026-12-19 11:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0M3ZsZnIwUVRYa21UclJWMFFTdzhxT09TUVQ0SHRKTzRnTnhadzBSX2ctSXpaMkJlalc1dVVNOHBRM3NqalQ3WVRkemdVdm96NnJjaEdHcW5fMk13Yk1LWFpiek9Dd9IBakFVX3lxTE5fUDB4bDBFX0t0akZvdTlmaUdlRHNyNDZnem9JNTRTZ2Z6aWxiQjNTNG15ZWplRXp3SmpyVGpxV2VPUE5DVl8tUWxqdzg3OHA4dExFVklBSE1OU2pROE1YdmtSSEpQRmdKZUE?oc=5"
+      "title": "마러라고, 또 다른 청구서…靑 “기업 대미 투자, 3,500억달러와 별개”",
+      "published": "2026-12-20 13:16",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uSW5WVHRkWkpsOUZ5bUprRkZDRXQ5WXVyNy1zZTlTUXZWckZ6M0xEbVpIaHB4bVJkYmxuczdJVnk4dWgyYjBhWF9vemtLZGswdW52aTVPa3Q0SzRSOHZVT2xrcXhiYWUtQnc?oc=5"
     },
     {
-      "title": "美, AI칩 우회수출 차단 위해 47개 단체 제재…韓 업체도 포함",
-      "published": "2026-12-19 10:28",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmMHN0QjBJZS1CVVlJUXNHTkhNU0FidVVHWktEUjhfQ0RZMFBtUnZ2eW5yeUNmTXUyMEdJSUprY2w1WmJiX2dsOHhMQzF3dFZ4VllKbWhkQ3BXNHg4OWYxSHVCdVZPdklnT3Nj0gFvQVVfeXFMUGVsLXdPSEQ1UnlPYlNoR3VWOE56eGRiSHg1Rjh3M2pBaDZGUy1MUW5SWDJreE1tZGpOYVNqUWdmVzdWU3RVNGFQLVNGMDc4TWhPMmZDQUZDSjdrZDByTEstcHhxM3FpNVhRSkh3T2Zr?oc=5"
+      "title": "제주혁신성장센터 Route330 입주기업‘퓨처렉스’한·중 간 로봇 및 AI 협력 업무협약 체결",
+      "published": "2026-12-20 12:49",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VV2NlV3ppRWVpVGxLZ2Rqend3cjlKNzRYYkdxOHJ1bXA4eG9JRHFOZ3FJNEl2MzQwWlRiOG5nN2I0MGllVjhrRGVoUkp4dTFQd2dRbGw0cmNsbTI1WG1Fd2pCbjA4ZWlDMDFkOA?oc=5"
     },
     {
-      "title": "[지금 노려볼 외교시장은?] 일본 반도체 시장 571억 달러로 급성장…韓 소부장·피지컬 AI 기업에 새 기회",
-      "published": "2026-12-19 13:00",
-      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUU1hkOWsyeDNVODVGZ2FRcngzUVFpazhETW9UNEEyX3U2VG5QVmpVMUFocTd3WVVDTzN0TmZtY2JQaWIyRlhFeUJuUHBXekFpb1FiRG1HdGo1UV9SWEI1VlJCcmhfdWJlNlJZY1ln?oc=5"
+      "title": "한·페루 방산협력 확대...잠수함·전차·전투기 수출 추진",
+      "published": "2026-12-20 17:04",
+      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55aHN4aEx4SUZBX3p1ekhNNWYyLU1mVkt3aUJ5cy1DYVRkbzVzYzRCTV9GcDVGNWlyZFBLZUppNnhlTndvUGlHYnZEYmpneUxhMklmNDh0TWpzaUltanc?oc=5"
     },
     {
-      "title": "'농기계 1위' 대동, 법원에 기업회생절차 개시 신청",
-      "published": "2026-12-19 13:52",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vdGQ0Ty14VjIxenlkRTNPNV8wM2Vnb2dPWW4zR3BmWjktR2FORmlZVXNkS1J3bFAxOGRkcmV3NDVMVWlIcHlOXzFlZHdUd2hmcGs0a205U3psQThKUV82b2V5c3c2RF9YUW9jUQ?oc=5"
+      "title": "경총 \"핵심기술 해외유출, 경제안보 차원 대응해야\" … 기업 96.3% 처벌 강화 요구",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SbkJFSTJJemFON1R2R1E4dkN5VS1sZVQtVEhETjNsTEF4elhLR3lMTWhyY0tNbTZLa2xFRHp2YVAxNlhSRmcyVktYT3pOWUxrUkNIX19la1MzaGRvd2p4MmlPMUp3czNBZVBBWQ?oc=5"
     },
     {
-      "title": "국내 보안 기업, 중동 정부·금융 시장 수출 본격화",
-      "published": "2026-12-19 15:22",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IUXBaVGpfQVcyQ3hMcDFTU0xrTDFkeGM5OXBOb242VjZZMF9VZVA3cGZZSW9SZzduQ1Fwb1NxNVloREQyOE8tUWVKUQ?oc=5"
+      "title": "디지털치료제 특허출원 한국 2위…최근 2년 미국 앞서",
+      "published": "2026-12-20 12:01",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CRXdhZVlNb19paXItdkRjRzFCX29OeFRlYkRoT1FJeklGSDM3aDNINHFWSXU3blBxVkhrODNnUC12X1ozNE1TUFhhQkpoNDRjbWdiS0otN0g1dGdXZ2x3TdIBeEFVX3lxTE9DLThqZzYxcmFRdF9NLUpocTV4OEVmZWR6dm1BUm9aTWR6czF3aEE4MnF0UnV2ak9VODVOSHo4M2tvc3dXQmFJSkxjdzk3UV9LeU1KMUl4N29zVkx5VEFBdE9qWjBTeFE0QXM2VTRMWWpsUzl6ZE93Rg?oc=5"
     },
     {
-      "title": "진주시, ‘하늘을 나는 자동차산업’ 거점 도약 ‘시동’",
-      "published": "2026-12-19 10:40",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SS2dhQkp0cUdxa2t2aVFpZ1NPbjJOcXZVZkpEU1ZtR1EtNmVCTklUX0ItcTI5Z3pJOHV5RnFValVtblB2eXhOZzBKc3BITkZkTVlobVJ4M3hFNTIxZUppckl3Zk9UVDhsbnc?oc=5"
+      "title": "수십 년 쌓은 기술 해외로 새는데 처벌은 솜방망이…기업 96.3% 처벌 강화해야",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PTHQzZC1CZUdNOG1FYlc2ZnNjQTVPS1RZQzg3cWR2YWZGVnV0UHNLTmZFQXdSR1hQUkhxaFRNZ1hVUnBVSFIwdEFjQ0ZWZEoteU5HRE56RWkxUdIBWEFVX3lxTE5mcWVWMXl5azRDWm81Zkt4RkJTcnZIaGYwUWp3dFEwWHF0MnZEajNUdl8tX1J1NEk3bHNncmtGeUt0UW9fQ1ZObmRzNk9EeHJEUnJVWF9JRmg?oc=5"
     },
     {
-      "title": "금융연 “가계대출 억제 속 기업대출 쏠림…은행 건전성 4년째 악화”",
-      "published": "2026-12-19 11:15",
-      "source_link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTmRZbnFWblRtZTJ5dk5PRU9PSUhqYjd2cmtfMTJRU3gtUjV0OFc0RTZTM0RHWWdiYXZRbFl1XzVmZzQ5VUVHZUxBTkNsaVJuR3E4clBqMkVPX3dTZjRqdEJ1UGU4QmNRTy1LQm9wN0lLMTEtU3AzdE9vUm1rVXZTR2F1bzFodlZDM2xfZXZORGw0OFlweXRFcWVNZUl5dFhKWGIwMVJUV3pQNVNPVVdWYlB5WEVjbl91YVJEN1JoakFyX0xNZUpoTzJXSndHMnlYMnRTT0xRdVVPUUVRVkpxa1AwVXpWNHlfX2swQXBNVm9UU2pCa3hQdWRsbk9PY2Z5c3dwVUlKVUdHVlRFZFhwbFBneXdteTQ?oc=5"
+      "title": "한국식품안전관리인증원, 국제 식품안전 협력 5대 중점 사업 성료…케이 푸드 수출 기반 넓혔다",
+      "published": "2026-12-20 12:22",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EYU1OUjlGX1Z4NldkYV9RZWJlaGE1T0tIZll4OXVOcXdTemNxVGpXTTRxSC0zcUZhZk9wZm1NNUN6QktQUEo2MWxhNDU4MG5kRjROVm5JUEloSmVJbFNoRll4X3RsRkVFeDVZ?oc=5"
     },
     {
-      "title": "[금융] NH농협금융, 보훈가정에 우리 쌀 가공품…하나금융그룹, ESG 혁신기업 11개사에 14억원 투자…신한은행, 지리산 수달·멸종위기 야생동물 보호…GLN 인터내셔널, 베트남·몽골 관광객 국내 QR결제 서비스",
-      "published": "2026-12-19 18:08",
-      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5U0RuZUszNUdGTVI1Mlo3RGp6R0FPdkVtSVI3Qm81Y0R3Y09jRlktbjAzN2xhOVBEelJmNTJLVFp0TlliUWZZTVVTd2NUWUoyNnp4a2RCNURIV2JGNllLLVhuQWlNU3ZOMUNkM0dmSm5nZw?oc=5"
+      "title": "진주시, 국내 첫 미래항공기체 실증센터 개소…산업 거점 도약",
+      "published": "2026-12-20 17:09",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QdTVMbjdzSzgybHVaYXg4QXNqVU5lOGdKd2RxLU1nQ0NHZUFCdUE1a0pyNXQtLWsydEhfcVB5UlQ5bUlFYWQxeXlaNTlhd3cxM0dEMWVCVEZhX0VPUklZRGxwN2liYVNaRzRMZ1pB?oc=5"
     },
     {
-      "title": "미 의회, 바이오시밀러 개발 부담 낮춘다…법안 잇따라 통과",
-      "published": "2026-12-19 10:18",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83b1hRdjRMd0ctcWZTLWE4MnRSMmFZaGxlMTdnZHh3S2ExWG02eWhLTXFjMk0wOTBjSUtuM3RSdkgzX0pmZGh3SUhKZw?oc=5"
+      "title": "회생 신청한 농기계 1위 대동…경영 정상화 향방은",
+      "published": "2026-12-20 14:51",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0lERHR5QXkxWGFCYnhGVlVXeTgxbzcya1ZpeG5SYVpDdGlzZHBRWmo4c016bm9PM2F0X1dqc2U3cy05aUhiZ01YMDFXSUMxQ2tiOWhmYlg5V2dEeElYU0F0WUtHZ0tCZV9Nd29HSGowMUQxTmhMUW1DUDAyZ2xWQg?oc=5"
     },
     {
-      "title": "산업체가 이끄는 달 탐사, 달 궤도 통신위성 개발 방향 공개",
-      "published": "2026-12-19 17:47",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41enRlcXUxcE1KYmlpVlpRZWVuWEo5Zjd4RjZ0VlM4QlI3X212U2xjcjN4Y2lfeEo2WUtKeGlGSUh4ZXpvVGhuVXlwbGk5aUZRWTVpZmtZbTUtc0FLeGNGZzlMX0ttQmhIMk40?oc=5"
+      "title": "K뷰티는 왜 한국에서 성장했나…화장대와 미용실에서 시작된 산업혁명 [K뷰티의 미래②]",
+      "published": "2026-12-20 09:23",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hYjNxbzFRSWtqWDhTTTFfcDJkbXdST1hMZ0ZIRE1XUlRHbjVBQWhSa2QtbnRBZlhpamNzUW5xajFUOGtxdWxFLUxRWHBrbmxYV0dLSzRNSWJiTEE4VzFWa0szb3p3Nk8wajAwZ2RaN1g?oc=5"
     },
     {
-      "title": "청와대 '한국 반도체 기업의 미국 투자는 경영 판단…정부 강제 아냐'",
-      "published": "2026-12-19 20:44",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oSnZiYmpONmhYcndrR21tMFZWTENudWdCTmt1ZE1KLTBiQ280bjB2aHJMX1pWa29hRGV0Z3FUdW9MZExMYWV6Z19MTmtCUEU4RW1oVHBDaGVaM2c2ZXZ2R0dEaEg?oc=5"
+      "title": "국가 AI데이터센터 B200·B300 투입…국내 기업·대학 5곳 성과 공개",
+      "published": "2026-12-20 21:47",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51U3hXb2I3WU5lR0NJdFNKNW1uZFY5eEczZWVLckxzdXc1bHBIRWI1UkEyeGl4TDdYRXJHNU5SVEpNVVFoTlZsS3NVdGNnWHE3dFN2X0lOcXJXbFFhNDdyZC1KRGMwT29sU1o5c2NCWDZpTk0?oc=5"
     },
     {
-      "title": "광주대 앵커사업단, 지역 제조기업 AX 전환 지원 > 뉴스",
-      "published": "2026-12-19 17:45",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwaHNxVXh3eHhaY2xwLVFWY1FyRkhOeHl2WDdZR0lKSmpOWEFQQkhFY0hOS1dUSzBYX2JjS00taU9DTFpCSXRNME1Ucw?oc=5"
+      "title": "800조 호남권 반도체 클러스터 조성…대한민국 산업지도 바뀐다",
+      "published": "2026-12-21 07:30",
+      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02QkppTndCRVRXbHh4SWdKck1tSll2cUZBN3NkREx0TDdGVWlvTkZvNlRsT1d4dnVJbm9yMUlBZllVWjdRQk41RVBJVjNYeWxGYXpFY0dMbDZvUURIOW4w?oc=5"
     },
     {
-      "title": "납 수치 낮추는 주사, 지키지 못한 건강... 한국산업보건의 민낯",
-      "published": "2026-12-19 16:55",
-      "source_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSkN5cktoVGpDZlFRZXktTVhKTHBKRlkyLUJZbDJvZ3hlekl6UHVtODA1eEtQRW0wTXc4RDNoal9iQnA5NHlheXBFU0hUbTZkY25fUmYteTA3TmtVcnAxbzVUTk5jQUt1T0U1YjRZR1VaVVhXX1c40gF0QVVfeXFMTU5weW55NlEzVjZfUUo5VW83cHNYNUFINkVFYzllUklxMG5QeXg5bEtKbGpQV2Mxem05VEJFUkkzaV9TenNXOXZ5LWd1T2xZVFRRRVJQdS00bG5VZVhYUVZiLUE0S18tQ2NCNjdwMmtrYThULWs?oc=5"
+      "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+      "published": "2026-12-20 21:13",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeFFDM2Y5QnV1c3hROUxLdE5tZ2VWME1WZDlHT0kxSFVTU3V3U0xwa1dtZ3dhYXk2dlEtTWZ5cm1TaEs1dW9JdDFvMURqeUVyQXZ6MW9DZ1Y3OFXSAWBBVV95cUxON0U5SWJNWmdwdnpSSkxEWDNuZGs3cUk1SEhqZWE2dTdKenAwdnhfUHdpT1RFLU5zcTVUZWF5bVdoUHdLUlo5MTNDVDZEbkEwY3NiVkxSVzYyV3NyR2E2ZEc?oc=5"
     },
     {
-      "title": "한국산업인력공단 경남지사, ‘김해 디지털국가자격시험센터’ 개소···연간 2만 명 수용",
-      "published": "2026-12-19 22:37",
-      "source_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83QnRlWHZLbjJBNmpaSzlzTnA3dFRlVDJDUnZ3WWd6ejlXSHdZT2NtSWI5R1NsX00zdG5NZXlLcDM2SVlUUk1lSW1vVWZmWm02eklKWA?oc=5"
+      "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+      "published": "2026-12-20 21:58",
+      "source_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wTXk5aElBMDJiMWVQVkxSbWtaMFBhX0ljV001YlZjMFpqbU1RemMxdGVoV05SRmh4bDhsLXlxNXZEQXhvcW9aQXpXWXVIMFRmcTdTS2NNdnExbGFWblNKazN1U183RnU0TkE1d213MVQydTNxWWZJadIBeEFVX3lxTFBTRlBzMzUyOWJpOGJsWHJVSHhpYTlPN1VxeUo2bnlIRThYVlgzNDZHN2tsZGpTbnNqc21TM3dZZ1JMeS1pVVBOSF9Bdmt0OTFRSDVrLTNvbjk0NHpEQjl6LW5lRzRaNHY3N2ZIYWVsbGh2U3JzU2c1WA?oc=5"
     },
     {
-      "title": "한국은행 이전 반발에 부산일보 “수도권 기득권 지키려는 모습”",
-      "published": "2026-12-19 20:35",
-      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GVlFjMHh3a1NvbmphLWpKTERtSXo5U0lCSkpVWGg1emROOU1FMDN2WjlhcUFXTE5XWF9CaUZxeGdwMGVWd2lXUUpUZ1BOMHhJRkJqcmIwQXR0ZkVBakxhZVNBbVctT3liVDVDYldZbDM?oc=5"
+      "title": "한국산업인력공단서 8만839명 개인정보 유출…이름·전화번호 등 9개 항목",
+      "published": "2026-12-21 05:15",
+      "source_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ib3MxYVFtNGRpUHJMcDlvblliZ0tPS1dfV2Rob0hKTUFsLW5oRjYwc0lxY2NWYWgtRDd6TVA2LUtOUFpjcm9jR0hPYk9Hc25mN2ZfRW5RMTByVEhrVk94dnpxMA?oc=5"
     },
     {
-      "title": "AI·디지털 강국의 역설...한국, AI 사이버 공격 가상 분석서 노출도 세계 6위",
-      "published": "2026-12-20 00:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwS0RVWmZvR0ZKd2RJV043UkkzRFlsTzJrUjRzLTEwTy1EUmt2MXNyTlhmQVFTRXUzMURJczBqTDViSjRtMnM3dUZEMFNqUzdMeXBFWlZQdUJCTVJ6NWVtQldmWTlrZF8yZFE?oc=5"
+      "title": "AI·로봇산업협회·산업기술시험원, 로봇 인증체계 간소화 추진",
+      "published": "2026-12-21 00:46",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSdE40UndBdG1yUjBHblUzY2FsVUNQejAxQk9TZjh6bS15Z0NUaE5iSXBWSk5WbHBvQ015b0V2ZDdmbnBUUzRHSVpwRDJYV2E0ckdaQTFuRlVQMVBTdllVOHAxVzNreEVOb3U4?oc=5"
     },
     {
-      "title": "호남반도체 도시공간 '어떻게 짤까?'",
-      "published": "2026-12-20 02:33",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyY1BsOE1BamdkTEZFWFVHdUgyY1ppX3p5MVI5QUwtVGNEc3Z6UlMtVWJpeFBtZkRKWU9KV0liN0dkZW9mOHBuVXRqWTRiUQ?oc=5"
+      "title": "한국산업인력공단, 8만839명 개인정보 유출… 민감 정보는 유출 없음",
+      "published": "2026-12-20 22:34",
+      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUkhPcjZ0SnFURVQ4NUxXQ0VNTFNRbjhUN2pMSFB6Uk52Qk1idTdoM3cwTDFIWC1FZ3c5WHhNQTYxX1cwZ18taUxLQ0lSN3JGR1V1aDF3RGhnYlNJN0NnaGliT2tCREFJLTVNYTJNand0bk1EMTY4X2xjY0VsRXNDVGM5SVo0WW1TWUI1aHpYNTNRXzMwT00xNVN2aWxad9IBngFBVV95cUxPUkhPcjZ0SnFURVQ4NUxXQ0VNTFNRbjhUN2pMSFB6Uk52Qk1idTdoM3cwTDFIWC1FZ3c5WHhNQTYxX1cwZ18taUxLQ0lSN3JGR1V1aDF3RGhnYlNJN0NnaGliT2tCREFJLTVNYTJNand0bk1EMTY4X2xjY0VsRXNDVGM5SVo0WW1TWUI1aHpYNTNRXzMwT00xNVN2aWxadw?oc=5"
     },
     {
-      "title": "“특허가 산업이 되고, 산업이 세계 시장으로”..과연 유망특허기술은? 특허뉴스, ‘2026 대한민국 유망특허기술 대상’ 개최",
-      "published": "2026-12-20 03:25",
-      "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcGFxWEQ2WC1JbS15NHlqemQ2YTVUV0x3ZDA2YW5jMXpaOGxLZGhqdEgzWWFfb2lCWFdTT3A3OWNXM2pTbFNTYk5ON2VDNWVsZkhhbDJ6YUlBWEdfN2kxWDB5QUVTR0Z6TXpEMmFld1FiclRob1E?oc=5"
+      "title": "‘국가자격시험 시행’ 산업인력공단서 8만여명 개인정보 유출",
+      "published": "2026-12-20 21:26",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKMG1fZW16ODJyZmo4eE9pM0JldFJPY3JBTXdGeVg0YUEwZ2lOZHZ4ZmtCZnVrTUNrY3A5QXlOYVB6R2NsTW9SQkhxRWxzQUIzcHk4M08wY0xGd9IBX0FVX3lxTE1ISDVXaklhNGxpamhocFRyUFhqOGVLNWdPQVlMYWdnMF9xSG5sSzhpY2FZSHZ4ZmdXNThDejBDNkZac1piRHdON3N6RVI4bzQwZnQ3MFNCc2xtblB4YTNF?oc=5"
     },
     {
-      "title": "외국인 노동자 없이는 돌아가기 힘든 한국의 산업현장",
-      "published": "2026-12-19 14:17",
-      "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZkZITFFhVi04Q2sxX3NZV1hMQlEzOWZkZVhlSEpxTThEd0dZNUVPanpMVGVxZ0VrT1lMdHBhT2JHSUJORy12T1gyZ3lXOTRraVZSTFVn?oc=5"
+      "title": "한국 산업의 다음 20년…AI 인프라·제조 AI 등 8대 성장산업 주목",
+      "published": "2026-12-20 09:01",
+      "source_link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02bTgteEhzLWo3OXlTckFHOThsdTZkSmZLOHlyU3M1QW1PMzluVk44aWhfaHRTTG5lTUVFRkNFQ1N4M1ZN?oc=5"
+    },
+    {
+      "title": "디지털 트윈에서 피지컬 AI까지···미래 제조산업의 국제표준",
+      "published": "2026-12-20 16:56",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81emdEczdKM2FfU3JLQ1RBaFRUQkhMY1VEWHNEUGVSZ3dlOW1mV0R4NzlHTktkMVJsQXB4X2htNlhoQzhWcWk5am5zc3RxQk15VjloQ1F6b1RhenJuZ05rUldmVDRDRzRjZWc?oc=5"
+    },
+    {
+      "title": "산업인력공단 NCS 홈피 해킹… 8만839명 이름·주소·전화번호 등 유출",
+      "published": "2026-12-20 21:36",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11NFRaNkVSRFBQQjlrNVZqVWlmbjBLMzNaMllzRkFKdXplVWJ0RElmaU9JdDVFYlBRZmpCb18yZ1FiNVJnRzdkQVU4MGRwaFl6N0UzRk9xQzc2b3RYVW4tN1QyeGNvRW9tclJjUFRR0gFzQVVfeXFMTm1jLXFmVmxNWXhrdHFlcGs3cTlkTC15WnRwcnBVeVhzQzlJWUpVYjkxY0ozeklwSkF2SElCcmNhNkJJQS1SbnpSNW9HMm9vUXRFUi1KWHpIYVNNTnd1SnZwdUtaZVBrTzdkNHlxWERhYVY0Zw?oc=5"
+    },
+    {
+      "title": "산업인력공단서 8만여명 개인정보 유출…주소·전화번호 등",
+      "published": "2026-12-20 22:58",
+      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4WjAtM2twRFJZT1puX29jal95b19CejNNa3RfR010aFdFY0lqZmR2ZWFMUjc0VUV5cDR3RU1SRmVEZktyelZ2RDNGTFRZMkE3cE5yZWhRZWk4TnUzTklKN2t3?oc=5"
+    },
+    {
+      "title": "인증 절차 뚫린 산업인력공단…8만여명 개인정보 유출",
+      "published": "2026-12-20 21:32",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PQnlXS2h4MlpJVDh2QkloTlRVOW1PcTJVY2lNd2k2RTBjRzdZdG80Z3J6LUJ1SkJDMEhXTk1ScDNKYkRQQ050X1VweHY0T1pLMWNZVE1CeGlLdw?oc=5"
+    },
+    {
+      "title": "산업인력공단 개인정보 유출, 8만839명 피해…내 정보도 포함됐나",
+      "published": "2026-12-20 22:53",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xUmdCc2diSWhQMVRoMUhhUkF4SzJHTE5ubXpkX1pVLUJNOWl3S3Zvbzc0bjdCQUt3Vm94bndmWncwSWkzcnR3YzRpVGdhY1Bfc2FzZzM3QmVVdEtUd2xBUFJGQkZma0ht?oc=5"
+    },
+    {
+      "title": "산업인력공단 8만839명 개인정보 털렸다…주소·생년월일까지",
+      "published": "2026-12-20 21:29",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUldpX2lnbXhhTG0yR1prelZXSld5anI5eXhoYkEtYWVuenY4SVJJYzFmeFdvRENuYWI0UVU0X1M0TTJOcnVSYVd0S1FSX2VadmNxSkxQVXQzdzZJRXZDeUJZYVhLZDc1QlpNR256UWcxMmdwWDJOaVRUaTZwOHlHWg?oc=5"
+    },
+    {
+      "title": "[연재] 산업현장 안전에 미래 달렸다 – 천장크레인 인양 중 줄걸이 용구 이탈",
+      "published": "2026-12-21 08:23",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ydUlUc3FXa1VMVEtPVTVtbnBXV0t6a1BSM08yczF6WjRJZkM2dUkwcFJMYnBBVzg5ZUF5RG82QTBDd1pMdzdzNmNBdWNPbEdaUnRJdnhscEVJNEJoZWFBaWNfcXdiUlZtQmc?oc=5"
+    },
+    {
+      "title": "산업인력공단 해킹…8만여 명 이름·주소·전화번호 등 유출",
+      "published": "2026-12-20 21:33",
+      "source_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQU9CS2JIY1VGZ1BlOWRoc3RCaXozSkpxS1R1NF9IejY2VW5aemNGZi1sZm5UYmloaGtUYjRieHZQUExaUklOYzF0aDZqZGtaOElUWXV1eTlUN2lsU1dONHhtcWxuMGEzTS1oVVRBenRYN01WRi05ajg3Y3ZHU3ZQMUdR?oc=5"
+    },
+    {
+      "title": "산업인력공단, NCS·직무능력은행 누리집 8만839명 개인정보 유출",
+      "published": "2026-12-20 21:36",
+      "source_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVOWxfR0huTV9JQTVfNkV0c05oSVBWdUlqbzBzTDZ3TVlHN3BTb3hsNlpleU9IbjhNTHBEV1dtck1mWDZIeDgxRXZpTjZxTW1sZGZ5R1hXaUktanlVLW4xNkV2VQ?oc=5"
+    },
+    {
+      "title": "우리은행, 해남 태양광 발전사업 5819억원 금융주선",
+      "published": "2026-12-20 19:56",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VQ0NfcTV4X3BnNUoyT0U1VEpTN3VTdEVITGZPOXk3QjN3cUNvdERjeXVxYV9nckh5bzJ6Qm5wcEliRmpOSDlEcE1WNk1EUHA5N3BjWTRRWS1CYTFEZXd0RUNSMFBpSUtfLVA4QWpCNGs?oc=5"
+    },
+    {
+      "title": "환경산업기술원·산업인력공단, 미래 환경산업 이끌 청년인재 양성에 ‘맞손’",
+      "published": "2026-12-20 21:30",
+      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pTnZrLXBPM0htM1RPUG1RUmR3UHB6TDRhU0dxb1FVQlh0RGRIcXExLU9HSXViRVNtaXlnT2V4VjZ2dS1oc3Uzd3BUQURXMGJoeFlWS1dSZElEREdWbG1QYzU5YjdLVEXSAWtBVV95cUxQVHhKS2NRZU9pcUJydjFCc3lndGZXdE10UW5Ec2RmQTE3ajh2ZTVDR1NrNHM2OEtENEx5bzY0X0wxMTNIX1V0TU96YklsQXdFNzFKd29HUW5Fa1piSF8ybEdnNmpJeTZmcW9YWQ?oc=5"
+    },
+    {
+      "title": "작년 e스포츠 산업규모 11.8% 증가…\"지역 소비 증진 기여\"",
+      "published": "2026-12-21 08:43",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92UkJGV3pwOWM4VzJ4UjNkZjJndzkwUkp1ZVU4S09ZOTRuT2hLR3R5cUpJdEF3dUJIcjd1ZG9iN0dqXzRib1lzZGhVNExYMmdhQlFaLTRIMllxaG_SAWBBVV95cUxOd0VLUFdzcGpPT194YVdnb2xWNVZVdnh2c2dILTE0SlZBbXZ6VUxIRU1iZXlmaEdTTG9BUE9CSkRWN19aOW00bEJWNjR5djg1d3FLb0pDbjhBMHRJZlVYWU0?oc=5"
+    },
+    {
+      "title": "우리銀, 국내 최대‘해남 태양광’5819억원 금융주선",
+      "published": "2026-12-20 21:58",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kWG90RWYtX3dvWlI1TlpNZHlOLWJvdHhXS2pzYm4wU3VqNDVVZVR5RmpIM0VqSWgwOXQ2a3JaTWN0TVhKeFRBX2k3Z3pnOWsxX3dPNFg0WUJRRkI1ZkJaRmQ5dU11VDN6V3Bz?oc=5"
+    },
+    {
+      "title": "국가직무능력표준·직무능력은행서 8만여명 개인정보 유출",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Dc0dJa3NPUjU3MG84bUJONXc0Tno1Wm11aV9zM3NyTzZFNkg1VlMtWFlIOFhzQ3JJTUdQOWZFek53amtGdWIyX0QyMldZaFFka2J0ejNsWmVlYmphR1EwbVJVdzVHQWdfUnpLRTlvamF0TlVo?oc=5"
+    },
+    {
+      "title": "한국뷰티산업무역협회, 화장품산업 네트워크 확대·차세대 경영인 육성 본격화",
+      "published": "2026-12-21 04:08",
+      "source_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZHZEWmIzR2ZIcVRqYmo4dzUxLWU0c0Jmd2d2Z19nWHNlZ3ZXZjZIQTZMLU5uazZJUlo4dzJvZU40YzVyNFU3YUdaX2dFN3phbHhwRkxIWU5rWVY1c29TMjZPZw?oc=5"
+    },
+    {
+      "title": "[KHARN칸] [열산업혁신코리아2027] AI냉각, LNG냉열 해법 제시",
+      "published": "2026-12-20 18:45",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2V2xBWlhYcHNaYlkxWW1WZkFnM2pZVFdFNjQtbDFWeHpZNjZ4alc2ZlZxRVBXT0pPNW5ibGZXSVAtNmVLZExVX2QxOGxURDVNMG0xQWlyMndwQ1E?oc=5"
+    },
+    {
+      "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+      "published": "2026-12-21 08:39",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pejV6bUJsY2tZOGE4cmNyY283RXlkNVRLSW1LZVJSN3lRUnZpeXJYdXBBM3FtOHVvNzZKVkl1WjFNSXN4SzROZjRlYXQtZG5FcVlxZl8zNndYVGlBUVdaWmJ3WVo2Q3BOVmlMUw?oc=5"
+    },
+    {
+      "title": "[KHARN칸] [열산업혁신코리아2027] 열에너지기본법 제정 논의 ‘본격화’",
+      "published": "2026-12-20 18:36",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaV0s5YjVRdHFrVC1rbkpyeWRoM09FQnRENXRXbHZnWWY4aUhxQ3d5UFhVNkNrbTVxVkc0dTFURUlUNDdoOWRMWlMxbnZWVmd0WEJ4cThTZmw1eVE?oc=5"
+    },
+    {
+      "title": "산업인력공단 누리집 해킹…이용자 8만839명 개인정보 노출",
+      "published": "2026-12-20 21:51",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UU21wdnpzYWl5TlBHRllrSnU0Q29YN04wRW1ycW5lNEZrYnladDBwYVB6YzBvcHhsYk5LenUzeDlNMG8wUTdBYlB2a1pNLWg0Zl9PRkVOQkNEWEczREZYOUJCdTQwdnZ0ZWRhaNIBcEFVX3lxTE1UNWY5T0t2MG1WaXFCX0N5dUFoa0NFNzg0QTlnQ2FIVEhNa3dGaVd0LW42MlJFSXBtTmJhZjQzOENJcEtKRTdFQWN2a0Y4bGhCbUVNWjZfQTVYWUtRSk1aLWhOSC1IU19yLWRIb2dnSDY?oc=5"
+    },
+    {
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+      "published": "2026-12-20 22:07",
+      "source_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaG5laDk0cEJsTXpJc0U0cC05MVEtSnFoUXRNelpRX2Q4UE1PbVBEN3ZqS0hYVlFrQklpcjByNG5UcXJNLXpEZWVNY2VEOVUxZTV1Yno5YUtfTGdwOXl2RFRzZUtiYXE4WmlCS1hvSFpxekxDaktuYlowSkM5SkhZV0N2ckRfSE5pWUdKUVBzVzRRTmNNc3ZsWA?oc=5"
     },
     {
       "title": "해남 태양광 발전사업 금융약정식",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ZlZJNjdhODUwUk84M19UM084Y3ZJdVc5UUZQcTFHMmg5UW1vUURiTWl6aUdrLTBncVJjMWgtRUtHcHlkZjZ2eWtQdXhoYkxEMFp5UUVRSUtPaE14a293U9IBYEFVX3lxTE83ZlZJNjdhODUwUk84M19UM084Y3ZJdVc5UUZQcTFHMmg5UW1vUURiTWl6aUdrLTBncVJjMWgtRUtHcHlkZjZ2eWtQdXhoYkxEMFp5UUVRSUtPaE14a293Uw?oc=5"
+      "published": "2026-12-20 09:02",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83T2VSNmo1LTk4QndUYkFsbHM2OWhUVVVjcUxCLVpUS3Y0d0lVOXNSN3NPUHdWSGhIdVpCcFRwUUFqMlA5OUFiTmFlWkJ2amxSZWI4Y2tXa3VTR21KYkxIatIBYEFVX3lxTE83T2VSNmo1LTk4QndUYkFsbHM2OWhUVVVjcUxCLVpUS3Y0d0lVOXNSN3NPUHdWSGhIdVpCcFRwUUFqMlA5OUFiTmFlWkJ2amxSZWI4Y2tXa3VTR21KYkxIag?oc=5"
     },
     {
-      "title": "경북 포항시, K-로봇 산업 중심도시 도약…한국로봇융합연구원 펜타시티 이전 추진",
-      "published": "2026-12-19 17:49",
-      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hVl9wWDhwV01ZS1hKM3B1dnFSbDFJZ2FGZjNibTVyeXhTbmpLUVhNd1hFWTJCLVc4MUxCQnR5MzItLVhiZjc4U0ViNHBJUUxacmNhWFZlNXdsd2puTVE?oc=5"
+      "title": "[금융] iM뱅크, 한국산업기술기획평가원 주거래은행 협약…NH농협은행, 소아암재단 후원 / 우리자산신탁, 전국 최초 민간 제안 도심복합개발계획 수용 / 신한은행, 퇴직연금 전문지식 경연대회 개최…신한은행 \"고객만족도 조사 10년 연속 5관왕\"",
+      "published": "2026-12-20 22:32",
+      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14SGpmaXpMaHFGYWd4dUhEZENfbXZVdlh3cFV6UzZDQkZiR3B0QXVNRnFZb1JKeE5GMUE1VHNHV0tkTkFwckdtTG1HN2dBNnVIMHc1a2QyV1YybkVhZ1NZTzBTbGhzOGNPSzZUY3FHbXlvdw?oc=5"
     },
     {
-      "title": "안전보건공단, KOSHA 옴부즈만 회의 진행…제도 과제 4건 개선",
-      "published": "2026-12-19 10:59",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TOVNJUElsdjBkZXJOU3B4SXQwdEV4eXFSUUxqZkhCbVdscjUxVU1ydE53eGxZTS1obUxsWlRWZFlYYkYxUDNaMTI3NWttbXB3MnNKTUJ1dnRJaUk?oc=5"
+      "title": "애브비가 주목한 차세대 KRAS 표적 항암제, 한국 임상 승인",
+      "published": "2026-12-21 07:28",
+      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFX2xqZl9DQ2RaQ3poMy1OZzN1a3VhNWxyQzV3NWRfREw2czNRM01VLXJKODQyaEtlMmpXR3hlRTJrYXZDM1U4bXJIZU9jbEVna1hJQTM5bGFUVDBNNVExa19zYWJpcHM?oc=5"
     },
     {
-      "title": "부산시, 서부산스마트밸리 통합관제센터 구축 완료… 스마트 안전 산단 전환",
-      "published": "2026-12-19 11:42",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrV2c1QkFjNGhJUDNlUHJBLUlnRkZhOHphbTMybUJSd1dqUTJhdk9oYWJwcVNScVR2SDNUVFBfY0I3cVNkeXZNSExoYnNxNl9NS2JEaXZhbGFNMlFGRERQSVhXSUtpQkU?oc=5"
+      "title": "소방청,한국산업은행...올해 화재피해 소상공인 6개 사업장과 따뜻한 동행",
+      "published": "2026-12-21 07:40",
+      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNkZpbVg3allHTzNVeEZTV3JYaHpqTDlWcDVnWjhxRUFORXZJcGtEejFSc2hjUFZTS1NNbVh6M2Z5cU1NTFpVSS1nX04yUjk5amRIUHJOVTNvQlFXOHR5LTQtUzQwQQ?oc=5"
     },
     {
-      "title": "광주대 대학원 뷰티미용학과 김수지 박사, ‘신진학술상’ > 뉴스",
-      "published": "2026-12-19 17:48",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wM05Id1ZUc3NtbXZkMzlPWUJGQ2Y3UzdxT0pzV09XaVloYXZoeFFDQmhXMWpGNFMwNlBnSExaU05QRC1IcmZndDVHdw?oc=5"
+      "title": "우리은행, '해남 태양광 5819억원 금융주선'…국민성장펀드와 국내 최대 규모 추진",
+      "published": "2026-12-21 08:44",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oZnVtWl90UEFlOTBBak9yeW12eWp3dWM3RW5DUDRiZE9qcXR2U1Bkd01FNmtCN1dIcE9rU0NrNmJicmpxYzNWdXNaZjBhTWFScXMzdkw3SUI1Z2dGQnp2b19xYmxKQVlfcGc?oc=5"
     },
     {
-      "title": "전남광주특별시, 미래에너지 산업혁명 포럼 개최",
-      "published": "2026-12-20 03:56",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ya3dtMllWRENwUjBuN3hHQzd2d2VvTXotUmhvakEtRkV2VWVDd3ZYaV9hUHJRM21uQ1lEUm9EYjdtOElGZ1VfaURCZlhVdw?oc=5"
+      "title": "은행종합사회복지관, 한국산업은행서 도시락나눔 후원금 144만 원 전달받아",
+      "published": "2026-12-20 11:45",
+      "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rbzRDTU4tdlFiRi1sZmxQTUVMN0h3NHhFMW9PS1VSQzJSaDdaZ2lhY21seHVuSHpqTm0zQ3pxNzZ6TnVsZG1nb0xjaGgtRFR4bjVzOXotbTZreWFuNWs1d1VvbzhoVm51am1BNXgtcGpsaDdNT0HSAXhBVV95cUxQSV9CQW9hQzZVLUtaMlIwYzJLZ1ZKck93WWhiekxQQTVObkJIc3UzOG5TdHIweHNzVkVvb1RBLXNIYllCZnBWRjFkNGt3bjRENDZjRWJRY1hRaFEtWkdDX1YwckhfdlVJRlpTWGZZYzZMcU5SMFNQRFA?oc=5"
     },
     {
-      "title": "광주대 앵커사업단, 제조기업 AX 전환 앞장 > 뉴스",
-      "published": "2026-12-19 14:45",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXeVlsS0lFS3dZWDFhQndrMWhmMDNuRDVXT2FrM1MzcVJiYnhMYmlmQU1yWnhQLTBSb0xndTgtYUJEd3g2aXdfSnJxTQ?oc=5"
+      "title": "산업인력공단 8만여명 정보유출…이름·생년월일·주소 등 9개 항목",
+      "published": "2026-12-20 21:31",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiQ2hPWTA4RjhfOHFSRm4tZVBFV3hsOEZ3bnprRW03cUhUTzJRSFZDNzU2a1V3MnNzanVjSDlibXVicjN4dTBuWlFDTDRqUW9wQ2ppcWx5STJXUGFaR3hnMdIBeEFVX3lxTE93VDVHQmdWWmVYZ2szamVUNmVXSzhTQVMtYVhvSjBwT01wT1BGWFZEa0lrdlREcU00MHFFSzYzUl9HTDlFUFFzM3Y1RWloXzVrODVYX0psLUxUa19tY2prQWExQ1VMeWgtellrWVRVcUJ4ZnZMZnpoRg?oc=5"
     },
     {
-      "title": "몽골 국회, 대통령 조기선거 준비 결의안 의결",
-      "published": "2026-12-20 06:17",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93VXRZdnk3OTl3MzhIdTBzdDN3cUVab2d3VWJ3YXR6dDRWNHpSYVRqV3FWcnY0cjNIemR5Y1NfdmdQblR4alp2WWpkV1ZOQQ?oc=5"
+      "title": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rclZUSjUzblFKclhsZFRSYmY5QlFoZl9Cbm5qUVZ5NjFuM1NzUWtrTmtTaG9neWxkalN4VXZRRUFTSm94WXRIWGgwai1FNk5YV0VFM0tDNS0xc2vSAWBBVV95cUxPZEFMRS1Wa21id2tqVHNMSm1sc1JZS3VpbTdtU3R5c0JQOWZ4VXpvcFdyM3JWV1JuSmdqa1lxY1h0NzhnY0xHVXBraVJhSU9SeTZKaGVnNVFhanV3aHBPWVU?oc=5"
     },
     {
-      "title": "[한국IT산업뉴스 마크강 인터뷰] \"태양광 부지부터 한옥 투시도까지\"…현장이 묻고 마크강이 답한 AI 18문 18답",
-      "published": "2026-12-19 14:58",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94cDBmXzBMRXk2SVhteWtkbzdHNEpXLWlaVkRVNXRIdURDOHZSZGk2MXpsYXhHcm1oWDNHblJNRHFPRHMtNkthS0gwYy01QQ?oc=5"
+      "title": "‘국가자격시험 주관’ 산업인력공단도 뚫렸다…8만여명 개인정보 유출",
+      "published": "2026-12-20 21:44",
+      "source_link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9adzdVLWpjUGhkYWUzbkE3cW16bzFacG1nMWN0SXVpMGdJNGFrQ2xGSGRmeXRMUnVIR2YyTnNrMHNBNGZzTVE?oc=5"
     },
     {
-      "title": "화순군, 식품단지 산업시설용지 매각 재공고 > 뉴스",
-      "published": "2026-12-19 13:53",
-      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tYms5ZWEyNjltMjA4a05sTlowbTFFWW9XUzI5b1QwOXdlSlVfUVhaX0d4djRHUkdNSm02elFQVGdTcVZVamRINlRPaw?oc=5"
+      "title": "소방청·산업은행, 화재피해 소상공인 지원…올해 6000만원 전달",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YVWthS3JvX242UENpMFVodzNOQVZXNmxqcVB6ZUoyYmNZVTRnVWM0RGlDYmo4NGh3YjNjcU9CbVAxTGRVYWcyX01EemxvUjgtTkQ5TQ?oc=5"
     },
     {
-      "title": "“기술은 미래를 열고, 사람은 감동을 완성한다”… ‘SVAIFF KOREA 2026’, 한복의 품격으로 세계를 홀리다",
-      "published": "2026-12-19 18:12",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15b1ZaTGYxejN5eDhFalJfYlBXbG1PWjBnTFZ5RzBJa3htVV96NGFqUTRMWkpTX05neFV5WkV6bVRGdGVzdFRrOGd3aE1Ddw?oc=5"
+      "title": "한수원 이어 산업인력공단도 뚫렸다…개인정보 9만 8000명 유출",
+      "published": "2026-12-20 23:22",
+      "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0WTJlbHhlbk9Wd1lfTDhpcDVSNk9nVVJneXg2cHRMMGZGZFFUel8wdXR1LXpvbjVHSmNOVW1FUER6WDhWWGhLbTE1dmRxSnBuRmRR0gFTQVVfeXFMUDRZMmVseGVuT1Z3WV9MOGlwNVI2T2dVUmd5eDZwdEwwZkZkUVR6XzB1dHUtem9uNUdKY05VbUVQRHpYOFZYaEttMTV2ZHFKcG5GZFE?oc=5"
     },
     {
-      "title": "임진원, 지자체와 손잡고 석재산업 환경피해 막는다",
-      "published": "2026-12-19 22:40",
-      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzb29xcnN5dEN1YnBLbEhBbC1Lejg3LW1WWmtKVGp5WXd6SnhqQjJwQ3hVQmtMSWlhMUI3RTZ0SFJzVDRJX2QydE9ZSXdGd3Y3anMtcUM5OTEtaFN2ZzZleTF3WjE5bW9JZ0tuQmdR?oc=5"
+      "title": "산업인력공단 NCS 홈페이지 해킹…8만여 명 개인정보 유출",
+      "published": "2026-12-20 21:17",
+      "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6VElXYWtoMkp2YTFvRXNLNXQ5ZG0zWGtQcXpvTXZkOEVwY3BvZmc4UHd5aFcyb3UwT0E0d1BsZXhEYVl4LTZjNzM5R2pKUXJJRnVn0gFTQVVfeXFMUHpUSVdha2gySnZhMW9Fc0s1dDlkbTNYa1Bxem9NdmQ4RXBjcG9mZzhQd3loVzJvdTBPQTR3UGxleERhWXgtNmM3MzlHakpRcklGdWc?oc=5"
     },
     {
-      "title": "알파행복신문 AI 언론 솔루션, 기사 쓰면 영상·쇼츠·번역·법률 검수까지 한 번에",
-      "published": "2026-12-19 18:09",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jV2NsMkgzQW1JYXlwR2FIWXJBc0FvekJ4MmFMSDhJOXB5WUI4NmhPMXFiVkJISTBvUkZoOEhYdm9JVEcxaXhSaGlJNFFNZw?oc=5"
+      "title": "우리은행, 국내 최대 해남 태양광 사업에 5819억원 금융주선",
+      "published": "2026-12-20 11:13",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mQXVhSmstN0tDS2xBTTZ6M0d5WHY2aUNsRGtZZ09MMEdLUk00UFUxdm8yUkVFRU91R1ZSa1Y4MFVWOWRlM2gyT0xycE1uUDg3SVI0eDlOTUMwS1NHcklWNlZsVjhGaHJiVlRPXw?oc=5"
     },
     {
-      "title": "245억 원 들여 나주에 '사용후 배터리 종합관리센터'…전남광주, 국비 145억 확보 나선다",
-      "published": "2026-12-19 17:16",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Hb1p0bzRTNENoZjhzeWswVzFTM3JSQmlpbjgtQUV5eFdCWGpfWWpTQ1hNRTZWQXd6VzdtY3cwdTMzei0zVjczS2hpWTBwdw?oc=5"
+      "title": "우리은행, 국내 최대 해남 태양광에 5819억원 금융주선",
+      "published": "2026-12-20 09:01",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVeXQxbXhlQTE0NG5LYkFWOERwZDJWWG1FOFRyTWxranp4bUE4dE9JRW9uM0FkMjlVOEtOYUVDcTBRQ1QyUGxjNUs2bGZ0b0V6ZFNWdkJMQ2M5Z0pFd3BXZDJhRUVEUHBfNDhCeFdQNWlPYW_SAXdBVV95cUxOdFZKT3MwdXhoWjA1Z2dMZEktM3V4TUZNVmhYZ0tKVW80aExaeTV3UzNwZDZkM1M4SmpVbjFqdHBrNFN0UDg5eXZjV2tQR0dxdzY2NEx1ZVlLbHNtcEZ6bnBjQ3hQQzl1OTBzUWlzcktPN0pjNGtBUQ?oc=5"
     },
     {
-      "title": "KIAT·KEIT·산단공, 산업 AI 대전환 가속화 ‘맞손’",
-      "published": "2026-12-19 12:45",
-      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HcmNtVy1QSWI5OVYyM1NJWE94dFRJekpZeHdKNmY0WHl1cWx4ZURBVWFMcGd3QVdpVUNYR3hRQXFXb0c4UEdmamJWN0lINEcxck9CVm9FVkpENFpPc3JGZGcxODcyQ0xQNi1VMnZrdHXSAXRBVV95cUxOOUR0TkcyckJpTmV0R0x6ZDJSZDlPam90a2xKYzRlYldaRVNjMzV1QVkzWm10U0FrV2hiQTVrRGItc2d6d0NnRG9RdmxnVlUwa2tJUXhKRUVrZmYtaXhQMHZEYkZyM1Q2eUxlMDRvYVhwOTNXZQ?oc=5"
+      "title": "현대차 새만금 AI 데이터센터 10조원…GPU 5만장으로 피지컬 AI 학습",
+      "published": "2026-12-20 17:08",
+      "source_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UUTFBWlNXVC1EeS00NHgzc1VmY25jNDQ3RERTZkJoeG5KTDczQTZnTlJwQkNuM0pNY0FxWjk3cmNjOE5xUm1iMjRWbGtkMlU?oc=5"
     },
     {
-      "title": "오늘의 건설 안전정보 한눈에…안전관리 상황판 구축",
-      "published": "2026-12-19 09:09",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQ3lKY1ZLNXF2Zm12emJEWUh0dTdjSktJWFhzSVZvR09UVnc0SVZLS3VfWUIyazJBbUpmQUhvTGFHYU56LTFjSnFMQjNQbWxFR2EteGRIdmlrTm5YNlgtRkJVNEtZaGdRYkE?oc=5"
+      "title": "우리은행, 해남 태양광 발전사업 5819억원 금융주선 완료",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xbF9vMzNrdXFCeWRKbVdVUXQ5RWtkZGJldXllZFk0Mjhad2NveXVtMTdoVVNfTGd1TVZOSi1aUzJPNk1QZzNuTHAtQm93djZNa094bmpfR0pVMVRXSjY4d3pLeml1SFprZThB0gFvQVVfeXFMTjM4UmtDQnNmSzZOemZfbU13R2RCaGE3U2d2U1czQ1N0ckZPZURYYi1CSG8xNU5WX2JPRXNlelIwUUkzWllzYXVUSGpfeWs1eEdTNlhYOUxjdUp2OVRCVWFNT2NydG5CallEdVdxY3E0?oc=5"
     },
     {
-      "title": "전남광주 체육회장 선거, 누가 뛰나?",
-      "published": "2026-12-19 17:52",
-      "source_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SZGY2d0pEMmRTc0xIaGF3TjBsXzZFdnE4bjI5MGRvanA4enQ1Tkh2VlJQQ3JCY2hsZGszQ1RvTGRYZWp1WHVNQ2YtSlU?oc=5"
+      "title": "산업인력공단 \"8만839명 구인·구직자 개인정보 유출\"…아이디·성명 등 9개 항목",
+      "published": "2026-12-20 22:47",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUE04bmUwdkQtaFJoVGpQSWVVWW82ZzVsZFVWX1BPVGNNWmRpaTRaM00zWURpX3FuazNDT2RCUloyY0FXVzBnTGg1NThmZWlBZElwRGNoMTEwdWFtbk5zQW5vdUU0VVQ5RWs4ZQ?oc=5"
     },
     {
-      "title": "\"AI가 더 똑똑해도 결정권은 사람에게\"…제2회 트라이톤, 'Axis' 1위",
-      "published": "2026-12-19 18:06",
-      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yam5GT3JFdkdScUFlTkFDSl9PVHhjVmJJVXZwTjFFWV9Ha0FkbGFJYVJNOWVVTzJiQ2VTcFNlX0tWTUxTVHV0MWZlRnJySlE2ZGRLM2pnWkZTbS1pOFk1VUltaXlXYV9wTDlOUFc0RdIBc0FVX3lxTE1MS3dJZUxYWS1jM3N3czVXdVpZT3Y4RzBHbzVjeWFQUUtWYWZ2TFN6V0k2REpEejdLUllMQmRkdlJOdTc1NEYyMFlpSDFYZVk2dzVpNmkyUV90LXV3SHBqMmp5SnBjTXFrVlQyalp4bDZFdjA?oc=5"
+      "title": "대구 동구, 대구시 에너지절약 평가 최우수상",
+      "published": "2026-12-21 00:43",
+      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqY0poQ2R5V0JtWjFLZ0RHVTF5RzN6TERITE5HYW0tNlYwbnFoaFU0MmI5YksySHhlSUMzeWoyaHJDMGRzUmczcEJsalhLZw?oc=5"
     },
     {
-      "title": "찾아가는 노동상담·산업안전 컨설팅…광주 서구, 노사민정 11개 과제 추진",
-      "published": "2026-12-19 17:16",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nY3UxamJGeGxudjdic2VZOERNX1RMMnY1RjlURGdUWmZPdEtFWkxmU19qSGk3cGxlQ1o2c3BYcHhGOXRfRXdPdzU2eTZ0QQ?oc=5"
+      "title": "우리은행, 해남 태양광 발전사업 5819억 금융주선",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14VC1GbmVPTWJRSlFmMU96M0M2THlKZk5FMEF0M0ZYS0Z4X3ZOUXBqcGFBU2lONXhKU2NpQjByTmExeHUwZ294b0IxTHlkRFpaVHdlR2llMEVDQ0pqMU1iVXhHWm5vR291WU9TeGlrQdIBc0FVX3lxTE5Xc19lM2Y3NndVb0NhNHM0QVBZTE0tV2VTSTVvUDIzb2pQUDg2WEs3OFJPeXdFeXpjRHlrdGVaaURNTTVPTDFDZ0std2hfOHVWNnhLN1FMTUptb3FRa0M4ZzZLbHRHZmk1Tkt5UERELXp5WVk?oc=5"
     },
     {
-      "title": "환경산업기술원·산업인력공단, 녹색산업 이끌 청년 전문인재 키운다",
-      "published": "2026-12-19 09:59",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzV2pOaGdMbnF3WV94cWs5akktZUtfZ185bzNXSXhNclJMSHlHN2VtS2lyMms5UWVXQjBVTFFaXzA2N3NEckJfeFIwN2gtRHpLNjdFRG1jN2JzcklhZExaOXl4T0NNV3fSAWtBVV95cUxQOUJDQmE5bldUTTAyRTdUYXhwZUI2N1JxeTVZSENQOFV0Q3pPVlNIand4bWJ1NjlYRHNWZlhGWU1mM2l0OWd3a3FzSGx4WFdzSl9UaUNfTU56b0FsdlVDMzNuSGtYRGc4TUdKSQ?oc=5"
+      "title": "소방청·산업은행 ‘따뜻한 동행’…화재 피해 보상 사각지대 소상공인 3곳에 3000만원 지원",
+      "published": "2026-12-20 12:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93b1FmdXQ4ZDR5R3dOYmF1QWpwYWJHS1FnN1R6MTFmczV5eXJwZ1RfbkJOZjBJdmtGNlVSODFDWlBkdnJKZzR2VFlkWGdaSmtoamV1SkppVmMxZGN6ZkctaUJnWnZzRTJSNnfSAW5BVV95cUxQb29kSGRlWk5rel9WazBTSThMc0tIMWM1TXZNLWkzRzdJRHVxcUVBS01sd2xURVdoWkc0WXNKMS1NMFNHSl9lamxwZ2xaMG5WNVNhbzQxTjl6ZkFNNUE2bE5uVnZwczJyOUl1NExZdw?oc=5"
     },
     {
-      "title": "[윤성임 AI활용법] AI 에이전트 오픈랩에 결제 실증까지, 기관은 내년 예산부터 봅니다 - 에이전틱 AI 커넥트 2026이 그린 세 칸",
-      "published": "2026-12-19 18:12",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SNzQxMjV6U2hVSmd6eFlJUDBrUzJUcDNhT0Q4WkR1VHNiRS03N3hwX3lwWHI4VmR6Q2tEN0QzQXphVks2TVJMR3N0cVltQQ?oc=5"
+      "title": "한국소방산업기술원 김영미 과장, 소방정책 경진대회 상금 전액 경기 사랑의열매에 기부... ‘나눔리더’ 가입",
+      "published": "2026-12-20 10:27",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oVDV0OHFOSnFDelpoTU80TllJak9OSVg1M0tfTkFiaml2QnZVX3Q0TkNZV0FhRVpXUURIRGJxLTZieVAtOGpDbWxCZVBzSVlaSXhMOVkzS3FCZ2xYblZJVzJCaFRyQk44ZUJuNFVR0gFyQVVfeXFMUFpyZXN0WEJJSzdtQ09nN0ttVVNOSTd3ZmJ6Z0VmUTdPY3JNM0FxWHpmNW1lb2dqVXhvMFp0OVJ6Sjd2bUdZYlpvSmVDeTZFX25kMURpQnk4RWdoaGx4RFNnenluX3ZjaGN0SXhCQkc1NzVB?oc=5"
     },
     {
-      "title": "양산시의회, 제2차 정례회 폐회",
-      "published": "2026-12-19 19:01",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jb3lqRzF5dDJPLXNsYnNaem5DajQzUFNhdUdPcHlzdDhPLTFBQkljYjJGcGxMMDVuRW44NVYxMWxHU3BJNjVFbXkzeVB4QQ?oc=5"
+      "title": "“특허가 산업이 되고, 산업이 세계 시장으로”..과연 유망특허기술은? 특허뉴스, ‘2026 대한민국 유망특허기술 대상’ 개최",
+      "published": "2026-12-20 09:25",
+      "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcGFxWEQ2WC1JbS15NHlqemQ2YTVUV0x3ZDA2YW5jMXpaOGxLZGhqdEgzWWFfb2lCWFdTT3A3OWNXM2pTbFNTYk5ON2VDNWVsZkhhbDJ6YUlBWEdfN2kxWDB5QUVTR0Z6TXpEMmFld1FiclRob1E?oc=5"
     },
     {
-      "title": "알바생 영상 화제…이삭토스트 매출 급증",
-      "published": "2026-12-19 19:21",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zOUpkQTBtMnc3X1ZVZjE5ZW1LOTNncEZKdW1vSzRGR3haRGNCRlBqV25mTDFfYTNVWUNkamFSUmdEeG52cWNhRTZBNmtnZw?oc=5"
+      "title": "우리은행, 해남 태양광 사업 5819억원 금융주선…국민성장펀드 첫 태양광 지원",
+      "published": "2026-12-20 19:11",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnRG1sTjBsMENva2RmY1NyN0JTb0ljN0hwUzZsM0p5UmlTVFZfdUY3c0J2U096MVp3b01fT013Qks0T1ZWTDVydm4tTWE2MmNyczk0TjNjNUtEY0VCNjB4cHRJT0lSUzg1NXlnTHVB?oc=5"
     },
     {
-      "title": "한국체육산업개발, 제15대 장재옥 대표이사 취임",
-      "published": "2026-12-19 09:35",
-      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55SWpUSzFMN3p2dkZTYUlYUFE0RkppT1l0Z1cwUU05NlVHbS15anhhbFZpT0tuT2w3MEQ2MU5vLWUxQnFPMDNBeTZCR2pvMEVkVkVaQjIwTnlQVTl5U3FsU3Nn?oc=5"
+      "title": "우리은행, 해남 태양광 5819억 금융주선…SK하이닉스 RE100 연계",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15TzEtcml2THdFWkpuX2JBS2MwNWx5VFJMcTc3VlVqcnlUNmJZaDBFY1p1NllKcEZDYlAxWVIxSEVrOVNtUEMzWkFYMkxaaERVZ2w4dVZrMWZ5SjZuNklyblBldkdPcjVMckZB0gFuQVVfeXFMTUtGTHIwRFhuYVdoZl8taWhMY3NSRkVONEtTalZXeDg1aXVMV1p6ZHN2dTZLQmJuQ0ZDdDRYWnlkNE83TUI0SWRBMTJNdkh1LWI0ZVR1M0R3eE4wZXdTS1UteE5BN2ZORW43QkZBdUE?oc=5"
     },
     {
-      "title": "2주 남은 병오년…‘KDB생명 매각’, ‘중앙피앤아이·홀딩스 회생’ 성과 낼까 [M&A복덕방]",
-      "published": "2026-12-19 19:52",
-      "source_link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PbzhWdV9HT1VReG84bGZuNXJEa1pzVnJ2MDNkRkFYSWJKbE5UdmtleUNoWU1sbGp3QXFUTm1JQ2xzQnFkNVE?oc=5"
+      "title": "소방청·산업은행, 화재피해 소상공인 3곳에 3000만원 지원",
+      "published": "2026-12-20 16:46",
+      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnMkRQN0d1RWk5YVlJcndfWEs5djMwMlppQUR1Rm5EY25IUU5zM0hyeEZYMi1xUWhxUlV0aTh4V2dWand6TWtES2tWTXBaTF9tSGpCMDF4QjdzUnFtOS1EVHhHTlJqYjFPWm9aWQ?oc=5"
     },
     {
-      "title": "조희대 대법원장은 법과 양심을 지켰는가",
-      "published": "2026-12-19 18:04",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KcWtlWVFwaWFydk16czF3bjF4M0VzN3ZoMGx3RkJYWTQzekozWGUtWXpiYVQ4ZXdCVUxfNEtiTFJwZGQtNTlyQXhRVDlTQQ?oc=5"
+      "title": "우리은행, '해남 태양광' 5,819억 원 금융주선···생산 전력 SK하이닉스로",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0MjQ5ZWpfUnlDN0VSaUIwQWZIZGtHdFFYeUFucUhjck1OTE5tZWYtUlh5cTZPX013X21DQVdTWEU3WDdNSW1nZUxQS29WYWVkSXpfOE00N1JUNFlMcmxlQm1xX2VNYXQySGlz0gFvQVVfeXFMTS05S2c4WVI0QmlFYkJsM0M1VGphUkd4Wi1QdlhucE1ZLWFBTTFTMDJPSFJkUThYVlBDSHpiNnZHRkN5VjRKeWtfNXRZYjhuWFVpN1RzQl9UYmVveDF4MkI1cDlOSGhrZ1BiRUtjNVFn?oc=5"
     },
     {
-      "title": "한국, 중남미 5대 핵심 시장 페루와 조선산업 협력 강화",
-      "published": "2026-12-19 09:43",
-      "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOYzdJc2JOLWx3VzlvaTNHbkJIWEc1RWYwSjFmam81ZnF4MGZLSlRpQkRLNGNMTTdpQmY2UkcxNU9CSENyeGdJR1NEVXo1blZnNWd2aGp3?oc=5"
+      "title": "우리은행, 국내 최대 해남 태양광 발전사업 5819억원 금융주선",
+      "published": "2026-12-20 13:16",
+      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oTEVwdGR3NzNmN1YtU0RCTnQwX3QxbzN2T05IXy1DZXZlSGwxU2Y0aVNHWV9qZmdPY21SOXI2YXdzTTdZY2x0eEVDRTE4Ym1wcE9yVWNBNVdneHJrZHZ2bl9DblRURVljTmVJR2h3?oc=5"
     },
     {
-      "title": "윤도현·이무진 신보, 한국음악레이블산업협회 '킨디라운지' 추천작 선정",
-      "published": "2026-12-19 11:04",
-      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnpfOW1HSU5RTC16bzZQbmpRRDdoZDVRNjY5Q2dMUEdWdTItMHFlcjZrNTIzSmtxQ29rbVQ2WXAtdjJubm1NdDRSWTdmMU1hWVBhLWJYbG54aWVlQlJ2RXFtXzFSX253emgwaWlHTFk5VThNbHBRYk05Y3YtelFRbg?oc=5"
+      "title": "토큰증권, 조각투자 넘어 기업금융으로 영역 확장중",
+      "published": "2026-12-21 08:46",
+      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NSlpiNVRrX2diR1JSemtKYnZ0cHhxb2xERm5UcFhWQk5JeHhZeUk3WThBM3psRnpScEZlSThCcXBfdjgtZlRZZ3JOMEEwUkhqX2FNaDNza2h0X2FaUVcw?oc=5"
     },
     {
-      "title": "중국 바이오의약품 시장 연 16.1% 성장 전망…한국, 글로벌 시장 공략 확대 과제",
-      "published": "2026-12-19 12:36",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WdkRrZ2hSdmNjTnlabVZzZlpBTFF6UC1haHN6ajFveF9IcjJxZlpkTi10VS1QVVZoeV9hSDBtczlNTjMxa1hteUtsNmExZXhGRE5OTS0zR0UtbUJhRXVmYXZWSmFyUHc?oc=5"
+      "title": "상장 전부터 성장기업 잡는다..공모 한파에도 증권사 IB 조직 확대",
+      "published": "2026-12-21 08:31",
+      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fRTEyQ2xvSFZKYVRQYTVGUUEwMnBLNjViaUZIaWg3aU5Yd0EzLXhxSWNhZndON214ZHh1SHZUdzdicUFxMkRZckRBT1lXREI5M3c?oc=5"
     },
     {
-      "title": "한전, 발전설비 조기경보 AI 시범인증 획득…74개 평가항목 모두 적합",
-      "published": "2026-12-19 10:28",
-      "source_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16RkR3QWZmTlF5dC1Bdzlud1gySG9GU1dwaVhSdUJoUmhPaUl4V3dJT0ZqOEpyTnplWG1vZkxBVWg1Z3k3Qm16OWRTOUhLeEFVQ3ZRUW1EZGdlSExSVmxVTXNtR3JXdlpmTzUxV0tFQ29EaVV0YlVLVDdEV1FrZw?oc=5"
+      "title": "\"AI 거품 붕괴론은 오해\"…외국인 돌아오면 주목할 종목은 [2027 증시를 묻다]",
+      "published": "2026-12-21 06:30",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ZTc4UG02WTRrZDl2T2Itb0RVaThjemJvTnQwQnNlYWc2a1ppWWUxbmN4emRwbjBJM18xZ0FwZUJvMjRSc1A0SFdzVDROeDNVZkpjcE52OTB1dw?oc=5"
     },
     {
-      "title": "동아에스티 ‘엑스코프리’, 난치성 뇌전증 치료 새 지평…1년 치료 지속률 90% 넘어",
-      "published": "2026-12-19 15:54",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UaTVXOC1uajVPTE4zbjRtVV9VTlA1X0ZxVDU1ckVsbHFpSWRGS0tYTkxwWV9ZNjVWTGwzRVFhY3o4WW4yWHJqUVZtaWo2cGRoaVB0TjhDczFsYUhaOFUwUzhQV0lYTlE?oc=5"
+      "title": "우리투자증권, 우리금융 기업금융의 새 성장축으로",
+      "published": "2026-12-21 06:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KY3drRlAzNmlfRmFCOS1oVHFXLW1FRmxYT2VCbHRFODNPcTFsa1o5a0QwQXZfRkZGakhwRU5XZmJmNXBJRnpheXVyT2VPOHAyaURkcVRCZk9RNkZMbTRwN0pDYVlJdw?oc=5"
     },
     {
-      "title": "2차 공공기관 이전 23일 발표…전남광주, 에너지·AI·농생명 기관 품을까",
-      "published": "2026-12-19 10:22",
-      "source_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUSVV5NUVYcHFfa05fdWpZN2NHMFl1XzdQTHhnU1pYY0J0aEpxVjQ0Nk1LNlhTeGNvS1ZkWFRBT0NXc0pINkhtdHVZWWtHbkJjTjJTRWY0aEMxSFV5OV9UYVJkaG9nMFBaSXpkRkZ3?oc=5"
+      "title": "이번 연말엔 ‘산타랠리’ 없을지도…수요일 밤 美 발표에 주목하는 이유",
+      "published": "2026-12-21 06:06",
+      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mZ01EYlR1SExFNmNxQzA3NW8tcEJaNTA4MmszbWx5YjRRU1hKdHQwcFJud3d0N0hlUjd1d2tWajlVdkVsT2F0aXZaMWVreE5QN2c?oc=5"
     },
     {
-      "title": "우수발명 수상자 연합회 ‘대평의 창(이영이 회장)’, 철원 (주)그래미(여명808, 여명1004)서 ‘2026 송년회 및 정기총회·임원확대회의’ 성료",
-      "published": "2026-12-19 11:44",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50dUFyNWp1YkJYYzVVbENwQmxrMmdCZFRRSXpPRWF3OE9tTkd4TDVnWWRTVWJFZVIxSVpvbWhWVDRkd0JndEtVSXB0aG14UQ?oc=5"
+      "title": "주식·금·코인·부동산…한국 ‘버핏·린치’가 손사래친 딱 하나",
+      "published": "2026-12-21 04:55",
+      "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtdnZ1Mml0aVRoeE9ZcTRkZmVwLXlQd2Q0MFhNT3RnN19FLTB0UnJqbTNQVDd3Nk5jWGZGa18xZmNaZm1PdU9xQ2t0LXdnNGxMQnpkVXVn?oc=5"
     },
     {
-      "title": "K산업, 페루에 생산거점···중남미 시장 뚫는다",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfaUcwaUk4dm1ucG1ta01sVWlIWTJuZU5pTi1USlR5ZXhzblZtcUxlbEtYeFlRS085TTdMb0JxdWstbElYTnpDU1dNSzRkc2Zwb0xfM0VLbnFnejlac1ctS0w3dWQ3RHUzVXc?oc=5"
+      "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+      "published": "2026-12-20 19:18",
+      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JSFRVdXdDZjRhcVhpMGFHOFBacG5mY3picHZHMzhOUGZrbnVWeXFXbnpSMTYyd3dXWlBCZG5pVXFVOFVtWXNNdmp5TXZ3dw?oc=5"
     },
     {
-      "title": "서울시 공시지가 조사·검증 노하우, 베트남에 전수…\"토지가격 제도 개선 참고\"",
-      "published": "2026-12-19 15:38",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12NEt6RzJaTlNrVDMyamw2ZDRsZDQyY3QxcFIweGR3dGE4eF85dDJIWl9NcHZObkNqX3RVQXJrOWY4cUxMdlFfZzJadjJGUQ?oc=5"
+      "title": "원·달러 1340원선 등락 예상…외국인 매도세 진정 여부 관건",
+      "published": "2026-12-21 08:36",
+      "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzTnhvMVdZU242VTRJTzFYSGtrRkRFX0hHcm82R3c4YWVqQjl2Q1hNc0p5dXh6eGViZmN2TUtzbEVKelFWX0Z3NnhVS1NQQUJwWXZvU2kza3JmZlNLQ0gzeVJjTkJyVlp5UEZmSGZwV18xQ05H?oc=5"
     },
     {
-      "title": "광주 갤러리 자락, 누비장 사제전 ‘연을 누비다’ 26일 개막",
-      "published": "2026-12-19 18:46",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBReFY0YUVYVlRqMHN6Y1hiRExiR1VqX1F4M0VnYXp1ZnZrdWZnX3N4a3JscVQxNjdPeVdMMkV2NEtFTVpPU3NkbkhMbXhqdw?oc=5"
+      "title": "휴머노이드 양산 경쟁 본격화…한국피아이엠, MIM 기술로 글로벌 시장 공략",
+      "published": "2026-12-21 08:52",
+      "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBubjFHSWdkWEstY2VnYTBiMHBzZDVhZXRoNE45b0dwSUNlaEwzSDlTekItM3FfcFBTeEZWNVVXbW9PaDduc0c5NmxCNDJlRGR4eHhjNU9LMk5yVzct?oc=5"
     },
     {
-      "title": "광주 각화중 옥상에 208.64㎾ '햇빛발전소'…연 28만9천㎾h 생산·560만 원 학생복지에",
-      "published": "2026-12-19 17:16",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuMWJjeTNMSkhDUTBRRENDZ2xVVlExR3VBd1FxUXRmdDh6aC0zbTB1bmVNWVBhcFhReTR3bFkzMERqdzdhVjZCWEtiY2FqUQ?oc=5"
+      "title": "[IPO 워치] 인터엑스 등 4곳 코스닥 입성…제논, 올해 마지막 상장 장식",
+      "published": "2026-12-21 04:19",
+      "source_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwVHZqZ2h0N2dhV3pUemgwLTFhM1ZQTmVUNEJlSVFzNExOc3NtbGEtSElPeGRiN1lDUDljLTFzMU8zM214a29rSlNfcjNGcmh0WUNNVE91QXN2S1FZYXc?oc=5"
     },
     {
-      "title": "[윤성임 AI활용법] AI기본법 개정 초안, 병원과 은행, 채용기업도 AI 활용을 알려야 합니다 - 기관이 먼저 정할 세 가지 기록",
-      "published": "2026-12-19 14:58",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRTkY0NlF1c3hYZ2NzZkhOUi1qZWUyZzdnamhpUmJHeGhPZHljXzJzd1VMS0N0cWdXNmE3QndFQS1INVVtd2FTUF92OXVrZw?oc=5"
+      "title": "AI 투자 확대의 역설…인플레이션·고금리에 증시 불확실성 증폭",
+      "published": "2026-12-21 08:00",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iMlhZYUFtQlZINW9lZDNGT1lNTlJ5Q1RLdkxiYkptOURxa3UzeE1lMVIwZzM3QmdHTkFZY1ZCWlpyZXdUYkJ2YWt0SzBGT1pUU0hlOEIyWlI4SUEyRFJGSFIyc0xRUU9YSjJ4NC1hakLSAXRBVV95cUxPb2ZKV1hUeEFYbnU0YXY0T25KdVFYYXl4S1c3MmNEUFBBZUxtN1ZpRDNDUWcxNmlqcWJHUEw3LUd2TVUxeXlBQmJWdjlaZUVxME1mN3lJVXlhTk9qWWttT1U1VDJaTjM3NVVYZDQxRW5aSV9NLQ?oc=5"
     },
     {
-      "title": "실내체육관·운동장 대관료 최대 50% 감면…용인특례시, 7개 대학과 손잡았다",
-      "published": "2026-12-19 10:17",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VYWU2Smp2ekN1UHQtVV81cHpqTkhFNTdZOHViZC1xeDE1T1V2SWwzeWJoWEEtajZVOFNCNlVhVHI3XzgtbDdBOGowU3hTQQ?oc=5"
+      "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+      "published": "2026-12-21 07:00",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wQkVCMnVQYWpVVEpPUmYzd1hhbEpraHlmeFBkNjZlVFJSd2ljanRvS0NnN2ZnOGxUT20xd1pPMTlybjU5S3huaXVkU1lpVklSR2ZXYl9adTUtRmR6VEhzRGRPN05Ya2R5TDBnQWxtcGTSAXRBVV95cUxOWHM5VEx5LUc3MVpENnhjbWJ3eEJwZ2xCSlpIMEZKQnNwcUJQU3RUdlpOcG5SdWxERUxfeHVvWk82N1pDUHhubDREbW1sam5wdjBJd1ZhSDQwbkM3UUp1ZUJtZElZQ3dsWFRPTzFqbzR4dUV1Qg?oc=5"
     },
     {
-      "title": "배달라이더 3천 곳 CU 편의점서 쉰다…서울시, 한파 대비 '편의점 쉼터' 운영",
-      "published": "2026-12-19 15:38",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzTVZFVzZBU0lyTS1HM1pyOGR1N3NkSml4eXVzanJLWmpYN0dGSERvZnppVENVUTlCN3RYdW5kZjR4cHprWVp6X2tXVmlrQQ?oc=5"
+      "title": "제조 AI 플랫폼 앞세운 인터엑스, 코스닥 입성[오늘상장]",
+      "published": "2026-12-21 08:15",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1ltTmRHODB5U0lQcVY4YzQxdVR5VUVSUFE2a0tFaVlDd19VTGhzcFVER0tQckRzOGw3aFJRTkFON202bEhWcjNvcDRDdDZ3NVI3M2VMeF9IYXNqUVA4VjVtaXp4dDFleW01N3MxY3J5bzNKQjFlTGt2dmNQUk5GcA?oc=5"
     },
     {
-      "title": "타임스퀘어 전광판에 '서울의 밤'…서울시, '잠들지 않는 도시' 뉴욕에 도전장",
-      "published": "2026-12-19 11:55",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xcENONWVDdVFpMUE3ck1KM0syaURCSUNCdFVScjdkQy1NNDdSWFpGaEt5RE1paFkxdzVIMndtbmxDWkxVMWFXRFUwNkUwdw?oc=5"
+      "title": "키움증권, 브로커리지 힘 'ROE↑'…IB 확장 수익성 유지 '과제' [증권업 밸류업 평가 (1)]",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zeXJsSG1FTFJ3RV9icFo1ZXdWVndVVEswOFh2LUhXYWtFcFVTUHNCV3FwSzh1MmdBWUtKNzc2U0xkTm9iV1ViaTNnYmNEYjh3Nk1JZ2RMNVdPZ3pLOHltcXprbzIxNU15TmxnQW5rVDVyUlJWYlBhcDhTSEU?oc=5"
     },
     {
-      "title": "0.7m였던 덕수궁~명동 보행길 2.7m로…서울시, 소공로 보행환경 개선 완료",
-      "published": "2026-12-19 15:38",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ReW1oNkxJbEtfTlNCRlpyY2lBVEV4WTlTN0VmcEpudFpSbXRBRV9pUjNjaUx3cm52V05xN0VEWGhPR1lNV1VOdm5GQWY1Zw?oc=5"
+      "title": "자기자본 1위, 제재공시도 최다…김성환號 한국투자증권",
+      "published": "2026-12-21 06:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ta0t0X1E3bjJiZXBnYVJ1RlRWcC1CcTgtMWlRVVd1djdpVjlKcTByRlRfaTR0d1NtcWJhX3B5OXhBRFp5YUVENVJmbFppWW9Ka0huZVk0ZjhkS0VfR0xRV1RMSm1VZw?oc=5"
     },
     {
-      "title": "5,410명 '내 지역 지킴이'가 신고한 생활불편 12만 7천건…서울시, 우수 지킴이 175명 표창",
-      "published": "2026-12-19 11:56",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iM1Vta1lVR3B3dV9Bd2VqOEw0U2VpMnE3MlJHdTktZWhEVmhIX0ktYVVGWUhUemdfamNTMVhjV0dOWGpxRHo5dGltYy1ZZw?oc=5"
+      "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
+      "published": "2026-12-21 07:12",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhSFRBYVRJRnhnTFhBR29scUh5eDZNMk5Rbk1xU1AtYTZwM05rUE9pc1ZFdU0wUWhvOVhUUklab2JPMUNXSXBINHRCMkF2T2xKWURTbEtlcTJJQQ?oc=5"
     },
     {
-      "title": "마을로 찾아간 공연 28회·어르신 영화제작까지…담양군문화재단 '생활문화' 지평 넓혔다",
-      "published": "2026-12-19 17:16",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaM2Z3NHpkWGF4UGtJaF81UlBYZThIT0QzaDlvSGFXTUhhXzc4aDVTVjZGRWY2LVRwamNWUExqV21iMUNsRGxNeHNfZFdPdw?oc=5"
+      "title": "금투협, 종투사 리포트 '중소형주' 25% 의무화 추진",
+      "published": "2026-12-20 15:06",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUFoxX2dHdnNwZGxPSC1pYzdET0RaZzJ4ZGFBQ2JhWFlob29neVM4bmdjdE51TUlSczNPeHZndkpNR1l2R09TYnJmT3NQWVEzN0QwTTRZbXFVYU1PUGlrYnpTNmEzWFBGeDVsVEtYMDI?oc=5"
     },
     {
-      "title": "24시간 200여 권, 1일 3권·14일 대출…용인특례시, 양지읍 스마트도서관 17호점 개관",
-      "published": "2026-12-19 17:16",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56OHdGaklUdUcyYi1WTEQ5N0hfRDJPNXlKc1cxaXhsakc2WTFpQVhkQkRiRmFqbElVc0hQbWpva2RIN0VpNGFTaFRkVktwZw?oc=5"
+      "title": "소외됐던 중소형주에 애널리스트 몰린다…내년 증시 지형 바뀔까",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxWmxiSS1wN2t2R0JGSkdzd2tNRlFLaE5IQUdLWU94ak03VTZHelJCZ1NMVXEwQU80NVZ2MUgzempnNlUwY2JHQTlnTGlTQWRlZEdHbW9Fd0FVQl9sZzhGYVlhQjdQUlA5WVpVMC1QWlpqYWvSAXdBVV95cUxPYi1pbnZ3dVNoUHhnelAwQ1NXRE1TRVYtWm4zcVNnY3FmZnQ3SVUzZWZpcU03U2FGbWJWeEtSdWIxb2FjeEdCYmxBN29CT3RoQndvZVl6RlhNdEJmZ21uV0gtN1BWQmdkbkpubU8wcktDWVdMYVZnOA?oc=5"
     },
     {
-      "title": "[강진교 6차산업 연재칼럼] \"선정 문자는 돈이 아니었다\"…첫 결제 전에 세는 전용계좌·보조금 카드·증빙",
-      "published": "2026-12-19 09:18",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMenRiYTJiSTZ6ZFVCQWEySkwwQ29RZnktR0xZMENHeXJrdHBIMG9OM2Q5OFVhdEJXVXhtMkZjRmxjWW5YMkw5SjdZbm9OZw?oc=5"
+      "title": "인터엑스부터 제논까지…나흘 코스닥 상장에 올해 IPO 마무리 수순",
+      "published": "2026-12-20 13:00",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zYmRRNS11MlZTRTVkWG9rRWpMYlc1TEpSMUEtNlg5RHdVUUNvNzVKRHZUSmNqZTFrS3Y1NTltdHhQQ25MZFp2aDJ6VEZDTGhoanVLd1RsMlpqZGY1UnpvTmlwWnhFVmRaWmVXUjhQRmg?oc=5"
     },
     {
-      "title": "북악산 자락 정릉동 898-16, 최고 7층·885세대 재개발…서울시 신속통합기획 확정",
-      "published": "2026-12-19 15:38",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kQXg3VVYtSjJRTjJ6ZU1RZThacy1XMDJZcWtLNU03RXZOS1lucHRFMWVlcERlVFFGRFF4bFpNRjl3QTc4WEh0UVpnT3ZfQQ?oc=5"
+      "title": "‘대어’ 가뭄에 딜 소싱 경쟁… IPO 주관사 지각 변동",
+      "published": "2026-12-21 06:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEZvb3NyMk9RMUNhRTZ3aWRGYUdmbGo3OVZRY0tTUFFnSDJpRnBESW1hSVd4NEp3dFRFVHE5NDZhZTh5SlFhUXNnZlVYN2tPSU9GVWd6WVlLclhZV1NpVWpFSFFxTzFTUnI3VG9qSElqZGxQX0JoRVM4MlNFWHhtQUd1NnpJd1VK0gGcAUFVX3lxTE84LWpxLWsyWjhsTV9RVzB1VkY1eEVNNGRWdW0wY1BBak9ocGNzNUI3SjEySm9xY3QzUGU4Q28yRUVVOERuUHlWNHlMeVFPbTU0bm5vdFZwYmkxN3JkaFpNNGRmY29jbTQ1bzBCNVQ1Wms3VmUtSXVxUnZfY25nQ1d1VktvNV9UUTd1THd2d25FMlVCTlVaaWx2aHBCRw?oc=5"
     },
     {
-      "title": "쪽방촌 1,000가구에 화재감지기·제설제…서울시자원봉사센터 '가가호호' 안전망 가동",
-      "published": "2026-12-19 11:55",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0waEJ1c1dlcTR0SnZLYlJBRHdfbkozXzdiMmk4YUYyWWVSU3BUYXVVZnJqcWtBalQ4Z21zRll6ZGxZZlFHaEF4N01uMzd4Zw?oc=5"
+      "title": "부실기업 솎아낸다더니…올 4곳뿐",
+      "published": "2026-12-20 17:02",
+      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZTldIdk9HN0JsR1dsdHhyLWVzY3hucTRWdEpsTERZTG9qT0xLY3RmdjJ1WWpVdW1ZTmc0TjdxSlE4cy1QUktiUno1MjRlWDNjZnc?oc=5"
     },
     {
-      "title": "2,813명에 장학금 73억 8,200만 원…서울미래인재재단, 청년페스타서 성장 성과 공유",
-      "published": "2026-12-19 11:55",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYdU5XR2ZDYVVxaVg1X010aWNfZ1JJMVAzcFR6R25HNC1RUjdOWHlqTjZCalBTN3pRZm5uWnFwVHpjZ0dvckVMd1dFVUdqQQ?oc=5"
+      "title": "NH투자증권, IB 경쟁력 앞세워 은행계 첫 IMA 진출 [대형 증권사 탄생 10년 (1)]",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwOHdILS1pTi01MnhNYzJ6bHZ6TzRRRVp2a1ZJTEtsSlhiU3FWeGl6N0ZYTnhWMk1HLV9XMUhzdHZIazR6WmJ5c3M4VWZXbkVLNTlZZ2tSZzFfeFItWS15ekw2RG9QbHFjcFVZT25HWEw2YV9YeEU5RFk5Yw?oc=5"
     },
     {
-      "title": "오세훈 시장 \"서울을 거대한 헬스장으로\"…'제1회 서울 강철체력왕 선발대회' 참석",
-      "published": "2026-12-19 15:38",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYTE96cGxHMW01Sk5kcXpraVJaUnpySk9OYUZnZG5jTlp1d0VhR1kwZlRkZnNQNWRNT0wyOFp0N09lNkZ4d2s0M2prMzdPQQ?oc=5"
+      "title": "\"산타 안 오나요\" 울고 싶은 개미들...코스피 반등, '여기'에 달렸다",
+      "published": "2026-12-21 03:58",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0UHhkQ0ljVmQySUpSdWVEemtBN3BBZjN5ZWNiS2lnSndLdDJYMWRqQ0JVTUx3dWc3MHVxT2EyVmhEaWUwdnBRRE5VUU9YNk9JME5uY2JZSEwzdzVGS1F6ckFLR0toT2FL0gFuQVVfeXFMUEEtOWZmdXZMeVBCSHZuNldhMk5VeEtNZVBTTGZsOGg5cHZDc3dzWjY4SmhiVnp6dzBtSHlzVHVDSGVsQldJOEtSY3NIMFh1S3owQWpneXlhYl9ybko2YU9kV3JKNnhCRDBFWDRvOWc?oc=5"
     },
     {
-      "title": "한강·지천 수변문화공간 넓힌다…서울시, 문화시설 야간 개방 확대 검토",
-      "published": "2026-12-19 11:55",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JakdVMlQ1MklsX0VqYk1TcjV1Wk9qYWZYNGc2bWl4M3d6MHlGajZLQnFXZXk4ZFdyUlMwSWYtZnJsbXRJeEc4SDhoREhUUQ?oc=5"
+      "title": "지분율 높아도 의결권은 3%…행동주의 펀드, 감사위원 정조준",
+      "published": "2026-12-20 18:07",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NbmdIZTBvY3F2Njlxa1czZW1VYU5VXzFTRktsUDkzNVZfWW92R2Y0V3A5VHZSdFk0NjRNS3JTZDhIVGhfajR3SXE5eFpEQU1sT1RZN0pVLWl0Zw?oc=5"
     },
     {
-      "title": "집중호우 피해 2,100가구 상하수도 요금 일괄 감면…담양군, 규제혁신 최우수상",
-      "published": "2026-12-19 10:17",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uM1JjbmFlTWR6R2JkS2hQLUw1ZU9ZWTFyRXdYR24tM01nRXkxc29hTlVLY3R5eS1sV2otWDFWcS1Td3EyMXItRmtPQXNTQQ?oc=5"
+      "title": "17년 만에 민간 출신 거래소 이사장 나올까",
+      "published": "2026-12-20 16:54",
+      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xSjM3QzVNcUhybmJHM1gwcWhkTndaN1dSdWNEQjFmS1pjZlJ1STNhTFROdEMtc0cwSXk5d1JXZDJMcmFSTENhRU5EUjJqUU1JSmc?oc=5"
     },
     {
-      "title": "4년간 2억 원 후원…보문복지재단, 전남광주 취약 어르신 세탁·돌봄 돕는다",
-      "published": "2026-12-19 10:17",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZRUtHZnhBbGg5TUd0NF9teC1BZ3UyMWNuMkpQdGlkdUdrN2ppZHA2aG9yUU9aTUdOOHRTck9uUndiZXFCanZqbWVOc1pGdw?oc=5"
+      "title": "[주간IPO] 성탄절 앞두고 코스닥 새내기株 4곳 등판",
+      "published": "2026-12-21 06:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wWGQ0a0dJVWo5M0lJRmFPRGtRSkJNTk1IQ0NZYkZnU0U3VXdBTjZCREFtcXNIVVdRbzhNeUVKS1pkYVo1YTJVUllWTmZHbTRwQXRJdG0xN2RoLWU3?oc=5"
     },
     {
-      "title": "무인잡초제거로봇, 시간당 4,000㎡ 제방 제초를 로봇이 - RTK 자율주행 T1, R1 현장 검증",
-      "published": "2026-12-19 11:27",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CTHVXTDlfb1hYcHN2VzN0eExtZVVuSTFtMUlOQkNNTzNsc3RiTFh4NWgyanF5M2tpUlJ6NTJNcGlDSG15RmF0UV8tQ0JaQQ?oc=5"
+      "title": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
+      "published": "2026-12-20 14:29",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUzRLLVdJWEdRYW5UMDhJQVFHV1V0Z0NyZnoxaFVNQVBUTjh6NmxBeEktVXdLbWZYRlNLT0tDWEF2aUJsQzNSc0N3aVFMU3NLMzFYMGtzMVdWekNNTHNFb1BqN1JaWXND0gFuQVVfeXFMTWwxeno2SE5fRmQtV0cwbXIySkxrbzg3RndiM0thbHVodFcteHpqWDc4MXVTRjlOckxrMUVaZU1Dejd6TFJONGwzM3BxaHdJSmNpVDBFMnZiMl9aQ3ItNWNaeXpNcTBtSFN2RTkzOEE?oc=5"
     },
     {
-      "title": "순천시의회, 제10대 첫해 의정활동 마무리…2027년 본예산 1조6,306억 원 확정",
-      "published": "2026-12-19 10:17",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvQ2N6cWl0ZXhzZDF1a0JYWWdhalRoWTl3WTZSd0g5Sk5hWXQ0ZzhNU01tMFVnaGJ4X3JtMlhDc0hOSVlHMlBGbVpGaHFPZw?oc=5"
+      "title": "[데스크 칼럼] 모범적인 M&A라는 착각",
+      "published": "2026-12-20 17:57",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3bFh0dkRrNTA4TjJldlRTUmlSZWIyX2VoWWh2VmNBVWNzWk1VRTc1OE9OVzAwMF9BZUVmMFNWRGxyRWhza0FFQzJvQ3k3NXMxT211akpQcVNFdw?oc=5"
     },
     {
-      "title": "경기북부 지방우대지수 최우대 지역 ‘0곳’…추미애, 도의회와 손잡고 개선 나선다",
-      "published": "2026-12-19 10:17",
-      "source_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pU0hvbXo4NXFLQnZ0WXd0eV9lTnlpeFc3UXpER1lVbGlSdVhfdF9vMmZFcmprdkVUZmtGaE5Lb2FKeGJVaWRpeUdpTVpHdw?oc=5"
+      "title": "\"큐로셀, '림카토' 본격 상업화…매출 잠재력 주목\"-상상인",
+      "published": "2026-12-21 07:55",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ac3o4N19qd3F3NE1Qc3J2eVJPUVo3TElzSTJEVEtpVE1WdUZRY1IxUTJFREVVRTcyWFRvNlgxOEZPbU02OUFnYUNPcnZwSVUwX0lINFpOaE9NQQ?oc=5"
     },
     {
-      "title": "[자격] 유기농업산업기사 시험과목·응시수수료·2026 일정",
-      "published": "2026-12-19 10:01",
-      "source_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NQmRIZE9UOWRjb0Z3Sl80eFVKYVY4M3NGQkVtRjVmS3A2djM3Zlc0Z0NzbHJVUzdvcEVXc2puSThRTFhpOHNkUzlWeThGQUx2aUtLMjZPNVZpM1Vzdzk1ckoza2dqdTk0QlMtcg?oc=5"
+      "title": "반도체 하락에 베팅한 초고수들..인버스 사고, 삼전 팔아",
+      "published": "2026-12-21 08:54",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9abnZRQkZPa0RxaFpHUkE5UXFwZWdSYy1qTHY4ajlZR0dQVjV0R3JJSXpRMXlHaU1hWVJPcUJkUkNoRVBvMWNPNEdVTDZyQ2QxenJ6TVhyT3pGUQ?oc=5"
     },
     {
-      "title": "경남 공공기관 9곳 유치 추진, 12월 23일 발표 앞두고 이전 대상 기관 확인하세요 > 뉴스",
-      "published": "2026-12-20 02:21",
-      "source_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iZmN6Q3Q0ZUZUalZBUUJJWlZibk8wc1YxWVoxUGxsZ1JTUV9BbXozcm5JMGFDOXR0aGFMcDJMWlNwR0RwOXh4cDAwYlBkWFJtUEdvcFBhbmtObXJNZzlubVMyQWp0cUthV01ScFlDdlRkaVQwQ1Jxc00xSTQ?oc=5"
+      "title": "'7% 빠졌다고? 지금 사야지'…개미들 1136억 쓸어담은 종목 [한경우의 돈 되는 데이터]",
+      "published": "2026-12-20 20:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80S0lhXzQ3VnBpdVRnRzhpdm1TLVVUclNUWndmMGxaM1BoSFVDTkxhVGVFTjZZWFl2QUxyWDBLMFhCaENGU3pyYkFvOE5HSTFIRzJiVkt0eWtpQQ?oc=5"
     },
     {
-      "title": "맥쿼리 \"韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건\"",
-      "published": "2026-12-20 07:01",
-      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05T2NxMjkxVG9yRzRLNm9Uc0tmZGpycG5XMG04aVlwRWk5X3hsejR1cjg4QUdZREVDZHVucFNXcE5idjl2bkNnbUlrMVFiWXF0MHc?oc=5"
+      "title": "반도체 칩 불량 잡는 숨은 기업…미래산업, AI 후공정 시장 노린다",
+      "published": "2026-12-21 00:05",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xT0NhRl9JaEJXRXVtWGRBZ2twTkVzYmlKdHIxVkY2NGhZQ1VFTWNiVENYenQwYy1oYUpPQkJmTUZUS3V1TFBLUzRKUklwWHoyMTFJeVhBbWpKTEk0bWY3ZUgxa2haMU5MY2EtRHMtaGt0emfSAXdBVV95cUxQMTRaaDRuZmM2NjRib2pIWXdPcGo5X2NFVmhjVVlzVjhFTHk1SXV3X2VBVE5mbUtMMjNuUmMtNjBaRmFoWmlib29jX2UzN2xjeFU2OFpETGc4UlN5THdncUZNMzk2ZWNxSF9WNmp1elZ5aFN1VFJXOA?oc=5"
     },
     {
-      "title": "천천히 부자가 되는 법…약세장에 되새기는 버핏의 지혜 [김학균의 시장읽기]",
-      "published": "2026-12-20 08:00",
-      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BUnJDVUI2dTRsVEJIVEhXYXhMWndiY0ZyMmJuZ1BoRURjcFl2dzZjejg0enVpZVhiVVo0VHVWMkkwN2JJdzA4OGg2SGNhNWNHeWVGbFZpZEg3aVdOME5UZm1BbkxwT2VzNnVIZlVwONIBc0FVX3lxTE54SUlubnJvQzZzR2RjV3I0dHBXdkJJWjdvS2ZBYjAxdXZmZF9MdWtCQjFSVUkzSjJsbS01QW41emd5M3REeldUZldiX1FSaXUyV2REUkQ5NGhEQkVjcm50TkdxUFhubE8zNUx1bG90dU02dlk?oc=5"
+      "title": "‘명품 제국’ 구찌에 무슨 일이 [한경 프리미엄9 TODAY]",
+      "published": "2026-12-20 18:31",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84RXBjclUyTlFnYzRsa2hsYVhGUFNGTUpCZUJpR01MY0RwaFhkMmlYY3pfeEQwRU9JNndjbVlyMTV3di11Zlk3YlpQd3dpOHZ6UXQ3RDlsMFdrdw?oc=5"
     },
     {
-      "title": "한라공조 팔았던 美기업…행동주의 펀드에 피습에 주가급등 조짐",
-      "published": "2026-12-20 08:19",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HemhVUUpkSGltaWtDWVdENzl6V3VoektXVVB2NlJmOTlhdU9TdDNkZHJrdlRCRU1hVkdFN3pMakFLcDBJNC1XZWE3c2FTZFU1R2ZOaXowSTExZG1Gc3N5ZWFqako4U2hX0gFuQVVfeXFMTmZOZE10YjRFS0hMZ1V6ZWl4SWJHbDNXZEkwWXdONEZxNG96akdJZDJjOFdlMXY1ZlAyem1oeWQzU0dpdHNpRnBobi1Ja2FKOWVGa25MNVhqM21aeWZDMzhieEdPcXJnMUo2Y2ZyS1E?oc=5"
+      "title": "[사고] 2026 아주경제 금융증권대상 시상식 개최",
+      "published": "2026-12-21 06:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55cG9QRlE3UGV2emxDYzR1X3NtS0VyX3hmS3FRc1JyNlBYT3dCRTBYbzdhbXZaUG9kaFZlWFpiMEZFLUhOYlk1SXU2YXlCLUpFTG0wM3pUQkV3UdIBWEFVX3lxTE55VmtrRTJYMGpFVmNJODNMUXhLVmgzbHlRYzBYd3o5THJSRzc4djZVQnZOOUY1d194RXdWeGQwTm1lY2x0VWZCS25zdjlqbUJjT1Y1Mk1aQWM?oc=5"
     },
     {
-      "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
-      "published": "2026-12-20 06:40",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yYXR5WEZKRE9RTG1Rem1jVjF1cl9zMXZjV09VNWM2QktvNS1UZDhDQVRQWWx4UFl2QzRkTEh0c3RCOEJoZjhJRVZnNy1hNFlOR0xjRzRJaVNTYnfSAWBBVV95cUxOb2QxaHdWRzBwNzJ0b18ybzlWcEZuT2VFNjNURnJQN1lMeWlxTTJGc3A3b0ZhNFFvUnFpaDhVa0tyQ2daY2s0MExjR0dWTTVNcEdSMVh4REhXMm02N2ZtWEE?oc=5"
+      "title": "자사주 매입 문턱 낮췄지만 기업 활용 저조…코스피 5곳 그쳐",
+      "published": "2026-12-20 13:44",
+      "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00SFIyOVNuTDVqTGtsSmVNMmRLQmQzNE94aTl2N2V5VnJFUFVOSFVEcEZsd3NSUkJJTm1uRW1GZ0tOaEUxWTUyODZUVXJ0RmFLOE04TjFGOERtajVFaElSZW1zOHQ2X3ZwZ0pSSUlVeE7SAXRBVV95cUxQZGl0TWo1UE1jZlZqU0dnVjRyWmhWLUFWcmpWcGNjM0YxaWxtVVE5MjdmaHZveHRPQ0NQZE5nRURaQjVtb3FOVFZhdjNkREViZWZDWm9QajZxcGxuSXNXZ1g5VXBxbERuNE9HM3pfaHFOMlNKaA?oc=5"
     },
     {
-      "title": "\"개미들 더이상 물타기할 돈도 없다\"…외국인 11일째 '팔자' [분석+]",
-      "published": "2026-12-20 07:39",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14bXhTOWhwVlhJM1NnQ2JqYmVFVTN0RTVIc1ZjNTh4TUJ4ZlFwdHlCT0ZIMzFTVFpGWjZXVW9WX0Fmam5QZUx3RWphaUlpZUtOT1E2Y1ZBX2lUZw?oc=5"
+      "title": "맥쿼리 “삼전·하이닉스, 이익 40% 줄어도 PER 3.3배…무조건 AI 투자할 때는 아냐”",
+      "published": "2026-12-20 09:47",
+      "source_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDItS250WTN6UFBKa29nQ1g2N1dlNmFmSWprcjhVTnBhTmtlb3VNS293eW1IU2FkWUdDX3FMQ2x2bFFZb1U2SjMtbVVGbUdKM2RuWTRJb0F1eGMydGVPRUNRZkJYU0xSTnd3Mm95aU5jTXp3VnpHUGh5Ql92NDVwUGhnTFF6ZmZENTJMNzE4cDlqU2NZUFNoMTMxMnHSAZwBQVVfeXFMUGgyLUtudFkzelBQSmtvZ0NYNjdXZTZhZklqa3I4VU5wYU5rZW91TUtvd3ltSFNhZFlHQ19xTENsdmxRWW9VNkozLW1VRm1HSjNkblk0SW9BdXhjMnRlT0VDUWZCWFNMUk53dzJveWlOY016d1Z6R1BoeUJfdjQ1cFBoZ0xRemZmRDUyTDcxOHA5alNjWVBTaDEzMTJx?oc=5"
     },
     {
-      "title": "[2026결산/증권] 1만피 꿈에서 증안펀드까지…증권업계, 새 수익 공식 찾는다",
-      "published": "2026-12-19 14:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5"
+      "title": "비메모리 반도체 시장 커진다…유니퀘스트 실적 성장 가능성",
+      "published": "2026-12-21 00:05",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lWVVERUlZMFM2Z3ZlR1p6eHdCQ2dlaHVmZ3hzMERiRzNPUmpGWWdmUFdpbVRMbW5OTFI2cXpYMXNpZVFyR29RVjAxQndCYTVkd3dBN285V08tc094UVNXUTZNWmlndEd3VzkzdGtnSFR0ZmvSAXdBVV95cUxPaklMa2VFY1pyY0NILTlJQWljWWpwQ2hvZHk4YVhvS3prdWxTTFBHbUhCZ1U4MnNPQTNUNnlXQjc5cXZhd0V3MUQzLWJrV1VaY0hlMHVhSTVVeDU1bXdSRU16a1RvdGRjOGx6U05BQy14czJuamVnSQ?oc=5"
     },
     {
-      "title": "[주간증시전망]굵직한 이벤트 넘긴 코스피…뒤늦은 '산타랠리' 펼쳐질까",
-      "published": "2026-12-20 07:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FSTJwMy0tLVZoTnFXMW50MTk4NmxDRzhHMjAzajljT0xBU0FKb242SS1LWjF0cUtQcDE3Q25Ra2hYcmhray1WMTlmYVdVZm5hYWZPVlotcjFTcVJmQThmX9IBeEFVX3lxTE9pTEhxZVE1ZnJHWlRyX2dmTHc0eHo5bnJuUWp3dFpFR05YR1M3TkJtVXpuRVo0MGVOeVBGeHI0Y0tDVV9uVk40YXRxS2FyXzM0d1VCbXdSeFp2Y1UtOUNNaFBGaGl4Uk1DcUc1cUtRUzRqdXVtM21WcA?oc=5"
+      "title": "예탁원, 7년간 352개 지역 창업기업 지원",
+      "published": "2026-12-20 18:21",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SQTQ0UFpMWWpkVUhJMjhyeUF4a1JCNThIOWNyWGJlbU01b2lUYktpNlc0b3AwZDE0dkM3ZXFQcEt6RnI5ckRjWm5ZR0pfVnFQamZtbS01SlNJdw?oc=5"
     },
     {
-      "title": "[비즈토크] 李 \"한국 주식 지금이 가장 쌀 때\" 발언 무색…코스피 5000선 붕괴 - 경제 | 기사",
-      "published": "2026-12-20 00:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnV2lKM05VSTVUN2kyZTVzQXdRR2NoV2MyRUR4WENDYXByVFJLY0pBMFNKR0JhcWV2TTdpS0NoaTR2bndJbTNiZWplYlV2UFhDbVUycGdyMmp4Zw?oc=5"
+      "title": "소재 기업에서 로봇 기업으로…MH머트리얼즈, 매출 65% 성장 전망",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NU3dULTZPVW5JbXhSdkl0OUo5V19pM2k5bkM1MXVwU0ZPbVZkSFZ0cWxVTDQ3eWJPaE1hOGY5cGJUcEFtekhrRnUtYWhzaVF0ZXBXTVZQVTM4TGRfV2w3OFhOQUNSNHAxbHZpVVRUNFh0VTTSAXdBVV95cUxNV1ZXX2UtUnJiOUNmcm51NE9yRHlBZGJkVGVHcDdjT1ktZndOUWdkZmpTbmZpeVRfRG1fQVYtZHpoeVR2UUw3N0h5YlpaczBUaTFsZXNWQVVYTnFGSkRIY3ZXd2QyOVJaOGcwdTh2QklrU2NLMlN2dw?oc=5"
     },
     {
-      "title": "'배당은 받고·양도세는 회피' 28일까지…개미 '매매 시계' 째깍",
-      "published": "2026-12-20 06:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdTJPZXRjN2tvbFVTOU9jQVRyVFhyaVhrZHpRbGNNTi1zZ3BFVmRod0IySm55Q0xPVmQxV0pScjBJVXY5S1VMVTNaYlpOV0F4ZHFHcGthemtpYTJJRGdn?oc=5"
+      "title": "한국거래소, AI·반도체·채권 ETF 8종 상장...1206종목으로 확대",
+      "published": "2026-12-20 21:10",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8td2Z2OGxTdHh0TGVjdTdSWjAxNlRPYmtWU2hiaUNvY3l4S3N5cWVKaWM1dU81TEc3amotVGFERGRvSVRSN2FOYlpmNXZkWjMzcjJTNUwwSlB4VkJZOVN3YldnVDltLUxlYndWeTRZZWx5dTTSAXdBVV95cUxQOWxaRkxxRUlBdUMwNVdJaS1CaU8xaWtDQXNSTmpIa0lOYkRSSE1XaDNHb3NxamtmV3c4YUZMbjlfb2pfM1hzeGhzcHpLV09BbGFBc0paN25aaHhseXB2d0ZRUWpKMUZqQmh3Z0JyWUtPdHNrZkhPcw?oc=5"
     },
     {
-      "title": "5150선 회복한 코스피…연말 ‘산타랠리’ 가능할까 [선데이 머니카페]",
-      "published": "2026-12-20 07:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTW5EaHE4UEktM0pQbzJ1ZEMxTzlhNTF0YXBsS0djLUNxRWdPSlNNTmhoTE1wZkw4ZUJaRTQxblhXUVQwZWRpbFR2SVFEZHA1cmfSAVNBVV95cUxNTV93NFl4WXNjN3ZYZV84dDhOVklKbU44VzEwWTRkRkRhTmFDenFWbEVqNDdrMkx4cFc5QjNQaHBKa29VZkptNTc3UjJOSzZ6T2s5TQ?oc=5"
+      "title": "현대해상, 준비금 절반 줄면 연말 배당 가능-신한證",
+      "published": "2026-12-21 08:20",
+      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56eGoyNmpNODFCTHpub3NCMG5BbHk4bm5BNlg4bTZJX25na1N2RDRLeEljOGtlTFViVlFIM1o0OWdmUzJndC15ekVtWW96RmJCQW95YUVfV3NmNzg4M1V4T0kza08tdw?oc=5"
     },
     {
-      "title": "서학개미 이달 1위 엔비디아…미국 주식 3조여원 순매수",
-      "published": "2026-12-20 08:14",
-      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56SU5ocWRHOVdJdFd4NmxKU2NUZWkxT21kTGg0bkcxbkhDdGU5QUJWXy1acHV1ZVBVeDJ2M1ZtZmRHZkw1ZEtVM1dReGRQUnpNSnJkVVE4RVhDVFFVb3NWR2FFakRHS1p5?oc=5"
+      "title": "맥쿼리 '삼전 이익 줄어도 PER 3.3배…선별 접근 필요'",
+      "published": "2026-12-20 21:57",
+      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUWE5fTWY0S1k1UG5WQTY1T3FzS3RpTUpXY3czdGZqYmFJQnhjUDJYV0NlZzRZWXNmOVdnTFZaRVhTNy1rM2RBVXFvYw?oc=5"
     },
     {
-      "title": "미래에셋, TIGER 월배당 ETF 2종 정기변경…키움·NH증권 등 편입",
-      "published": "2026-12-20 08:23",
-      "source_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xY1dROUxJdC12SGEwU0VPWGtMeVhZdms0LVZfSDItcDh2TW5iVW5qNVpUMEtOSC1sQXdLS3JqaWo0RjUzczVRQlh1eG4tRmEzSWZVcG9GTDlZVnp1Q3lQNDV3Q1BPb2liYWpR0gFvQVVfeXFMTXF2LTIxUHhMUjRCYUFnLVNkSGR1OTVsNzRKMEktUE1ESXMwSWcwVk1PcjZ3VFJ0T3ZSRWFJMWM3ODVSeFBfVVg5LU9LclZiNmxTcS1fNHV4OGU1YTdZWDVwMFU2RER5TFV5Wlh1ZUE4?oc=5"
+      "title": "\"해저케이블 성장 기대\"…LS마린솔루션, 영업이익 전망치 22.8% ↑",
+      "published": "2026-12-20 15:53",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56U2ZQejRXMTBOaWVIdzJyV2h1Y3lOOW5VREtQNFhGT1lrNFpqSFhqb29fb0dycFRhLS1BNUNFT0c0dmJzeDliVjJhWGRvZHZadmdvRURENmJQUQ?oc=5"
     },
     {
-      "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
-      "published": "2026-12-20 06:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5"
+      "title": "지씨지놈, 산전검사 성장에 일본·미국 진출 기대-하나證",
+      "published": "2026-12-21 08:20",
+      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12WnZUNzhOWkV0cTJGblVIcndpN2RoaEhmclVnb0pJWUFPc2loT29iYXlZVkZybjRqalBqbDdEY01ubkx6TUFMVXFHMlo3QWpGcHNJUWNZQ0xiVG5INTgzVUpZOGFaQQ?oc=5"
     },
     {
-      "title": "1월부터 중소형주 리포트 늘어난다…대형증권사 4건 중 1건 발간",
-      "published": "2026-12-20 06:25",
-      "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNG1zLTZ3NVZfT3RfNF9CRTJHOThBUzQybVBHcFZjR1IzSll6aEk1cHg3VHRmRjNVOUZ6TDduNEtsWUNmRFRiM0N6UzhOSUNwRjM1bXJJbnBVUzTSAWBBVV95cUxNcjZPaFZuVGFCd05KMk5GNTk4S1JadDVjQ2JOLXpHUXpUb1RpSjZlM3lXR3h3a3ZkS0x2Yl81TFVGZ2VyMVRIeWwyX2MzOFRZYlJPSGVENUlDOGg5VU1WejA?oc=5"
+      "title": "[오경이 뽑은 증권 10대 이슈] 9000피 축포, 1.6조 과징금 찬물…'천당과 지옥' 오간 韓증시",
+      "published": "2026-12-20 11:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OTm95UDF3VTdNRDVGMG9KaXlqRkhwc2xmeTlqelAxa0xoM3l6cEVLU1AzaWJ6Nm4xSXNEYUpfUXEweEFIcGdtRDVMS0Y3QU4ycnhtcVJlNEhILVNEMFllSjlrZnplTTUzRVJScGJzVDUta2s?oc=5"
     },
     {
-      "title": "10년간 4분기마다 줄던 코스피 영업익…올해는 반도체가 뒤집는다",
-      "published": "2026-12-20 06:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QalV4WGVQVDlRcjJ6QUczemJkZjBQWkNLallXN0ZaaEtZZEJKMjV4R0QtcDB1b0hRbTZkY3NBY2w1NWUwNDBqaUFsZkZPTExrQzJfd3FPelV0QThPUUdR?oc=5"
+      "title": "삼성전자·SK하이닉스만 담던 ETF…투자 지형이 달라졌다",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0ZmUzb1dCV1FlWWh6Tl9wSVE2Vlc1bkJjQTFYUDZ5Ty1XOTh3RHJ4V2xRYk0yVTU5OThUWXdQMXdqYmpBR0xlbXk3VVdxQXdwVDFxRDlodF9xRFZuSlpneDZULTVjb3Q5dENaR0I5WUEyOWfSAXdBVV95cUxPMUlBdWhQNkNDQlVSWXNfR3N4VkwxdnhKc012LVZmejJvcDlRLTVRZm1BelV4S1JtOEppVkRaclFqdEFUdllvODFRX2txN0Mzak1qOFFNYnUwRW5YYVI3MHB4RkRYcS13Um04eERXNGg3VS1qSVU0NA?oc=5"
     },
     {
-      "title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
-      "published": "2026-12-19 20:53",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVek45QzZVSmVrazR5UmJzVjd0b2xQdll5Q2Y5ZkFaaWtSdTVNTW5Td1VJRHB3QWNBQUYwSl9TYm5FbTRvQVZ3SFpiOEItRWp5a1JyX0JvQ001UQ?oc=5"
+      "title": "인터엑스·데스틴파워·엠디에스코리아 등 4곳 코스닥 입성[증시캘린더]",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa3hyN2wzZndWN0l2dXJEZ2NzQ1FJYi1IaXNKRld0VWFEUkhqeTA4RjUxWG9KNmZSb1NYN09TM1loZjRialE3ZVAwal9lZzRzNTdTem13N1ROSXBVODh6NGFpT0l3bENyTURwVi1HQnFBbkxtendTRlh0NWZIUWRiMQ?oc=5"
     },
     {
-      "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
-      "published": "2026-12-19 16:27",
-      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5"
+      "title": "자동차만 하는 회사 아니다…디와이, 유압기기·산업기계로 영역 확장",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZG5rYUdGMkREcUctVEZvSXZCZ2NXNkdYZjdyS1N3LTByeXdmNTlNOTN1VmNvSWk1ekFLM1MzS1lkMzFUdVU0Mk4wSVdaNHEzaHMycGZ0WV9vb3RaWmN1WUxxU0d1RzFOQ0NJS3BPZjN6N3fSAXdBVV95cUxQYzVzRk5QbEtoNzJNd1ZWNDR1S1JnblUzV1plY29obzdIUURWSWlsS2V4T3BnMTRydmUxWVFiRDIwS1VqLTFSNEtqeHdSdnVycjVqYjctYXlyNEc0akR5LVFldWRDeEYwVkpweU5uaEt2X0p3bnZHSQ?oc=5"
     },
     {
-      "title": "“귀찮아서 AI한테 맡겼다가 사고쳤습니다”…거짓 판례 내놓자 법조계 ‘골머리’",
-      "published": "2026-12-20 07:07",
-      "source_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTDNoRDRXRnk3Y2lBTUozR3dhcWdmc0JvUEs2NGs1OUxzdHVzMEZaaEh0cmNjRDg2VU0zTkxzVVlVVlI3UnhPQ0lDS25UZkVDM0UyUTZHZ3pqaFlWX1BxbkQza3JYaW9aYm9kVENZbHpZeFVwbDlqQTBnMjlNM3pRd19fYk1yd1NNdGlF?oc=5"
+      "title": "HBM 다음은 SOCAMM?... 심텍부터 대덕전자·삼성전기까지 들썩",
+      "published": "2026-12-21 08:23",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfR2RMN0FVWEJxcjcxazZXLUlEc2k4eXlJODJMUUd6cmJLRkFDSXhXN3lfT09tdjhPOFRSOE90Y09teTlqWnZjRjNkdzJnWFZkTVV0eGMzN2Fwdmw1eVRHZ0J1OFI0OFM1NEJsd1Jaay1vcHfSAXdBVV95cUxNZVV4M0U3LVBLeF9PRHEwbzBNYlhSZU4zV0ZlTDJFbUlpUWJ5QU0xUmpobmtzVGNibWFRSnpieTQzZTJ5YklTNUpaQmU1dnBOQWM5VkNlbkMxdXpibjBkT213ZFl2bEJHZWhNUi1QUTJXT2JMOFNCMA?oc=5"
     },
     {
-      "title": "이번주 국내 주요 금융일정(12.20~12.27)",
-      "published": "2026-12-19 17:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wSEw2Z0pLRTNORjFiZnIxaVZWMjJpWk0yWWphaEEzcEd2OGp0LTJGY0VpNHZiWEFMQjJnZGRZUFd0UGNiekNXbkhuaXM5eE82MW4xUGVUX1RTLUVl?oc=5"
+      "title": "우리은행, 국민성장펀드 첫 태양광 사업에 5,800억원 금융주선",
+      "published": "2026-12-20 11:19",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SNEQzcDNCRzdoNFB6QnRGelZJT2NmRXljNWZmREZiaTFaSnF4cWFjaGg1djd3ZlZpX1RkUEZsNVM2RlVWZTNVRE1xaHhkM0lfajRpTGw0djlOTUhUS0NpYUExWDI3UU01?oc=5"
     },
     {
-      "title": "11일간 외국인 11조원 팔았다…연말 수급 공백 우려",
-      "published": "2026-12-20 07:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pcl9mWC1UeW9kaUswYnM5c2dVRGNZTldVTVVNYmpoZ2k5aExrZ3BkMzVWbUlpcW1XWExRVE1fRnBfNkJPY1M0Wm5oRW5aM0pDZWFIRVdmV08tX2g2MGpR?oc=5"
+      "title": "[주간증시전망] 산타랠리 기로에 선 코스피…외국인 복귀가 관건",
+      "published": "2026-12-20 11:38",
+      "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNjRVR1ozQkc1dWRrUlFiaVpBOTFNOWNpNkJFbG1YbzU4YmNwZkZRZVMxY05GT3gzUXVpcG1JcGJpanRIMEV2ck9QQ2hfTWZiT2FucWVmTXJpMVRqUHNSTTFkWDRiLUl1?oc=5"
     },
     {
-      "title": "[IPO챗] 내주 인터엑스 등 4개사 코스닥 입성",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4WGJaLTdtbm03cXpNVmI0OUhkblgzVjltWlY1WGtfdDY2SzA4b2lDZ0Y1SXR4NWp6QXVMaFJXU3pCZkNTT3p1b1hXem1GbkVxS3c?oc=5"
+      "title": "“무조건적 AI 투자 시대 끝…韓, 종목 선별적 접근 필요”",
+      "published": "2026-12-20 10:54",
+      "source_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWm8wemJhYmZvT3c4azBnMDVaTERuSWNvTl9lbnRvVWNwT2dqbjhlenIxN1JiRkQ3aHh6SEpNeW8waHRzMVRsU3d3YzVubl9CQ2xjQjJWeVJjUHE0bEtHV2N1bmhfRDNsZ0Iydl9GaFVVbEpKODVtdVhIWE9SdjhmWA?oc=5"
     },
     {
-      "title": "KB증권 'KB M-able', 스마트앱어워드 특별대상 수상",
-      "published": "2026-12-19 17:28",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRcVprODNabGFWeU55ZTRaeWkwUWdFb3M5ZG9xYWd2bUc1TTV2cFlmWVFxeXdHWDNOVXdOcTNXVWpOVWJhNHhwQzBzRzQtQll3MTB0dzBuc0xZRkhtSEZqMXcyZTBVYUttSkE?oc=5"
+      "title": "美 SEC, 디파이 규제 완화 시사…“디지털자산의 큰 승리”",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42XzdnWGppYTdtV3UtTlhjNm14X0FSQlUycllGVGFLUU5yUnYtMlI1T2Q2ZUo4MVEzc3VJaFhIdGtDemFOR2ROY2VlRFFIM2FReFZRMkFVZUJYUQ?oc=5"
     },
     {
-      "title": "글로벌 반도체부터 AI 데이터센터까지…ETF 8종목 출격",
-      "published": "2026-12-20 08:00",
-      "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYzBLX0U1ZWpONkNoOGJSb1E3TlB4RXJyTGVtUXlCcVlZQ25xWlVNZFgzRlpFODk5cEVmTFRidHVPc1FVb25ObWVJcTdfb2FwYU9wUlhYU3ZkRjhXbmNjYW1aQ2pQV3ctdE95ckpzeUl3YW5MYkhXVTktOHdDVFhKMGJTbThHQ3ItanY1X041Z0NJa1BNcUs1bWtmSGpQUFlXWDJoTnJtaTNJRF9wc2V6TnhsS0QyOXhCVHh6c1dySUo4cVpJa1VJdy1waVEwRjRDRTl4S01UQi1NQ1c5Qi1EMXBhcUxaNHlxNF9VQkZ0SHlueTZPZlRkNEN6clowWi0xWUJJ?oc=5"
+      "title": "미련 없이 12조 던진 외국인…'개미들 고마워, 잘 먹고 갑니다' [분석+]",
+      "published": "2026-12-20 09:47",
+      "source_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92TENvZDZvWFRIS3dEamFnTF9HZEFMZzBTZkhka2NCblBhcEk4ZGJCQW1hM2p5MDRjZ3RtVHoxRkxXdmVwbVhoRGxBTEUyRUlk?oc=5"
     },
     {
-      "title": "美 상무부, 수출통제 명단에 한국 기업 추가…’앨리스 황’ 관련?",
-      "published": "2026-12-19 11:19",
-      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0Vnc5NG0wdURIekpVTU5fVW5CWkdhVXhrZ0dFbFNBSGRJQXZzWnk2REZFT2hjZUwtOWMta2tHQW9qMkZNcDZWMmFlWGwxaUFkcjU4QWZqRThhQ1BYVm5tTTFhMGMwams?oc=5"
+      "title": "선박·해양플랜트에 데이터센터까지…티엠씨의 성장 무대 넓어진다",
+      "published": "2026-12-21 00:05",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3cFRiN3dNSFlKREhWekdGOUlyVXB0VDBQQUladU5wUW9BbVhTYTBCOWVVellZVTVKeWFRSUMzMXlDc0NnVWEwMU9WQmdtX3ZtaDRVQlFjTllxTEZlRDNCZWo4RFhzVUFqa1dRb3FFcVZJcW_SAXdBVV95cUxPSXloOE4tbTlpb3R5VWw5SmMxdTdwS3E2VmN6RjFJNnFuRG5uUHE3c01oeEVhMW9Cb1d0M1ZyM0F6ZWlQajNUang3M1VZa0pvNW84UEJLRDNhTHdzQzh1Zk1DZUVjOHd4TXF4a3J0TVVGUUhwb0YxZw?oc=5"
     },
     {
-      "title": "AI 인프라·글로벌 반도체 등 ETF 8종 상장...투자 선택지 확대",
-      "published": "2026-12-19 14:28",
-      "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56TnhUeldHZW5DVFJGN3FnZ01UR25teUwtYWJQS3FJc3R5eWpjcVNaNkFYSkpCRTFfdEprb1ZmM2tmTW42N1pHalJHVjJIVlZJM0pDV0hJWG5VVVRWQzN3d3UtNTh5RWRCMVHSAW5BVV95cUxQYncxa1FiWmxTNFVheUxYREZwSDVlTkNBNDBFSTZoeUFQTVhKaU5CYTNfT2dHSHpfeUVIQnhEUmNfbm1fTXVpXzJPaEs0MjBJRkpyMnotakZEczVPYnJVRm42Y09rekVTVXpIcHAzUQ?oc=5"
+      "title": "전기와 증기를 동시에 생산…SGC에너지, AI 전력 수요의 수혜주 될까",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xSjhaNjdITnc2QlhVV2JFd0FKemV3bHdYRlZZS1lkNmdsR2hjdEZxMi0zMWRvM1NmYnJlM1FqdmEzWFhjMmNlVlpFQm5IRUJWNkZwOWNTcDdKaTR0VzRlQllxQk5VWjZTd09tUERoa0VMRlHSAXdBVV95cUxOdlRTQ01icWpJUTlmdWEyVWhiNWY2UWxpRjhrU1JQUEItZWpON0NXNGhFZktTa3YtMXFFaEEwaGhNWUJscjV5UzBNa3ItZEFKcE85Rl9IZVo5d2phZ2luWGE1bXRfX094LWtRWjI2eHgyc25oNkpOTQ?oc=5"
     },
     {
-      "title": "NH투자증권에 힘 싣는 농협금융…IMA·기업금융 경쟁력 강화",
-      "published": "2026-12-19 09:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3bVFCOGVzV0NpX1RTdEFlWnREUlZDVmJvYjdkZ1FoUHAzdFVOMjdtRk5NTEd1RVdIdW10bU1OdEJUZ1RmUWdvcTBCLV9KaUJULXdnZG9EUFhvTzhySWd2MlFGeE04dw?oc=5"
+      "title": "용 제목 6개 1. 알루미늄 창호 회사인 줄 알았는데…남선알미늄 매출 절반은 자동차 범퍼",
+      "published": "2026-12-21 00:00",
+      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SU0dEZXk2YUlBTUhucVR0M0g4bXNva3lvay1CZFhVcGQ4UnB3T2FObGV6czd6WWFpa2pfTENWUjhrVk9XMXB2Z2NBelhIaExGREJFMXdPbnhsTWRISkFzSHktc1dSUl9leXRwYS1WVmk4RTjSAXdBVV95cUxPenJ4ZDRYcEY2ODdOdHNnSm5wR3FqUUpVZVRZQW5KU2d3c1dJV3Y5eFE1T3lSNzFIa3VkMW9XdW9fSzNzUk9SR2U2QkdvU1J0cHYxZXNZYVdDaG9xX0ZwUjk3ektKcjhTdFBONGNDd29xNEwydTh0cw?oc=5"
     },
     {
-      "title": "[Who Is ?] 전재곤 STX 대표이사",
-      "published": "2026-12-20 07:00",
-      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yY3lnUFZRMDRlQ0gwbEhlc3BfVWF3MEpBalR5RVdGUS1fVWZtVnFqcEZyaWNpd1J4ejgxQzhzT1dTQS1FZnI5T1M3Y1haQTRIR25RczR1ajF2SDBGNnVPTm83VUxxZmRyMm1QNEpueDVvYUU?oc=5"
+      "title": "한국 증시, 이익은 늘었는데 주가는 왜 떨어졌나",
+      "published": "2026-12-20 11:41",
+      "source_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yZUloR1J1Y1VuNHBEXzRFaEpuVS12dTlqZENWdjdHaHIySFVxdDUxOXhNSTV2UGl5ZVlTb1lsOWc4a2V2OW9BSF93Zw?oc=5"
     },
     {
-      "title": "[박영옥 주식칼럼] 대한민국 자본시장, 기울어진 운동장부터 바로잡자",
-      "published": "2026-12-19 11:08",
-      "source_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xdHRLLTRpVFBFYThHTF9EcEJxLTNLc1dIOVo2WWN0QlZGSzZOQWhVXzlMbFlBZjd4Y2p4NWJERXdQQk11R2lUNTAwSXRaUlZTRktN?oc=5"
+      "title": "우리은행, 해남 태양광에 5819억 금융주선…하이닉스에 전력 공급도",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BWF9ER1lXdGYybXhQM0l3c0JvdVlCM0pZY3FubUROR1ZCdG9JVzBwMUJ2T21nMjdSMWJLN3VpOEVSWWdYWFNTTFV2d2ZJTVlldW5BTXZmNzlKd0FUSlhnYjNB?oc=5"
     },
     {
-      "title": "매출은 신소재가 이끌었다…코스모화학, 배터리 사업 키울 수 있을까",
-      "published": "2026-12-20 08:28",
-      "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaS1POVlxdkRSRWpMbHF0VmRUTHB0UFM3eFZDelFOU2ExTGtJSEphWUhJc3lqRm5CQnA0blY3ZGQ4dE5aVTFpLVZsRVVMSUQ4alZ4bzRIYmhRRFk2aFlEVEVFWDdKeGlES3dJNWhjM2NVc3fSAXdBVV95cUxOM0NYalN5akxJRkNJOEZQOXVOM1d5MnhVZGtuZFVwTUFIcXdURUhtOGo2dkFianltSlVESEo5QTVPcC1BR3pYT2NscnN3akZiODd1N0xWV2F1UkZfTUpGY2lHREhRaV9yU1B2T0FHRFNwdk8tTGpLMA?oc=5"
+      "title": "금융권 ‘해남 태양광’ 5819억원 금융주선·‘2027 연간전망 세미나’ 개최",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dUhUYUhxS2F3MzJLQ1YtN2dyMFF0Q1JNc0VkRmJZcVZ1cjNqeU1sc2VxUTNWYm15MU9wekFIV1oyOUFnWnJKVXY2UjRtc0JKZ0lDTGJsVjYtTnNscmstWG1Jc3g3eW8?oc=5"
     },
     {
-      "title": "[미국주식 분석] 알파벳 클라우드 매출 103% 급증에도 잉여현금흐름 적자 확대… AI 버블 논쟁 지속",
-      "published": "2026-12-19 11:04",
-      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aSkJualJaRG9uU0Q3akhTOVlXS3JtbFZVdjF3eWV2NzVlU0ozTVlJQzJjRXliTXdlUkxCSHY4RHpzaDAweG5YOVdyV0FoNXVkTVlRUFAtWUxIVHdVU1pYOGhfbVp5UQ?oc=5"
+      "title": "경기도 지원받은 시스템반도체 기업들, 매출 성장에 글로벌 기술력까지 입증",
+      "published": "2026-12-20 09:00",
+      "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjVWJna3VfS21sNEVrRS15bXZXNzR6Zy1kY2piclZQN0xtM1JDeFFaRzNZMFc1SGdpZEZVM1NVR3RheERoeVZmdUFfWkNjYXpIQ2JsZFFvSjdXOHdiRUlNMlpFVFNoMk55TXZTdmxrY9IBckFVX3lxTE1XZUlmV08zenNMajBLdUZOVFp3MGNkenVESi1QMERPMUtLZHVtTlBsM00ybUdKWVY2eXZ4WUIxTmtFb3pENUd1Z2MyM1VCV0NJN2pPX0ZjeG5qaXRDYktTTjJNeC0xakxQaUNmbHJidllZUQ?oc=5"
     },
     {
-      "title": "[2026결산/가상자산] 코인 혹한기에도 판은 커졌다…금융·빅테크의 디지털자산 쟁탈전",
-      "published": "2026-12-19 10:00",
-      "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00VjRfQUlmZlIyRTIyNE5ZNTFZb1poTHNRNDdWdWxXb0Q5NnYxU1UxWmVGMWFzam9FV1d5WGZpd1dHU2FIV0pWRW5CUENMT09FVlRGejF1OWhpdjM5V3J1Q2N3?oc=5"
+      "title": "외국인 2026년 230조 던질 때 코스피 자사주로 버텨",
+      "published": "2026-12-20 20:06",
+      "source_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyTktjRjk3bi13NGZOWHRjS19Qdl80R1RzMHJ4LTNGZ3pWRWVQLXZvMXZna1FkZGRVVjY1UlFOZGhUSTc4S3V5b1pLRnl0NWVnbl8yNUhBazk?oc=5"
     },
     {
-      "title": "지분 절반 매각 SK인천석유화학…주주변경에 신용등급 하향 검토",
-      "published": "2026-12-19 12:42",
-      "source_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZR01DcVh1Rl9qMXdMMF9nLV9iZnJ2WnB2eUFFSndUUGJxc19PZlRBT3hZclV1Skx6UFAyOVp4RUk1NlJKMEgyMjJneGp4Xzh4ZThMNk1FbmdNX0kxYXFj?oc=5"
+      "title": "삼성·SK가 쏟아부은 '자사주 89조'...그래서 코스피 언제 오르나",
+      "published": "2026-12-20 10:19",
+      "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vU295aDdZY0syNF9lTTNhakVZd3Zmb3dDYUJfRlFiYTlWUnpUWWJ2dG5FaHk3NEFGSnVxczRiVnF0WW42Zm10VXJtbjJUV3lDVXdtbGVoajRIZw?oc=5"
+    },
+    {
+      "title": "2026년 주식시장 폐장일과 2027년 개장일, 국내·미국 증시 휴장일 확인하세요 > 뉴스",
+      "published": "2026-12-20 16:48",
+      "source_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZS1IzSHR4ZGZuZEhtVXJudGJYUXl0a2UyQXB3eW8wOUNzMHFYQUVpZ3QtSE0zNzJ4M19vTFVaeHFMaXVtNkJCYXRFeWhld252NFZTRzd0d0ZHdHV3UW82WlVrV3Q4aHVIZDcxYWJYeFBJa1JiTEE4NW9ReHI?oc=5"
+    },
+    {
+      "title": "[랭킹연구소] LG ‘신혼 필수템’·삼성 ‘부모선물’…AI가전 품목수는 LG·사용리뷰 수는 삼성 '1위'",
+      "published": "2026-12-20 09:33",
+      "source_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xOUxyVUt6dVgzbS1KRng4VHJ5LUNFRDJRT3E2aXZqS1lfWXdOblZXWS12RjU3Zm5NdzgxdzFMZFRNYk54bk5iVWI3Q2YtUTlfRl9KRG1LcjJucUJQQ00tRQ?oc=5"
     }
   ]
 }
